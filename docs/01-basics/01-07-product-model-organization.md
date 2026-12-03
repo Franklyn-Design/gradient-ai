@@ -100,4 +100,4 @@ flowchart LR
 
 **本章词语**　[模型](../../appendix/glossary.md#term-model) · [开放权重](../../appendix/glossary.md#term-open-weights) · [开源人工智能](../../appendix/glossary.md#term-open-source-ai)
 
-[← 第六章　第一次用好 AI 助手](01-06-first-assistant.md)　｜　[按词查找](../../appendix/glossary.md)　｜　[回到目录](../../README.md)
+[← 第六章　第一次用好 AI 助手](01-06-first-assistant.md)　｜　[按词查找](../../appendix/glossary.md)　｜　[回到目录](../../README.md)　｜　[翻到第二部　盖住成交价，你还能猜出多少？ →](../02-learning/02-01-learning-from-sales.md)
