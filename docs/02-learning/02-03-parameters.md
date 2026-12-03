@@ -88,4 +88,4 @@ flowchart LR
 
 **本章词语**　[模型](../../appendix/glossary.md#term-model) · [参数](../../appendix/glossary.md#term-parameter) · [参数量](../../appendix/glossary.md#term-parameter-count)
 
-[← 第九章　看房价表时，哪一列该盖起来？](02-02-rows-and-columns.md)　｜　[按词查找](../../appendix/glossary.md)　｜　[回到目录](../../README.md)
+[← 第九章　看房价表时，哪一列该盖起来？](02-02-rows-and-columns.md)　｜　[按词查找](../../appendix/glossary.md)　｜　[回到目录](../../README.md)　｜　[第十一章　估价错了，该往哪边转旋钮？ →](02-04-gradient-descent.md)
