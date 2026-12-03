@@ -9,6 +9,21 @@
 <a id="letter-a"></a>
 ## A
 
+<a id="term-activation-function"></a>
+### Activation Function
+
+| 项目 | 内容 |
+|---|---|
+| 全称 | Activation Function |
+| 中文 | 激活函数 |
+| 读音 | /ˌæktɪˈveɪʃən ˈfʌŋkʃən/，近似“阿克蒂韦申·芬克申”。 |
+| 别名 | 激活函数 |
+| 一句话 | 把一个计算单元算出的数再做一次指定变换，得到传给下一步的值。 |
+| 小白类比 | 把超额面积处理好，再交给下一格收附加价。 |
+| 难度 | ⭐⭐☆☆☆ |
+| 首次讲解 | [第二十四章　激活函数](../docs/04-deep-learning/04-02-activation.md#rule) |
+| 相关词 | [人工神经元](#term-artificial-neuron)、[整流线性单元](#term-relu) |
+
 <a id="term-artificial-neuron"></a>
 ### Artificial Neuron
 
@@ -1151,6 +1166,21 @@
 <a id="letter-r"></a>
 ## R
 
+<a id="term-relu"></a>
+### Rectified Linear Unit
+
+| 项目 | 内容 |
+|---|---|
+| 全称 | Rectified Linear Unit |
+| 中文 | 整流线性单元 |
+| 读音 | /ˈrɛktɪfaɪd ˈlɪniər ˈjuːnɪt/，近似“雷克蒂法伊德·利尼尔·尤尼特”；缩写 ReLU 按词读 /ˈreɪluː/，近似“雷卢”。 |
+| 别名 | ReLU |
+| 一句话 | 输入小于零时输出零，其他输入原样传递的一种[激活函数](#term-activation-function)。 |
+| 小白类比 | 超过门槛才开始记超额面积，差负两平米时账上填零。 |
+| 难度 | ⭐⭐☆☆☆ |
+| 首次讲解 | [第二十四章　整流线性单元](../docs/04-deep-learning/04-02-activation.md#rectifier) |
+| 相关词 | [激活函数](#term-activation-function) |
+
 <a id="term-recall"></a>
 ### Recall
 
@@ -1569,7 +1599,7 @@
 - **[模型](#term-model)**　[模型](#term-model)　[参数](#term-parameter)　[超参数](#term-hyperparameter)　[神经网络](#term-neural-network)　[损失函数](#term-loss-function)　[梯度](#term-gradient)　[梯度下降](#term-gradient-descent)　[学习率](#term-learning-rate)　[批次](#term-batch)　[训练轮次](#term-epoch)　[欠拟合](#term-underfitting)　[过拟合](#term-overfitting)　[泛化](#term-generalization)
 - **编程工具**　[NumPy 数值计算库](#term-numpy)　[PyTorch 计算框架](#term-pytorch)　[张量](#term-tensor)　[自动求导](#term-automatic-differentiation)　[Python 编程语言](#term-python)　[解释器](#term-interpreter)　[循环](#term-loop)
 - **计算硬件**　[中央处理器](#term-cpu)　[显存](#term-video-memory)　[内存带宽](#term-memory-bandwidth)
-- **网络结构**　[人工神经元](#term-artificial-neuron)　[权重](#term-weight)　[偏置](#term-bias)　[隐藏层](#term-hidden-layer)
+- **网络结构**　[激活函数](#term-activation-function)　[整流线性单元](#term-relu)　[人工神经元](#term-artificial-neuron)　[权重](#term-weight)　[偏置](#term-bias)　[隐藏层](#term-hidden-layer)
 - **数学工具**　[概率](#term-probability)　[概率分布](#term-probability-distribution)　[条件概率](#term-conditional-probability)　[导数](#term-derivative)　[偏导数](#term-partial-derivative)　[矩阵](#term-matrix)　[矩阵乘法](#term-matrix-multiplication)　[向量](#term-vector)　[欧氏距离](#term-euclidean-distance)
 - **分类结果**　[准确率](#term-accuracy)　[精确率](#term-precision)　[召回率](#term-recall)
 - **学习方式**　[监督学习](#term-supervised-learning)　[无监督学习](#term-unsupervised-learning)　[自监督学习](#term-self-supervised-learning)　[强化学习](#term-reinforcement-learning)

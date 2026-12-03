@@ -84,4 +84,4 @@ A 是 90，B 是 30。按万元算，180 + 15 + 4 = 199。
 
 **本章词语**　[人工神经元](../../appendix/glossary.md#term-artificial-neuron) · [权重](../../appendix/glossary.md#term-weight) · [偏置](../../appendix/glossary.md#term-bias) · [隐藏层](../../appendix/glossary.md#term-hidden-layer) · [神经网络](../../appendix/glossary.md#term-neural-network)
 
-[← 第二十二章　一千个帮厨，为什么有时比一个厨师慢？](../03-toolbox/03-07-gpu.md)　｜　[按词查找](../../appendix/glossary.md)　｜　[回到目录](../../README.md)
+[← 第二十二章　一千个帮厨，为什么有时比一个厨师慢？](../03-toolbox/03-07-gpu.md)　｜　[按词查找](../../appendix/glossary.md)　｜　[回到目录](../../README.md)　｜　[第二十四章　把那道“负数归零”的规矩擦掉，会怎样？ →](04-02-activation.md)

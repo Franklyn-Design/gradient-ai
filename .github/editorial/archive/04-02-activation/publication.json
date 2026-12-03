@@ -1,0 +1,9 @@
+{
+  "files": {
+    "README.md": "b7a67b3d8ad226119938823adf7eef2ae643f7165adb1834de2eabb792d47c6d",
+    "appendix/glossary.md": "30db7659797b64837f4ba701bc3b7c77fd475fd3d1eb53d8e0691a51b3fd6659",
+    "docs/04-deep-learning/04-01-neurons.md": "b2e6a896ec4440b56947b2cd3ad35c164446e8fa60ed91e5a19abb78284076d9",
+    "docs/04-deep-learning/04-02-activation.md": "864599e05b748835486c4d880dd93395aae8570303deccb1cb31b1d601173f86"
+  },
+  "version": "39aa9fd50c7b3a3bda10d13e4baab3f08af0ea960c46cb5eda06e72cd06ca1d5"
+}
