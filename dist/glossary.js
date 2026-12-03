@@ -52,7 +52,17 @@ export function mountGlossary(article) {
         const pair = document.createElement("div");
         const label = document.createElement("dt");
         const value = document.createElement("dd");
-        label.append(...row.cells[0].childNodes);
+        const field = row.cells[0].textContent.trim();
+        if (!english && /^(?:\p{Script=Han}{2}){1,2}$/u.test(field)) {
+          for (const pair of field.match(/\p{Script=Han}{2}/gu)) {
+            const line = document.createElement("span");
+            line.className = "term-label-pair";
+            line.textContent = pair;
+            label.append(line);
+          }
+        } else {
+          label.append(...row.cells[0].childNodes);
+        }
         value.append(...row.cells[1].childNodes);
         pair.append(label, value);
         fields.append(pair);

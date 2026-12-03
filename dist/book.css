@@ -205,6 +205,12 @@ html:lang(en) article { line-height: 1.7; }
 }
 .term-fields dt { color: var(--muted); font: 600 .87em/1.6 var(--sans); }
 .term-fields dd { margin: 0; line-height: 1.65; }
+html:lang(zh) .term-fields > div {
+  grid-template-columns: 2.8em minmax(0, 1fr);
+  column-gap: .8em;
+}
+.term-label-pair { display: block; white-space: nowrap; }
+.term-label-pair::first-letter { margin-inline-end: 1em; }
 .term-sound {
   display: inline-grid; place-items: center; vertical-align: middle;
   width: 44px; height: 44px; margin-inline-start: .35em;
