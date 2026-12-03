@@ -177,6 +177,21 @@
 <a id="letter-d"></a>
 ## D
 
+<a id="term-derivative"></a>
+### Derivative
+
+| 项目 | 内容 |
+|---|---|
+| 全称 | Derivative |
+| 中文 | 导数 |
+| 读音 | /dɪˈrɪvətɪv/，近似“迪里弗蒂夫”。 |
+| 别名 | 导数 |
+| 一句话 | 一个输入在某点附近变动时，输出平均变化率趋近的值；须在该点存在相应极限。 |
+| 小白类比 | 沿一小段山路算坡度，把这段路逐步缩到脚下的位置。 |
+| 难度 | ⭐⭐☆☆☆ |
+| 首次讲解 | [第十八章　导数](../docs/03-toolbox/03-03-derivatives.md#local-slope) |
+| 相关词 | [梯度](#term-gradient) |
+
 <a id="term-data-leakage"></a>
 ### Data Leakage
 
@@ -810,6 +825,21 @@
 <a id="letter-p"></a>
 ## P
 
+<a id="term-partial-derivative"></a>
+### Partial Derivative
+
+| 项目 | 内容 |
+|---|---|
+| 全称 | Partial Derivative |
+| 中文 | 偏导数 |
+| 读音 | /ˌpɑrʃəl dɪˈrɪvətɪv/，近似“帕尔舍尔·迪里弗蒂夫”。 |
+| 别名 | 偏导数 |
+| 一句话 | 固定其余输入，只就其中一项计算当前点的[导数](#term-derivative)。 |
+| 小白类比 | 两只旋钮，按住其中一只，只试另一只对分数的影响。 |
+| 难度 | ⭐⭐☆☆☆ |
+| 首次讲解 | [第十八章　偏导数](../docs/03-toolbox/03-03-derivatives.md#one-knob-at-a-time) |
+| 相关词 | [梯度](#term-gradient) |
+
 <a id="term-precision"></a>
 ### Precision
 
@@ -1282,7 +1312,7 @@
 
 - **基础**　[人工智能](#term-ai)　[专家系统](#term-expert-system)　[机器学习](#term-machine-learning)　[深度学习](#term-deep-learning)　[数据集](#term-dataset)　[样本](#term-example)　[特征](#term-feature)　[标签](#term-label)　[训练](#term-training)　[推理](#term-inference)　[训练集](#term-training-set)　[验证集](#term-validation-set)　[测试集](#term-test-set)　[数据泄漏](#term-data-leakage)
 - **[模型](#term-model)**　[模型](#term-model)　[参数](#term-parameter)　[超参数](#term-hyperparameter)　[神经网络](#term-neural-network)　[损失函数](#term-loss-function)　[梯度](#term-gradient)　[梯度下降](#term-gradient-descent)　[学习率](#term-learning-rate)　[批次](#term-batch)　[训练轮次](#term-epoch)　[欠拟合](#term-underfitting)　[过拟合](#term-overfitting)　[泛化](#term-generalization)
-- **数学工具**　[矩阵](#term-matrix)　[矩阵乘法](#term-matrix-multiplication)　[向量](#term-vector)　[欧氏距离](#term-euclidean-distance)
+- **数学工具**　[导数](#term-derivative)　[偏导数](#term-partial-derivative)　[矩阵](#term-matrix)　[矩阵乘法](#term-matrix-multiplication)　[向量](#term-vector)　[欧氏距离](#term-euclidean-distance)
 - **分类结果**　[准确率](#term-accuracy)　[精确率](#term-precision)　[召回率](#term-recall)
 - **学习方式**　[监督学习](#term-supervised-learning)　[无监督学习](#term-unsupervised-learning)　[自监督学习](#term-self-supervised-learning)　[强化学习](#term-reinforcement-learning)
 - **语言**　[大模型](#term-large-model)　[语言模型](#term-language-model)　[词元](#term-token)　[分词器](#term-tokenizer)　[嵌入](#term-embedding)　[注意力](#term-attention)　[Transformer 架构](#term-transformer)　[上下文窗口](#term-context-window)　[预训练](#term-pretraining)　[微调](#term-fine-tuning)　[解码](#term-decoding)　[温度](#term-temperature)

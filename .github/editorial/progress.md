@@ -1,8 +1,10 @@
 # 出版进度
 
-第一、二部已齐，第三部已完成 03-02。下一篇 [03-03 导数与梯度](plans/03-03/outline.md) 返回第十一章的估价器。[正文初稿](plans/03-03/draft.md)已保存，接续时核对运算、补词典与相邻导航，送同版双审。术语随章补齐。00-01 的阅读路线已体现在首页，00-03 入门自测已上线，00-02 路线图随主线扩展。
+第一、二部已齐，第三部已完成 03-03。下一篇 [03-04 概率与概率分布](plans/03-04/outline.md) 已存[掷骰与抽词卡的开篇练习](plans/03-04/draft.md)，接续时扩写成章并双审。术语随章补齐。00-01 的阅读路线已体现在首页，00-03 入门自测已上线，00-02 路线图随主线扩展。
 
 ## 已出版篇目
+
+- [03-03 旋钮只挪一点，误差会变多快？](archive/03-03-derivatives/)
 
 - [03-02 两间活动室各要多少张讲义？](archive/03-02-matrix-multiplication/)
 
@@ -120,3 +122,5 @@
 | [欧氏距离](../../appendix/glossary.md#term-euclidean-distance) | `term-euclidean-distance` | Euclidean Distance | 03-01 | 向量 |
 | [矩阵](../../appendix/glossary.md#term-matrix) | `term-matrix` | Matrix | 03-02 | 向量 |
 | [矩阵乘法](../../appendix/glossary.md#term-matrix-multiplication) | `term-matrix-multiplication` | Matrix Multiplication | 03-02 | 矩阵 |
+| [导数](../../appendix/glossary.md#term-derivative) | `term-derivative` | Derivative | 03-03 | 损失函数 |
+| [偏导数](../../appendix/glossary.md#term-partial-derivative) | `term-partial-derivative` | Partial Derivative | 03-03 | 导数 |

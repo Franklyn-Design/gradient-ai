@@ -101,4 +101,4 @@ flowchart LR
 
 **本章词语**　[矩阵](../../appendix/glossary.md#term-matrix) · [矩阵乘法](../../appendix/glossary.md#term-matrix-multiplication)
 
-[← 第十六章　三张人物卡，哪两张更相近？](03-01-vectors.md)　｜　[按词查找](../../appendix/glossary.md)　｜　[回到目录](../../README.md)
+[← 第十六章　三张人物卡，哪两张更相近？](03-01-vectors.md)　｜　[按词查找](../../appendix/glossary.md)　｜　[回到目录](../../README.md)　｜　[第十八章　旋钮只挪一点，误差会变多快？ →](03-03-derivatives.md)
