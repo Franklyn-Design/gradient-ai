@@ -136,3 +136,24 @@
   .music-bar > div { display: flex; align-items: baseline; flex-wrap: wrap; gap: .25rem .75rem; }
   .reading-music { margin: .15rem 0 .5rem; }
 }
+
+.chapter-lab { margin: 1.5rem 0 2rem; padding: clamp(1rem,3vw,1.6rem); border: 1px solid #dcd2ed; border-radius: .65rem; background: #f8f6fc; }
+article .chapter-lab h3 { margin: 0; font-size: 1.3rem; }
+.chapter-lab > p { margin: .5rem 0 1rem; }
+.lab-options { display: flex; flex-wrap: wrap; gap: .5rem; }
+.chapter-lab button, .quiz-options button, .quiz-score + button { font: inherit; line-height: 1.5; font-size: 1rem; padding: .55rem .85rem; min-height: 44px; border: 1px solid #c9bddb; border-radius: .45rem; color: var(--ink); background: white; text-align: start; cursor: pointer; }
+.chapter-lab button[aria-pressed=true], .quiz-options button[aria-pressed=true] { background: #ede5fb; border-color: var(--purple); color: #482987; }
+.lab-output:not(:empty) { margin-top: 1rem; padding-top: .75rem; border-top: 1px solid var(--line); }
+.lab-output p { margin: 0; }
+.lab-slider { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: .25rem 1rem; }
+.lab-slider strong { color: var(--purple); }
+.lab-slider input { grid-column: 1/-1; width: 100%; height: 44px; margin: 0; accent-color: var(--purple); }
+.lab-meter { margin-top: .55rem; font-size: .94rem; }
+.lab-rail { height: .45rem; border-radius: 1rem; overflow: hidden; background: #e4ddec; }
+.lab-rail span { height: 100%; display: block; background: var(--purple); }
+.quiz-options { list-style: none; margin: .7rem 0; padding: 0; display: grid; gap: .5rem; }
+.quiz-options button { width: 100%; }
+.quiz-options button[aria-disabled=true] { cursor: default; }
+.chapter-lab button:focus-visible, .quiz-options button:focus-visible, .quiz-score + button:focus-visible { outline: 3px solid var(--purple); outline-offset: 2px; }
+.lab-code code > span { display: block; padding: .15rem .5rem; border-left: 3px solid transparent; }
+.lab-code code > span[aria-current=step] { border-color: #d5b7ff; background: #59476f; color: white; }

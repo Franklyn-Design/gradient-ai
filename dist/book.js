@@ -115,6 +115,18 @@ async function diagrams(article) {
     } catch { /* The text diagram stays readable if rendering is unavailable. */ }
   }
 }
+// A glossary link often touches Chinese prose on both sides. CommonMark can
+// treat its surrounding asterisks as punctuation instead of emphasis.
+marked.use({ extensions: [{
+  name: "glossaryEmphasis",
+  level: "inline",
+  start(text) { return text.indexOf("**["); },
+  tokenizer(text) {
+    const match = /^\*\*(\[[^\]\n]+\]\((?:\.\.\/)*appendix\/glossary\.md#term-[\w-]+\)(?:（[^*\n]*）)?)\*\*/u.exec(text);
+    if (match) return {type: "strong", raw: match[0], tokens: this.lexer.inlineTokens(match[1])};
+  }
+}] });
+
 async function main(){
   const saved=await fetchText("book/README.md");
   const parts=contents(saved);
@@ -135,9 +147,19 @@ async function main(){
     const pre=element("pre"),code=element("code",md);pre.append(code);article.append(pre);return;
   }
   article.innerHTML=DOMPurify.sanitize(marked.parse(md),{ADD_TAGS:["details","summary"],ADD_ATTR:["id","open"]});
+  // Summary labels inside raw HTML blocks bypass the Markdown inline lexer.
+  for (const summary of article.querySelectorAll("summary")) {
+    if (!summary.childElementCount && /\[[^\]]+\]\(/.test(summary.textContent)) {
+      summary.innerHTML = DOMPurify.sanitize(marked.parseInline(summary.textContent), {
+        ALLOWED_TAGS: ["a", "strong", "em", "code"], ALLOWED_ATTR: ["href"]
+      });
+    }
+  }
   setupReadingMusic();
   document.title=(article.querySelector("h1")?.textContent || "阅读")+" · Gradient";
   rewriteLinks(article,requested,"main");
+  const practice = await import("./practice.js").catch(() => null);
+  practice?.mountPractice(article, requested);
   const scrollToAnchor=()=>{
     if (!location.hash) return;
     let id;try{id=decodeURIComponent(location.hash.slice(1));}catch{return;}
