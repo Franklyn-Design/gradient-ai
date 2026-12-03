@@ -83,7 +83,7 @@ flowchart TD
 这一步写入了一条明确规定。它能识别这个地址，但你没有交给系统一组示例，让它自己找出判断陌生地址的规律。
 </details>
 
-<details><summary>② 某个很小的多层[神经网络](../../appendix/glossary.md#term-neural-network)能分邮件。它可以同时属于哪三个概念？</summary>
+<details><summary>② 分信时用的是前面讲过的那种多层网络，规模很小，也从邮件例子中学。它可以同时属于哪三个概念？</summary>
 
 让电脑判断邮件用途是[人工智能](../../appendix/glossary.md#term-ai)可以研究的问题。这个系统从示例学习，属于[机器学习](../../appendix/glossary.md#term-machine-learning)；使用许多层可学习的计算，又属于[深度学习](../../appendix/glossary.md#term-deep-learning)。仅凭这些信息，推不出它规模很大。
 </details>

@@ -162,6 +162,21 @@
 <a id="letter-d"></a>
 ## D
 
+<a id="term-data-leakage"></a>
+### Data Leakage
+
+| 项目 | 内容 |
+|---|---|
+| 全称 | Data Leakage |
+| 中文 | 数据泄漏 |
+| 读音 | /ˈdeɪtə ˈliːkɪdʒ/，近似“戴塔·利基治”；data 也常读 /ˈdætə/。 |
+| 别名 | 数据泄露 |
+| 一句话 | 建立或检验[模型](#term-model)时使用了实际预测中不可获得的信息，例如从最终答案倒推出线索，或用留作最后检验的记录选办法。 |
+| 小白类比 | 盖住成交价，却把由成交价计算的实收佣金印在同一张估价卡上。旧题能满分，换新题就没有这个数了。 |
+| 难度 | ⭐⭐☆☆☆ |
+| 首次讲解 | [第九章　盖住答案后还看得见什么](../docs/02-learning/02-02-rows-and-columns.md#leakage-commission) |
+| 相关词 | [特征](#term-feature) · [标签](#term-label) · [测试集](#term-test-set) |
+
 <a id="term-deep-learning"></a>
 ### DL
 
@@ -1066,7 +1081,7 @@
 
 按你想问的问题找词：
 
-- **基础**　[人工智能](#term-ai)　[专家系统](#term-expert-system)　[机器学习](#term-machine-learning)　[深度学习](#term-deep-learning)　[数据集](#term-dataset)　[样本](#term-example)　[特征](#term-feature)　[标签](#term-label)　[训练](#term-training)　[推理](#term-inference)　[训练集](#term-training-set)　[测试集](#term-test-set)
+- **基础**　[人工智能](#term-ai)　[专家系统](#term-expert-system)　[机器学习](#term-machine-learning)　[深度学习](#term-deep-learning)　[数据集](#term-dataset)　[样本](#term-example)　[特征](#term-feature)　[标签](#term-label)　[训练](#term-training)　[推理](#term-inference)　[训练集](#term-training-set)　[测试集](#term-test-set)　[数据泄漏](#term-data-leakage)
 - **[模型](#term-model)**　[模型](#term-model)　[参数](#term-parameter)　[超参数](#term-hyperparameter)　[神经网络](#term-neural-network)　[损失函数](#term-loss-function)　[梯度](#term-gradient)　[梯度下降](#term-gradient-descent)　[学习率](#term-learning-rate)　[批次](#term-batch)　[训练轮次](#term-epoch)　[过拟合](#term-overfitting)　[泛化](#term-generalization)
 - **语言**　[大模型](#term-large-model)　[语言模型](#term-language-model)　[词元](#term-token)　[分词器](#term-tokenizer)　[嵌入](#term-embedding)　[注意力](#term-attention)　[Transformer 架构](#term-transformer)　[上下文窗口](#term-context-window)　[预训练](#term-pretraining)　[微调](#term-fine-tuning)　[解码](#term-decoding)　[温度](#term-temperature)
 - **应用**　[提示词](#term-prompt)　[应用程序编程接口](#term-api)　[检索增强生成](#term-rag)　[切块](#term-chunking)　[检索](#term-retrieval)　[向量数据库](#term-vector-database)　[重排](#term-reranking)　[幻觉](#term-hallucination)　[工具调用](#term-tool-calling)　[智能体](#term-agent)　[工作流](#term-workflow)　[评测集](#term-evaluation-set)

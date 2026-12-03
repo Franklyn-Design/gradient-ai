@@ -1,8 +1,10 @@
 # 出版进度
 
-第一部 01-01 至 01-07 已齐，第二部已完成 02-01。下一篇 [02-02 数据、特征、标签](plans/02-02/outline.md) 接续成交卡实验。术语随章补齐。00-01 的阅读路线已体现在首页，00-03 入门自测已上线，00-02 路线图随主线扩展。
+第一部已齐，第二部已完成 02-02。下一篇 [02-03 模型和参数](plans/02-03/outline.md) 用两只旋钮的估价器解释参数。术语随章补齐。00-01 的阅读路线已体现在首页，00-03 入门自测已上线，00-02 路线图随主线扩展。
 
 ## 已出版篇目
+
+- [02-02 看房价表时，哪一列该盖起来？](archive/02-02-rows-and-columns/)
 
 - [02-01 盖住成交价，你还能猜出多少？](archive/02-01-learning-from-sales/)
 
@@ -88,3 +90,4 @@
 | [对齐](../../appendix/glossary.md#term-alignment) | `term-alignment` | Alignment、对齐 | 01-03 | 模型（前文已讲或本条当场解释） |
 | [模型卡](../../appendix/glossary.md#term-model-card) | `term-model-card` | Model Card、模型说明卡 | 01-04 | 模型 |
 | [开源人工智能](../../appendix/glossary.md#term-open-source-ai) | `term-open-source-ai` | Open Source AI、开源 AI | 01-07 | 开放权重、参数 |
+| [数据泄漏](../../appendix/glossary.md#term-data-leakage) | `term-data-leakage` | Data Leakage、数据泄露 | 02-02 | 特征、标签、测试集 |

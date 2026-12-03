@@ -1,0 +1,12 @@
+{
+  "files": {
+    "README.md": "f428ad7400d19728f369e2519b757191a28562cec9387f77985f45e0ccaad4ee",
+    "appendix/glossary.md": "7deaa8ac93995ffcb06d4a02ef7dacf10d3fa1c298e9613e6b67f4a76e632e0a",
+    "docs/01-basics/01-01-learning.md": "87800b0695d90c2d1e38bec6a9f0cb467b864fdb7f0a1eb3eb626ea7f30ba523",
+    "docs/01-basics/01-06-first-assistant.md": "f9fe1433e67a111432b7fd11487e344c5a6adfc800f1924337d58a90c93a3a3d",
+    "docs/01-basics/01-07-product-model-organization.md": "32d9b615b6412c4de441566aeb7d8904cb0a4e5d81a8ac9ef68b033393c4fbef",
+    "docs/02-learning/02-01-learning-from-sales.md": "3a1ae067f1cc28e1476a5d6f03362a6de02e5a0a580f9423509b5eb54eed3214",
+    "docs/02-learning/02-02-rows-and-columns.md": "a6680b999413462ff903d3db312d06ab570840ba97e79fd8052ad56223ee6fd2"
+  },
+  "version": "69dd7ddc392b9ed10d3eaada89091770faa47636e9cbc667b077be6aa03f3fff"
+}

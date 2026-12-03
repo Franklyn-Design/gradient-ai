@@ -88,12 +88,14 @@ flowchart LR
 问他想使用哪个产品或服务入口，以及要完成什么事。GPT-4o 是[模型](../../appendix/glossary.md#term-model)名，不能单独确定他指的页面。
 </details>
 
-<details><summary>② 两张截图都写着 ChatGPT，能推出当时采用同一[模型](../../appendix/glossary.md#term-model)吗？</summary>
+**② 两张截图都写着 ChatGPT，能据此确定两次回复用的是同一版本的[模型](../../appendix/glossary.md#term-model)吗？**
+
+<details><summary>展开第②题答案</summary>
 
 只能据此识别产品。还要核对两次使用的日期、当次可见标注或服务记录；若查不到，就保留未知。
 </details>
 
-<details><summary>③ 想把一个[模型](../../appendix/glossary.md#term-model)放到馆内运行，公告里的“免费试用”够吗？</summary>
+<details><summary>③ 想在馆里的电脑上运行生成回答的那套系统，公告里的“免费试用”够吗？</summary>
 
 先查所需文件和程序能否获得、硬件能否运行，再核对相关用途的许可。免费试用只回答了服务入口的一部分问题。
 </details>

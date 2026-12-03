@@ -97,7 +97,7 @@ flowchart LR
 “请引用确定搬运人选的原句，再核对负责人一格。”原便签说人选尚未确定，可以填“待问”。
 </details>
 
-<details><summary>③ 只有纸笔，怎样检验[提示词](../../appendix/glossary.md#term-prompt)写得是否够清楚？</summary>
+<details><summary>③ 只有纸笔，怎样检验给助手的请求写得是否够清楚？</summary>
 
 把请求和便签交给另一人，请他独立填表。看他能否找全三个事项、保留时限、区分已完成的打印和待办的搬运，并把缺少的人名留下来问。
 </details>

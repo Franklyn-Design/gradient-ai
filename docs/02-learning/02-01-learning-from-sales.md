@@ -91,4 +91,4 @@ flowchart LR
 
 **本章词语**　[训练](../../appendix/glossary.md#term-training) · [推理](../../appendix/glossary.md#term-inference) · [泛化](../../appendix/glossary.md#term-generalization)
 
-[← 第七章　我用的是 ChatGPT，还是 OpenAI？](../01-basics/01-07-product-model-organization.md)　｜　[按词查找](../../appendix/glossary.md)　｜　[回到目录](../../README.md)
+[← 第七章　我用的是 ChatGPT，还是 OpenAI？](../01-basics/01-07-product-model-organization.md)　｜　[按词查找](../../appendix/glossary.md)　｜　[回到目录](../../README.md)　｜　[第九章　看房价表时，哪一列该盖起来？ →](02-02-rows-and-columns.md)
