@@ -1,0 +1,7 @@
+{
+  "agent": "/root/fourth_expert",
+  "report": "# 第二十九章 · 专家终审第三轮\n\n送审版本 bb0a38b8ef80d73bd982236888e8a29a1d0d8a240c6df459ed2f16701bb27112\n\n已读逐章初审原文 SHA256 6c8ffd2da3535f2b81cfb8acfa3b04d206c8fed43681d895e40c54a227317516\n\n结论 pass\n\n准确性 9/10，深度 9/10。\n\n初审复核。查询、键保持固定而第一张卡的值改变，份额仍为 4/5 和 1/5，但两个值都送往西馆，西馆碗得到五枚。网页六档合计为五。两个零分经 softmax 得到各 1/2，四列键的缩放因子为 √4=2。读者提出需要重读缩放原因，举例与专条可解，对机制的复述成立。\n\n独立核查。README 导语已改为“卡面上的提示”，读者从目录进入时不会再被指向监督学习目标一词。章首为三星、八分钟。词条锚点、两个 softmax 链接及前后章节可达；有限分数得到正份额的数学陈述、零枚的纸笔简化和显式遮挡的差别清楚。份额高并不能验证内容本身。[原论文第 3.2 节](https://arxiv.org/html/1706.03762v7) · [D2L 注意力打分与遮挡](https://d2l.ai/chapter_attention-mechanisms-and-transformers/attention-scoring-functions.html)\n",
+  "decision": "pass",
+  "version": "bb0a38b8ef80d73bd982236888e8a29a1d0d8a240c6df459ed2f16701bb27112",
+  "reader_report_sha256": "6c8ffd2da3535f2b81cfb8acfa3b04d206c8fed43681d895e40c54a227317516"
+}

@@ -104,4 +104,4 @@ flowchart LR
 
 **本章词语**　[正则化](../../appendix/glossary.md#term-regularization) · [归一化](../../appendix/glossary.md#term-normalization) · [标准化](../../appendix/glossary.md#term-standardization)
 
-[← 第二十五章　报价多出两元，往回该查哪几个数？](04-03-backprop.md)　｜　[按词查找](../../appendix/glossary.md)　｜　[回到目录](../../README.md)
+[← 第二十五章　报价多出两元，往回该查哪几个数？](04-03-backprop.md)　｜　[按词查找](../../appendix/glossary.md)　｜　[回到目录](../../README.md)　｜　[第二十七章　一扇小窗，怎样找出标签纸上的边？ →](04-05-convolution.md)

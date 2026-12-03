@@ -1,8 +1,10 @@
 # 出版进度
 
-第一至三部已齐，第四部已完成 04-04。下一篇 [04-05 卷积神经网络](plans/04-05/outline.md) 已存[可接续的正文草稿](plans/04-05/draft.md)。术语随章补齐。00-01 阅读路线在首页，00-03 自测已上线，00-02 路线图随主线扩展。
+第一至四部已齐，第四部共九章，止于第 31 章的可运行小实验。下一部从 05-01 开始，齐部后上线。00-01 阅读路线在首页，00-03 自测已上线。
 
 ## 已出版篇目
+
+- [第四部全九章；新增第 27–31 章及五个实验](archive/fourth-complete/)
 
 - [邮件例子与中文用词修订](archive/mail-language/)
 
@@ -168,3 +170,19 @@
 | [正则化](../../appendix/glossary.md#term-regularization) | `term-regularization` | Regularization | 04-04 | 过拟合 |
 | [归一化](../../appendix/glossary.md#term-normalization) | `term-normalization` | Normalization | 04-04 | 特征 |
 | [标准化](../../appendix/glossary.md#term-standardization) | `term-standardization` | Standardization | 04-04 | 归一化 |
+| [卷积核](../../appendix/glossary.md#term-convolution-kernel) | `term-convolution-kernel` | Convolution Kernel | 04-05 | 权重 |
+| [特征图](../../appendix/glossary.md#term-feature-map) | `term-feature-map` | Feature Map | 04-05 | 权重 |
+| [卷积神经网络](../../appendix/glossary.md#term-cnn) | `term-cnn` | Convolutional Neural Network | 04-05 | 权重 |
+| [互相关](../../appendix/glossary.md#term-cross-correlation) | `term-cross-correlation` | Cross-correlation | 04-05 | 权重 |
+| [隐藏状态](../../appendix/glossary.md#term-hidden-state) | `term-hidden-state` | Hidden State | 04-06 | 隐藏层 |
+| [循环神经网络](../../appendix/glossary.md#term-rnn) | `term-rnn` | Recurrent Neural Network | 04-06 | 隐藏层 |
+| [长短期记忆网络](../../appendix/glossary.md#term-lstm) | `term-lstm` | Long Short-Term Memory | 04-06 | 隐藏层 |
+| [查询向量](../../appendix/glossary.md#term-query-vector) | `term-query-vector` | Query Vector | 04-07 | 向量 |
+| [键向量](../../appendix/glossary.md#term-key-vector) | `term-key-vector` | Key Vector | 04-07 | 向量 |
+| [值向量](../../appendix/glossary.md#term-value-vector) | `term-value-vector` | Value Vector | 04-07 | 向量 |
+| [自注意力](../../appendix/glossary.md#term-self-attention) | `term-self-attention` | Self-Attention | 04-08 | 注意力 |
+| [交叉注意力](../../appendix/glossary.md#term-cross-attention) | `term-cross-attention` | Cross-Attention | 04-08 | 注意力 |
+| [残差连接](../../appendix/glossary.md#term-residual-connection) | `term-residual-connection` | Residual Connection | 04-08 | 注意力 |
+| [层归一化](../../appendix/glossary.md#term-layer-normalization) | `term-layer-normalization` | Layer Normalization | 04-08 | 注意力 |
+| [软最大函数](../../appendix/glossary.md#term-softmax) | `term-softmax` | Softmax | 04-07 | 注意力 |
+| [解码器](../../appendix/glossary.md#term-decoder) | `term-decoder` | Decoder | 04-08 | 注意力 |

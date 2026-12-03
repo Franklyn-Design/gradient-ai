@@ -1,0 +1,15 @@
+{
+  "files": {
+    "README.md": "2835221939e2de5727f9087354229e8bc7ac853b1c6f753e94cd22af9df5b08e",
+    "appendix/glossary.md": "cc4e4d6e1d4bf31062f89d739bd343a18c13e6964cd9b5b63b4dfad7cffccd0e",
+    "assets/practice/chapters.js": "6d046b77f04328caf0b562a486b1301da01fba8c6ba3bbd6ef05177b3f7f5314",
+    "code/04-09-mini-transformer/borrow.py": "aae04656968adef7c8e20f1fdee0f97d8a93e88ecc331b760724f7806a27093a",
+    "docs/04-deep-learning/04-04-training-controls.md": "18911be5e2818187080ed4bc06bae00c5864595b1f06f84172fff058b4163d4b",
+    "docs/04-deep-learning/04-05-convolution.md": "97668b3c8e80e0e14208b09554678c4a6cfd461439b7de622ad8722495ab58ea",
+    "docs/04-deep-learning/04-06-recurrent.md": "a32fa41d6f98a4eb5877baf37799c75f7ed0f213ab2563dd7c6dc3ee7e6dbc07",
+    "docs/04-deep-learning/04-07-attention.md": "3b1e59de189c101f055978ae332fd4f2b68521036583a6f3a24313aa584e8e04",
+    "docs/04-deep-learning/04-08-transformer.md": "a10ff907bcdc1e836c6ba38e80046ca9a454f09ff93123b8a24ab3ad61377ba2",
+    "docs/04-deep-learning/04-09-mini-transformer.md": "f06ac743d7b6ffa2bf28ca098e17781e5c694a7f7dd8dc37ac33d0deab395871"
+  },
+  "version": "3d5d1e8f37b018c7b2d80030e49dffcca0179ba0993291e0ff48ace9ae128442"
+}
