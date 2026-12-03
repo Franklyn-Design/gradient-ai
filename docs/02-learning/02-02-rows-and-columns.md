@@ -90,4 +90,4 @@ flowchart LR
 
 **本章词语**　[样本](../../appendix/glossary.md#term-example) · [特征](../../appendix/glossary.md#term-feature) · [标签](../../appendix/glossary.md#term-label) · [数据泄漏](../../appendix/glossary.md#term-data-leakage)
 
-[← 第八章　盖住成交价，你还能猜出多少？](02-01-learning-from-sales.md)　｜　[按词查找](../../appendix/glossary.md)　｜　[回到目录](../../README.md)
+[← 第八章　盖住成交价，你还能猜出多少？](02-01-learning-from-sales.md)　｜　[按词查找](../../appendix/glossary.md)　｜　[回到目录](../../README.md)　｜　[第十章　估价器有两个旋钮，面积该放在哪里？ →](02-03-parameters.md)

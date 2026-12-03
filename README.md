@@ -30,5 +30,6 @@
 |---|---|
 | [第八章　盖住成交价，你还能猜出多少？](docs/02-learning/02-01-learning-from-sales.md) | 旧卡上的价格全猜中了，同面积的新房为什么还能猜错？ |
 | [第九章　看房价表时，哪一列该盖起来？](docs/02-learning/02-02-rows-and-columns.md) | 成交价已经盖住了，估价员为什么还能从另一列抄到答案？ |
+| [第十章　估价器有两个旋钮，面积该放在哪里？](docs/02-learning/02-03-parameters.md) | 同样报 120 万元，怎样试出两种估价办法究竟哪里不同？ |
 
 [附录　术语速查](appendix/glossary.md)
