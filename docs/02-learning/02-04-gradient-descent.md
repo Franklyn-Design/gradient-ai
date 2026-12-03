@@ -85,4 +85,4 @@ flowchart LR
 
 **本章词语**　[损失函数](../../appendix/glossary.md#term-loss-function) · [梯度下降](../../appendix/glossary.md#term-gradient-descent) · [学习率](../../appendix/glossary.md#term-learning-rate)
 
-[← 第十章　估价器有两个旋钮，面积该放在哪里？](02-03-parameters.md)　｜　[按词查找](../../appendix/glossary.md)　｜　[回到目录](../../README.md)
+[← 第十章　估价器有两个旋钮，面积该放在哪里？](02-03-parameters.md)　｜　[按词查找](../../appendix/glossary.md)　｜　[回到目录](../../README.md)　｜　[第十二章　为什么旧卡全对，新卡反而猜得差？ →](02-05-fitting.md)

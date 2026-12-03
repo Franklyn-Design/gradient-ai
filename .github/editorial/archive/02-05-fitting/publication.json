@@ -1,0 +1,9 @@
+{
+  "files": {
+    "README.md": "90694e1f12a1cdf18314af8eb317248c1146912e8ebc1071614a47edd84276a9",
+    "appendix/glossary.md": "58ee3d16b24f3ddb272b7ea74fee4a7d87dd29d6525f1a5720028dfe31c5ba57",
+    "docs/02-learning/02-04-gradient-descent.md": "f5d7f4277178f3ed7a336b3d025538c599894a3d03b9ff71cda1f3edd61f295e",
+    "docs/02-learning/02-05-fitting.md": "e55071896685498fd2e67d67f2bb90e9bcc392420c25b46ff5a625446ab652f6"
+  },
+  "version": "0e777c92df28806f5de54850ab7cab65aae825b90ed2659d00dc3698988a9319"
+}

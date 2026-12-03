@@ -1,8 +1,10 @@
 # 出版进度
 
-第一部已齐，第二部已完成 02-04。下一篇 [02-05 为什么旧卡全对，新卡反而猜得差？](plans/02-05/outline.md) 引入三叠用途不同的成交卡。术语随章补齐。00-01 的阅读路线已体现在首页，00-03 入门自测已上线，00-02 路线图随主线扩展。
+第一部已齐，第二部已完成 02-05。下一篇 [02-06 四种学习方式](plans/02-06/outline.md) 使用读书会的四道题区分反馈方式。[正文初稿](plans/02-06/draft.md)已保存，接续时补零基础自测、术语与路线图，再完成同版双审。术语随章补齐。00-01 的阅读路线已体现在首页，00-03 入门自测已上线，00-02 路线图随主线扩展。
 
 ## 已出版篇目
+
+- [02-05 为什么旧卡全对，新卡反而猜得差？](archive/02-05-fitting/)
 
 - [02-04 估价错了，该往哪边转旋钮？](archive/02-04-gradient-descent/)
 
@@ -95,3 +97,5 @@
 | [模型卡](../../appendix/glossary.md#term-model-card) | `term-model-card` | Model Card、模型说明卡 | 01-04 | 模型 |
 | [开源人工智能](../../appendix/glossary.md#term-open-source-ai) | `term-open-source-ai` | Open Source AI、开源 AI | 01-07 | 开放权重、参数 |
 | [数据泄漏](../../appendix/glossary.md#term-data-leakage) | `term-data-leakage` | Data Leakage、数据泄露 | 02-02 | 特征、标签、测试集 |
+| [欠拟合](../../appendix/glossary.md#term-underfitting) | `term-underfitting` | Underfitting | 02-05 | 训练集、过拟合 |
+| [验证集](../../appendix/glossary.md#term-validation-set) | `term-validation-set` | Validation Set | 02-05 | 训练集、测试集 |
