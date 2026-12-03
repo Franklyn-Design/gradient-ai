@@ -87,4 +87,4 @@ print("抽到书的次数", book_count)
 
 **本章词语**　[Python](../../appendix/glossary.md#term-python) · [解释器](../../appendix/glossary.md#term-interpreter) · [循环](../../appendix/glossary.md#term-loop)
 
-[← 第十九章　猜下一张词卡，概率表说了什么？](03-04-probability.md)　｜　[按词查找](../../appendix/glossary.md)　｜　[回到目录](../../README.md)
+[← 第十九章　猜下一张词卡，概率表说了什么？](03-04-probability.md)　｜　[按词查找](../../appendix/glossary.md)　｜　[回到目录](../../README.md)　｜　[第二十一章　让电脑沿着坡度改一次报价 →](03-06-autograd.md)

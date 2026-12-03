@@ -1,8 +1,10 @@
 # 出版进度
 
-第一、二部已齐，第三部已完成 03-05。下一篇 [03-06 NumPy 与 PyTorch 入门](plans/03-06/outline.md) 已存[完整实战待审稿](plans/03-06/draft.md)和[待审起步脚本](plans/03-06/estimate.py)，接续时配词条、实测并双审。术语随章补齐。00-01 的阅读路线已体现在首页，00-03 入门自测已上线，00-02 路线图随主线扩展。
+第一、二部已齐，第三部已完成 03-06。下一篇 [03-07 为什么 AI 离不开 GPU](plans/03-07/outline.md) 已存[食堂计时完整待审稿](plans/03-07/draft.md)，需配词条和分部通读。本章完成后需通读第三部再进入第四部。术语随章补齐。00-01 的阅读路线已体现在首页，00-03 入门自测已上线，00-02 路线图随主线扩展。
 
 ## 已出版篇目
+
+- [03-06 让电脑沿着坡度改一次报价](archive/03-06-autograd/)
 
 - [03-05 把抽签记录交给电脑，能数对几张？](archive/03-05-python/)
 
@@ -134,3 +136,7 @@
 | [Python 编程语言](../../appendix/glossary.md#term-python) | `term-python` | Python | 03-05 | 无 |
 | [解释器](../../appendix/glossary.md#term-interpreter) | `term-interpreter` | Interpreter | 03-05 | Python |
 | [循环](../../appendix/glossary.md#term-loop) | `term-loop` | Loop | 03-05 | Python |
+| [NumPy 数值计算库](../../appendix/glossary.md#term-numpy) | `term-numpy` | NumPy | 03-06 | Python |
+| [PyTorch 计算框架](../../appendix/glossary.md#term-pytorch) | `term-pytorch` | PyTorch | 03-06 | Python |
+| [张量](../../appendix/glossary.md#term-tensor) | `term-tensor` | Tensor | 03-06 | 向量 |
+| [自动求导](../../appendix/glossary.md#term-automatic-differentiation) | `term-automatic-differentiation` | Automatic Differentiation | 03-06 | 导数 |

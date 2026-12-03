@@ -1,0 +1,10 @@
+{
+  "files": {
+    "README.md": "75e622aded9eddcb6a7e7986b12c53727d883090a403a6dd04ab5236aab7f5d2",
+    "appendix/glossary.md": "f117d5a9faf5bd1979e662dec79f2d9ff778be5d237e1c49fe75128463c666b6",
+    "code/03-06-autograd/estimate.py": "6b4419cdd96c5bf6a224b8e6a7bb94a6938f8a9298c0e2497d59ea53f7bef381",
+    "docs/03-toolbox/03-05-python.md": "8ba2b34ac887ae95fece9f06ecff337b50bfe5594a0ac7e8cc52577d6077ecc1",
+    "docs/03-toolbox/03-06-autograd.md": "ba7a0829b4a51ba4fe7f25920004c71d2c22711a2d138eaf8afc6a4150ee5c88"
+  },
+  "version": "b0ffe939b37ca49a87bc410bbd45602383c09ec0c4f4535b6b0d7234e159e8fc"
+}

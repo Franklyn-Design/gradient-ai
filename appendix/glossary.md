@@ -9,6 +9,21 @@
 <a id="letter-a"></a>
 ## A
 
+<a id="term-automatic-differentiation"></a>
+### Automatic Differentiation
+
+| 项目 | 内容 |
+|---|---|
+| 全称 | Automatic Differentiation |
+| 中文 | 自动求导 |
+| 读音 | /ˌɔːtəˈmætɪk ˌdɪfəˌrɛnʃiˈeɪʃən/，近似“奥特马蒂克·迪弗伦希埃申”。 |
+| 别名 | 自动求导 |
+| 一句话 | 在程序执行的基本运算上应用求导规则，组合得到结果对输入的[导数](#term-derivative)。 |
+| 小白类比 | 沿报价变成分数的各个动作，逐步合成旋钮对最终分数的影响。 |
+| 难度 | ⭐⭐☆☆☆ |
+| 首次讲解 | [第二十一章　自动求导](../docs/03-toolbox/03-06-autograd.md#trace) |
+| 相关词 | [导数](#term-derivative)、[梯度](#term-gradient) |
+
 <a id="term-accuracy"></a>
 ### Accuracy
 
@@ -800,6 +815,21 @@
 <a id="letter-n"></a>
 ## N
 
+<a id="term-numpy"></a>
+### NumPy
+
+| 项目 | 内容 |
+|---|---|
+| 全称 | NumPy |
+| 中文 | NumPy 数值计算库 |
+| 读音 | /ˈnʌmpaɪ/，近似“南派”。 |
+| 别名 | NumPy 数值计算库 |
+| 一句话 | [Python](#term-python) 的数组计算库，能对成组数字使用同一个运算。 |
+| 小白类比 | 把两笔面积放在一列，一次算出两笔报价。 |
+| 难度 | ⭐⭐☆☆☆ |
+| 首次讲解 | [第二十一章　NumPy 数值计算库](../docs/03-toolbox/03-06-autograd.md#arrays) |
+| 相关词 | [Python](#term-python) |
+
 <a id="term-neural-network"></a>
 ### Neural Network
 
@@ -869,6 +899,21 @@
 
 <a id="letter-p"></a>
 ## P
+
+<a id="term-pytorch"></a>
+### PyTorch
+
+| 项目 | 内容 |
+|---|---|
+| 全称 | PyTorch |
+| 中文 | PyTorch 计算框架 |
+| 读音 | /ˈpaɪtɔːrtʃ/，近似“派托奇”。 |
+| 别名 | PyTorch 计算框架 |
+| 一句话 | 可用[张量](#term-tensor)做数值运算并对支持的运算[自动求导](#term-automatic-differentiation)的软件框架。 |
+| 小白类比 | 记录报价怎样一步步变成分数，再沿这些步骤追问加价的影响。 |
+| 难度 | ⭐⭐☆☆☆ |
+| 首次讲解 | [第二十一章　PyTorch 计算框架](../docs/03-toolbox/03-06-autograd.md#trace) |
+| 相关词 | [张量](#term-tensor)、[自动求导](#term-automatic-differentiation) |
 
 <a id="term-python"></a>
 ### Python
@@ -1145,6 +1190,21 @@
 <a id="letter-t"></a>
 ## T
 
+<a id="term-tensor"></a>
+### Tensor
+
+| 项目 | 内容 |
+|---|---|
+| 全称 | Tensor |
+| 中文 | 张量 |
+| 读音 | /ˈtɛnsər/，近似“滕瑟尔”。 |
+| 别名 | 张量 |
+| 一句话 | 在本书的计算场景中，按零个或多个方向组织数字的计算对象。 |
+| 小白类比 | 一个数可以单放，一排数也可以按位置整齐存放。 |
+| 难度 | ⭐⭐☆☆☆ |
+| 首次讲解 | [第二十一章　张量](../docs/03-toolbox/03-06-autograd.md#trace) |
+| 相关词 | [向量](#term-vector) |
+
 <a id="term-temperature"></a>
 ### Temperature
 
@@ -1402,7 +1462,7 @@
 
 - **基础**　[人工智能](#term-ai)　[专家系统](#term-expert-system)　[机器学习](#term-machine-learning)　[深度学习](#term-deep-learning)　[数据集](#term-dataset)　[样本](#term-example)　[特征](#term-feature)　[标签](#term-label)　[训练](#term-training)　[推理](#term-inference)　[训练集](#term-training-set)　[验证集](#term-validation-set)　[测试集](#term-test-set)　[数据泄漏](#term-data-leakage)
 - **[模型](#term-model)**　[模型](#term-model)　[参数](#term-parameter)　[超参数](#term-hyperparameter)　[神经网络](#term-neural-network)　[损失函数](#term-loss-function)　[梯度](#term-gradient)　[梯度下降](#term-gradient-descent)　[学习率](#term-learning-rate)　[批次](#term-batch)　[训练轮次](#term-epoch)　[欠拟合](#term-underfitting)　[过拟合](#term-overfitting)　[泛化](#term-generalization)
-- **编程工具**　[Python 编程语言](#term-python)　[解释器](#term-interpreter)　[循环](#term-loop)
+- **编程工具**　[NumPy 数值计算库](#term-numpy)　[PyTorch 计算框架](#term-pytorch)　[张量](#term-tensor)　[自动求导](#term-automatic-differentiation)　[Python 编程语言](#term-python)　[解释器](#term-interpreter)　[循环](#term-loop)
 - **数学工具**　[概率](#term-probability)　[概率分布](#term-probability-distribution)　[条件概率](#term-conditional-probability)　[导数](#term-derivative)　[偏导数](#term-partial-derivative)　[矩阵](#term-matrix)　[矩阵乘法](#term-matrix-multiplication)　[向量](#term-vector)　[欧氏距离](#term-euclidean-distance)
 - **分类结果**　[准确率](#term-accuracy)　[精确率](#term-precision)　[召回率](#term-recall)
 - **学习方式**　[监督学习](#term-supervised-learning)　[无监督学习](#term-unsupervised-learning)　[自监督学习](#term-self-supervised-learning)　[强化学习](#term-reinforcement-learning)
