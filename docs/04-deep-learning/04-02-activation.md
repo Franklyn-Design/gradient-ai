@@ -102,4 +102,4 @@ xychart-beta
 
 **本章词语**　[激活函数](../../appendix/glossary.md#term-activation-function) · [整流线性单元](../../appendix/glossary.md#term-relu)
 
-[← 第二十三章　估价器中间的两格数，究竟做了什么？](04-01-neurons.md)　｜　[按词查找](../../appendix/glossary.md)　｜　[回到目录](../../README.md)
+[← 第二十三章　估价器中间的两格数，究竟做了什么？](04-01-neurons.md)　｜　[按词查找](../../appendix/glossary.md)　｜　[回到目录](../../README.md)　｜　[第二十五章　报价多出两元，往回该查哪几个数？ →](04-03-backprop.md)

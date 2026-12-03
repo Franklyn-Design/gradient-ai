@@ -1,8 +1,10 @@
 # 出版进度
 
-第一至三部已齐，第四部已完成 04-02。下一篇 [04-03 反向传播](plans/04-03/outline.md) 已存[报价公司手算练习草稿](plans/04-03/draft.md)。术语随章补齐。00-01 阅读路线在首页，00-03 自测已上线，00-02 路线图随主线扩展。
+第一至三部已齐，第四部已完成 04-03。下一篇 [04-04 训练技巧](plans/04-04/outline.md) 已存[可接续的正文草稿](plans/04-04/draft.md)。术语随章补齐。00-01 阅读路线在首页，00-03 自测已上线，00-02 路线图随主线扩展。
 
 ## 已出版篇目
+
+- [04-03 报价多出两元，往回该查哪几个数？](archive/04-03-backprop/)
 
 - [04-02 把那道“负数归零”的规矩擦掉，会怎样？](archive/04-02-activation/)
 
@@ -155,3 +157,5 @@
 | [隐藏层](../../appendix/glossary.md#term-hidden-layer) | `term-hidden-layer` | Hidden Layer | 04-01 | 人工神经元 |
 | [激活函数](../../appendix/glossary.md#term-activation-function) | `term-activation-function` | Activation Function | 04-02 | 人工神经元 |
 | [整流线性单元](../../appendix/glossary.md#term-relu) | `term-relu` | Rectified Linear Unit、ReLU | 04-02 | 激活函数 |
+| [反向传播](../../appendix/glossary.md#term-backpropagation) | `term-backpropagation` | Backpropagation | 04-03 | 链式法则 |
+| [链式法则](../../appendix/glossary.md#term-chain-rule) | `term-chain-rule` | Chain Rule | 04-03 | 梯度 |

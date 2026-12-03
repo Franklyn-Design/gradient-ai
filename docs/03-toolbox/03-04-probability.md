@@ -60,7 +60,7 @@ flowchart LR
 
 仍从原来的三格出发。补充一个条件，已经写下“笔”时，句号的机会只有 0.2，其余机会分给别的接法。现在限定比较“笔。”和“书。”两条指定路径。前者拿到 0.5 × 0.2 = 0.10，后者是 0.24。第一步领先的“笔”，在这场两步比较里落后。这里没有穷举所有两步接法，因此谁是全场第一，还不能断言。
 
-一般地，给定开头，某一串指定[词元](../../appendix/glossary.md#term-token)出现的[概率](../../appendix/glossary.md#term-probability)，等于按顺序把每一步在相应前文下的[条件概率](../../appendix/glossary.md#term-conditional-probability)乘起来。这是[概率](../../appendix/glossary.md#term-probability)的链式法则。它允许后一步强烈依赖前一步。纸签每轮放回，保证新抽的数字重新等可能；数字对应哪个字仍由前文决定。把第二轮也照抄成旧表，就抹掉了语言里要研究的这种依赖。[《动手学深度学习》语言模型一节](https://d2l.ai/chapter_recurrent-neural-networks/language-model.html)
+一般地，给定开头，某一串指定[词元](../../appendix/glossary.md#term-token)出现的[概率](../../appendix/glossary.md#term-probability)，等于按顺序把每一步在相应前文下的[条件概率](../../appendix/glossary.md#term-conditional-probability)乘起来。这是[概率](../../appendix/glossary.md#term-probability)的链式分解。它允许后一步强烈依赖前一步。纸签每轮放回，保证新抽的数字重新等可能；数字对应哪个字仍由前文决定。把第二轮也照抄成旧表，就抹掉了语言里要研究的这种依赖。[《动手学深度学习》语言模型一节](https://d2l.ai/chapter_recurrent-neural-networks/language-model.html)
 
 **专家视角。** 如果一向只选机会最大的一项，在固定的表和固定的并列处理规则下容易复现选择，却不会展示其他可行接法。按表抽取能展示多种接法，也会把少见、甚至不合场景的字抽出来。比较两种选法，可以先固定通知的开头与[模型](../../appendix/glossary.md#term-model)，只改变选择规则，查看一批结果。若目标是核对活动要求，两种选法都需要外部事实作依据。生成工具的文档也把逐步选最高项和按分布抽取列为不同策略。[Transformers 生成策略文档](https://huggingface.co/docs/transformers/generation_strategies)
 

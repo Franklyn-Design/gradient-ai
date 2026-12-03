@@ -1,0 +1,10 @@
+{
+  "files": {
+    "README.md": "bb958a3a0278a4033c4825a7d37c6df438c9c005f0beec54f5bd238f8afe85d3",
+    "appendix/glossary.md": "45585d63dec0d5190959ca6904521aa8b1e7a2b5e33c22e498e2fd5e2ab3731a",
+    "docs/03-toolbox/03-04-probability.md": "d8756636215d006c1974b2aec3843e20635d12cf7dc05a2668d84725176becea",
+    "docs/04-deep-learning/04-02-activation.md": "6733f5bfe694f3aa9012ee5d6c7fcd53c86edc719e300636ec6fc44ff6527218",
+    "docs/04-deep-learning/04-03-backprop.md": "a93309da2ae46cfb2893be66664a2528be16190741cbfd0462d1c9bf7347a8af"
+  },
+  "version": "95b5316d3484aabf03dd9d941d26d36b366db5e443004cadd7cf4846ca9a9d91"
+}

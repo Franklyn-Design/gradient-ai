@@ -152,6 +152,21 @@
 <a id="letter-b"></a>
 ## B
 
+<a id="term-backpropagation"></a>
+### Backpropagation
+
+| 项目 | 内容 |
+|---|---|
+| 全称 | Backpropagation |
+| 中文 | 反向传播 |
+| 读音 | /ˌbækˌprɑːpəˈɡeɪʃən/，近似“巴克普罗珀盖申”。 |
+| 别名 | 反向传播 |
+| 一句话 | 从输出往回应用[链式法则](#term-chain-rule)，沿计算图求出标量结果相对各个输入或[参数](#term-parameter)的[导数](#term-derivative)。 |
+| 小白类比 | 从打分处倒查每段报价规则，把末端的倍率翻译成各个旋钮的局部影响。 |
+| 难度 | ⭐⭐☆☆☆ |
+| 首次讲解 | [第二十五章　反向传播](../docs/04-deep-learning/04-03-backprop.md#back) |
+| 相关词 | [自动求导](#term-automatic-differentiation)、[梯度](#term-gradient) |
+
 <a id="term-bias"></a>
 ### Bias
 
@@ -201,6 +216,21 @@
 
 <a id="letter-c"></a>
 ## C
+
+<a id="term-chain-rule"></a>
+### Chain Rule
+
+| 项目 | 内容 |
+|---|---|
+| 全称 | Chain Rule |
+| 中文 | 链式法则 |
+| 读音 | /tʃeɪn ruːl/，近似“切恩·鲁尔”。 |
+| 别名 | 链式法则 |
+| 一句话 | 复合计算中沿路径乘各段局部变化率，同一输入通往输出的多条路径贡献相加。 |
+| 小白类比 | 计费份数先影响报价，再从报价传到错分，两段倍率要接起来。 |
+| 难度 | ⭐⭐☆☆☆ |
+| 首次讲解 | [第二十五章　链式法则](../docs/04-deep-learning/04-03-backprop.md#back) |
+| 相关词 | [导数](#term-derivative)、[反向传播](#term-backpropagation) |
 
 <a id="term-cpu"></a>
 ### CPU
@@ -1599,7 +1629,7 @@
 - **[模型](#term-model)**　[模型](#term-model)　[参数](#term-parameter)　[超参数](#term-hyperparameter)　[神经网络](#term-neural-network)　[损失函数](#term-loss-function)　[梯度](#term-gradient)　[梯度下降](#term-gradient-descent)　[学习率](#term-learning-rate)　[批次](#term-batch)　[训练轮次](#term-epoch)　[欠拟合](#term-underfitting)　[过拟合](#term-overfitting)　[泛化](#term-generalization)
 - **编程工具**　[NumPy 数值计算库](#term-numpy)　[PyTorch 计算框架](#term-pytorch)　[张量](#term-tensor)　[自动求导](#term-automatic-differentiation)　[Python 编程语言](#term-python)　[解释器](#term-interpreter)　[循环](#term-loop)
 - **计算硬件**　[中央处理器](#term-cpu)　[显存](#term-video-memory)　[内存带宽](#term-memory-bandwidth)
-- **网络结构**　[激活函数](#term-activation-function)　[整流线性单元](#term-relu)　[人工神经元](#term-artificial-neuron)　[权重](#term-weight)　[偏置](#term-bias)　[隐藏层](#term-hidden-layer)
+- **网络结构**　[反向传播](#term-backpropagation)　[链式法则](#term-chain-rule)　[激活函数](#term-activation-function)　[整流线性单元](#term-relu)　[人工神经元](#term-artificial-neuron)　[权重](#term-weight)　[偏置](#term-bias)　[隐藏层](#term-hidden-layer)
 - **数学工具**　[概率](#term-probability)　[概率分布](#term-probability-distribution)　[条件概率](#term-conditional-probability)　[导数](#term-derivative)　[偏导数](#term-partial-derivative)　[矩阵](#term-matrix)　[矩阵乘法](#term-matrix-multiplication)　[向量](#term-vector)　[欧氏距离](#term-euclidean-distance)
 - **分类结果**　[准确率](#term-accuracy)　[精确率](#term-precision)　[召回率](#term-recall)
 - **学习方式**　[监督学习](#term-supervised-learning)　[无监督学习](#term-unsupervised-learning)　[自监督学习](#term-self-supervised-learning)　[强化学习](#term-reinforcement-learning)
