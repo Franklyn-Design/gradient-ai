@@ -88,4 +88,4 @@ flowchart TD
 还不能。借走和读完不同，本周和多周累计也不同。要记录目标对应的读完次数，并在适当的比较条件下检验选书办法。
 </details>
 
-[← 第十二章　为什么旧卡全对，新卡反而猜得差？](02-05-fitting.md)　｜　[按词查找](../../appendix/glossary.md)　｜　[回到目录](../../README.md)
+[← 第十二章　为什么旧卡全对，新卡反而猜得差？](02-05-fitting.md)　｜　[按词查找](../../appendix/glossary.md)　｜　[回到目录](../../README.md)　｜　[第十四章　助手读了我的信，就已经重新学过了吗？ →](02-07-training-and-inference.md)

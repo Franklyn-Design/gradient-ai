@@ -34,5 +34,6 @@
 | [第十一章　估价错了，该往哪边转旋钮？](docs/02-learning/02-04-gradient-descent.md) | 明明一直朝下坡走，怎么走了两步又回到了起点？ |
 | [第十二章　为什么旧卡全对，新卡反而猜得差？](docs/02-learning/02-05-fitting.md) | 三份成交记录该什么时候拆开，才知道选出的估价办法能不能用？ |
 | [第十三章　没有人逐题批改，还可以怎样学？](docs/02-learning/02-06-learning-signals.md) | 同样是推荐一本书，预测借阅和学会选书分别靠什么反馈？ |
+| [第十四章　助手读了我的信，就已经重新学过了吗？](docs/02-learning/02-07-training-and-inference.md) | 一张随信便条能改变分栏，能据此说所有来信的判断办法都更新了吗？ |
 
 [附录　术语速查](appendix/glossary.md)
