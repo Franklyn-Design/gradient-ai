@@ -6,7 +6,7 @@ import subprocess
 from pathlib import PurePosixPath
 
 PUBLIC = {"README.md", "ROADMAP.md", "CONTRIBUTING.md"}
-SECTIONS = {"docs", "code", "appendix", "assets"}
+SECTIONS = {"docs", "code", "appendix", "assets", "en"}
 NOTES = ("outline.md", "terms.md", "selfcheck.md", "glossary-update.md", "changes.md")
 
 

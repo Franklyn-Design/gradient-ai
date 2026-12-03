@@ -4,6 +4,8 @@
 
 ## 已出版篇目
 
+- [第一至四部中英双语版、入门自测与完整词典](archive/english-edition/)
+
 - [前言、四部导读、篇幅与引用释读](archive/preface-reader-edition/)
 
 - [第四部全九章；新增第 27–31 章及五个实验](archive/fourth-complete/)

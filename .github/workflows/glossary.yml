@@ -11,6 +11,8 @@ jobs:
           fetch-depth: 0
       - name: 核对本版篇幅
         run: python3 .github/scripts/book_extent.py
+      - name: 核对双语版
+        run: python3 .github/scripts/check_english.py
       - name: 核对术语
         run: python3 .github/scripts/check_glossary.py
       - name: 核对出版提交与同版双审
