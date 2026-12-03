@@ -1,8 +1,10 @@
 # 出版进度
 
-第一、二部正文均已齐，下一篇 [03-01 三张人物卡，哪两张更相近？](plans/03-01/outline.md) 开始第三部数学与编程工具箱。[人物卡练习初稿](plans/03-01/draft.md)已保存；补齐图示、来源、术语和自测后双审。术语随章补齐。00-01 的阅读路线已体现在首页，00-03 入门自测已上线，00-02 路线图随主线扩展。
+第一、二部已齐，第三部已完成 03-01。下一篇 [03-02 矩阵与矩阵乘法](plans/03-02/outline.md) 用两间活动室的配料表讲批量计算。术语随章补齐。00-01 的阅读路线已体现在首页，00-03 入门自测已上线，00-02 路线图随主线扩展。
 
 ## 已出版篇目
+
+- [03-01 三张人物卡，哪两张更相近？](archive/03-01-vectors/)
 
 - [02-08 两个分信员都对了八封，你选哪一个？](archive/02-08-classification-metrics/)
 
@@ -112,3 +114,5 @@
 | [准确率](../../appendix/glossary.md#term-accuracy) | `term-accuracy` | Accuracy | 02-08 | 测试集、标签 |
 | [精确率](../../appendix/glossary.md#term-precision) | `term-precision` | Precision、查准率 | 02-08 | 测试集、标签 |
 | [召回率](../../appendix/glossary.md#term-recall) | `term-recall` | Recall、查全率 | 02-08 | 测试集、标签 |
+| [向量](../../appendix/glossary.md#term-vector) | `term-vector` | Vector | 03-01 | 特征 |
+| [欧氏距离](../../appendix/glossary.md#term-euclidean-distance) | `term-euclidean-distance` | Euclidean Distance | 03-01 | 向量 |

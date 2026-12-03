@@ -259,6 +259,21 @@
 <a id="letter-e"></a>
 ## E
 
+<a id="term-euclidean-distance"></a>
+### Euclidean Distance
+
+| 项目 | 内容 |
+|---|---|
+| 全称 | Euclidean Distance |
+| 中文 | 欧氏距离 |
+| 读音 | /juːˈklɪdiən ˈdɪstəns/，近似“尤克利迪恩·迪斯滕斯”。 |
+| 别名 | 欧氏距离 |
+| 一句话 | 把对应坐标的差逐个平方，相加后再开平方，得到两组数在这套坐标里的直线距离。 |
+| 小白类比 | 两格相差 3 和 4 个数值单位，距离为 5。 |
+| 难度 | ⭐⭐☆☆☆ |
+| 首次讲解 | [第十六章　欧氏距离](../docs/03-toolbox/03-01-vectors.md#measuring-distance) |
+| 相关词 | [向量](#term-vector) |
+
 <a id="term-embedding"></a>
 ### Embedding
 
@@ -1160,6 +1175,21 @@
 <a id="letter-v"></a>
 ## V
 
+<a id="term-vector"></a>
+### Vector
+
+| 项目 | 内容 |
+|---|---|
+| 全称 | Vector |
+| 中文 | 向量 |
+| 读音 | /ˈvektɚ/，近似“韦克特”。 |
+| 别名 | 向量 |
+| 一句话 | 在本书的数值例子中，按约定的坐标顺序写下的一组数，可逐项参与运算。 |
+| 小白类比 | 把人物卡按同一表头抄成三个数；没有表头就很难认出每个数指什么。 |
+| 难度 | ⭐⭐☆☆☆ |
+| 首次讲解 | [第十六章　向量](../docs/03-toolbox/03-01-vectors.md#person-vector) |
+| 相关词 | [特征](#term-feature) |
+
 <a id="term-validation-set"></a>
 ### Validation Set
 
@@ -1222,6 +1252,7 @@
 
 - **基础**　[人工智能](#term-ai)　[专家系统](#term-expert-system)　[机器学习](#term-machine-learning)　[深度学习](#term-deep-learning)　[数据集](#term-dataset)　[样本](#term-example)　[特征](#term-feature)　[标签](#term-label)　[训练](#term-training)　[推理](#term-inference)　[训练集](#term-training-set)　[验证集](#term-validation-set)　[测试集](#term-test-set)　[数据泄漏](#term-data-leakage)
 - **[模型](#term-model)**　[模型](#term-model)　[参数](#term-parameter)　[超参数](#term-hyperparameter)　[神经网络](#term-neural-network)　[损失函数](#term-loss-function)　[梯度](#term-gradient)　[梯度下降](#term-gradient-descent)　[学习率](#term-learning-rate)　[批次](#term-batch)　[训练轮次](#term-epoch)　[欠拟合](#term-underfitting)　[过拟合](#term-overfitting)　[泛化](#term-generalization)
+- **数学工具**　[向量](#term-vector)　[欧氏距离](#term-euclidean-distance)
 - **分类结果**　[准确率](#term-accuracy)　[精确率](#term-precision)　[召回率](#term-recall)
 - **学习方式**　[监督学习](#term-supervised-learning)　[无监督学习](#term-unsupervised-learning)　[自监督学习](#term-self-supervised-learning)　[强化学习](#term-reinforcement-learning)
 - **语言**　[大模型](#term-large-model)　[语言模型](#term-language-model)　[词元](#term-token)　[分词器](#term-tokenizer)　[嵌入](#term-embedding)　[注意力](#term-attention)　[Transformer 架构](#term-transformer)　[上下文窗口](#term-context-window)　[预训练](#term-pretraining)　[微调](#term-fine-tuning)　[解码](#term-decoding)　[温度](#term-temperature)
