@@ -19,10 +19,9 @@
   margin: 0; min-width: 0; pointer-events: none;
 }
 .masthead-portrait img {
-  position: absolute; bottom: 0; left: 50%; transform: translateX(-50%);
-  display: block; width: auto; max-width: 100%; height: calc(100% - 1.3rem);
-  object-fit: contain; object-position: center bottom;
-  mask-image: linear-gradient(to right, #000 91%, transparent);
+  position: absolute; right: 0; bottom: 0;
+  display: block; width: 100%; height: calc(100% - 1.3rem);
+  object-fit: contain; object-position: right bottom;
 }
 .colophon { border-top: 1px solid var(--line); margin-top: 3rem; padding-top: 2rem; }
 .catalog .colophon h2 { font-size: 1.6rem; }
@@ -40,18 +39,13 @@
   .contributors { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (max-width: 650px) {
-  .hero-inner { grid-template-columns: 1fr; gap: 0; position: relative; }
-  .intro { padding: 2rem 0 1.55rem; }
-  .intro h1 { width: 59%; margin-bottom: 1.5rem; }
-  .masthead-portrait {
-    position: absolute; inset: .5rem 0 auto auto; width: 36%; height: 9.9rem;
-    mask-image: linear-gradient(to bottom, #000 85%, transparent);
-  }
-  .masthead-portrait img { left: auto; right: 0; height: 100%; transform: none; object-position: right bottom; }
-  .lead { max-width: 32rem; }
+  .hero-inner { grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); gap: .6rem; }
+  .intro { padding: 1.65rem 0; }
+  .intro h1 { font-size: clamp(2rem, 8vw, 3rem); }
+  .masthead-portrait img { height: calc(100% - .75rem); }
+  .buttons { flex-wrap: wrap; }
   .masthead-byline { margin-top: .85rem; }
 }
 @media (max-width: 440px) {
   .contributors { grid-template-columns: 1fr; gap: 1.3rem; }
-  .masthead-portrait { height: 9.2rem; }
 }
