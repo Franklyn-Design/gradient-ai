@@ -77,4 +77,4 @@
 
 </details>
 
-[← 第三章　必会 60 词速查](01-03-sixty-terms.md)　｜　[附录　按词查找](../../appendix/glossary.md)　｜　[回到目录](../../README.md)
+[← 第三章　必会 60 词速查](01-03-sixty-terms.md)　｜　[下一章　一张通知，四种不同的“能不能答” →](01-05-capabilities.md)　｜　[附录　按词查找](../../appendix/glossary.md)　｜　[回到目录](../../README.md)
