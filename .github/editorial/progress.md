@@ -1,8 +1,10 @@
 # 出版进度
 
-主线已完成至 01-06。下一篇 [01-07 产品、模型与公司](plans/01-07/outline.md) 以官方历史发布为例，收束本部。术语随章补齐。00-01 的阅读路线已体现在首页，00-03 入门自测已上线，00-02 路线图随主线扩展。
+第一部 01-01 至 01-07 已齐。下一篇 [02-01 把一张成交单盖住，还能估出价格吗？](plans/02-01/outline.md) 开始第二部。术语随章补齐。00-01 的阅读路线已体现在首页，00-03 入门自测已上线，00-02 路线图随主线扩展。
 
 ## 已出版篇目
+
+- [01-07 我用的是 ChatGPT，还是 OpenAI？](archive/01-07-product-model-organization/)
 
 - [01-06 第一次用好 AI 助手](archive/01-06-first-assistant/)
 
@@ -83,3 +85,4 @@
 | [部署](../../appendix/glossary.md#term-deployment) | `term-deployment` | Deployment、部署 | 01-03 | 推理（前文已讲或本条当场解释） |
 | [对齐](../../appendix/glossary.md#term-alignment) | `term-alignment` | Alignment、对齐 | 01-03 | 模型（前文已讲或本条当场解释） |
 | [模型卡](../../appendix/glossary.md#term-model-card) | `term-model-card` | Model Card、模型说明卡 | 01-04 | 模型 |
+| [开源人工智能](../../appendix/glossary.md#term-open-source-ai) | `term-open-source-ai` | Open Source AI、开源 AI | 01-07 | 开放权重、参数 |

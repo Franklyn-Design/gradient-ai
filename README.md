@@ -20,6 +20,7 @@
 | [第四章　听懂一段产品介绍](docs/01-basics/01-04-product-claims.md) | 72.7B、128K 和“能调用工具”，分别承诺了什么？ |
 | [第五章　一张通知，四种不同的“能不能答”](docs/01-basics/01-05-capabilities.md) | 从通知里能推算退款资格，能从同一张纸上看出已经到账吗？ |
 | [第六章　第一次用好 AI 助手](docs/01-basics/01-06-first-assistant.md) | 怎么把一张便签交给下一班，又不凭空指定搬投影仪的人？ |
+| [第七章　我用的是 ChatGPT，还是 OpenAI？](docs/01-basics/01-07-product-model-organization.md) | 只看聊天窗口的名字，能知道这一次是谁生成了回答吗？ |
 
 初次接触这个话题，可以顺着每章的例子读到“动手试试”，做完再翻页。写过程序的读者，可以先做第一章的分信实验，看看自己的规则在哪封邮件上失手。熟悉这个领域的读者，可以直接从[第一章的进阶讨论](docs/01-basics/01-01-learning.md#tradeoffs)进入，比较误分的代价与选择[模型](appendix/glossary.md#term-model)的依据。
 

@@ -104,4 +104,4 @@ flowchart LR
 
 **本章词语**　[提示词](../../appendix/glossary.md#term-prompt) · [语言模型](../../appendix/glossary.md#term-language-model)
 
-[← 第五章　一张通知，四种不同的“能不能答”](01-05-capabilities.md)　｜　[按词查找](../../appendix/glossary.md)　｜　[回到目录](../../README.md)
+[← 第五章　一张通知，四种不同的“能不能答”](01-05-capabilities.md)　｜　[按词查找](../../appendix/glossary.md)　｜　[回到目录](../../README.md)　｜　[第七章　我用的是 ChatGPT，还是 OpenAI？ →](01-07-product-model-organization.md)

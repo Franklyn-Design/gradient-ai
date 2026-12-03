@@ -684,6 +684,22 @@
 <a id="letter-o"></a>
 ## O
 
+<a id="term-open-source-ai"></a>
+### Open Source AI
+
+| 项目 | 内容 |
+|---|---|
+| 全称 | Open Source Artificial Intelligence |
+| 中文 | 开源人工智能 |
+| 读音 | Open Source /ˌoʊpən ˈsɔrs/，近似“欧喷·索尔斯”，后两字母逐个读 A-I。 |
+| 别名 | 开源 AI |
+| 一句话 | 按 OSI 1.0 定义，系统须赋予使用、研究、修改和分享的自由，并以可供修改的形式提供所要求的数据说明、代码和[参数](#term-parameter)。 |
+| 小白类比 | 借到一台能放映的机器，你可以看电影；要让别人研究它、改动它并分享改好的机器，还得给足资料、部件和相应的权利。 |
+| 难度 | ⭐⭐☆☆☆ |
+| 首次讲解 | [第七章　可以把它搬到自己的电脑上吗？](../docs/01-basics/01-07-product-model-organization.md#open-source-ai) |
+| 相关词 | [开放权重](#term-open-weights) · [模型](#term-model) · [OSI 定义原文](https://opensource.org/ai/open-source-ai-definition) |
+
+
 <a id="term-open-weights"></a>
 ### Open Weights
 
@@ -1054,7 +1070,7 @@
 - **[模型](#term-model)**　[模型](#term-model)　[参数](#term-parameter)　[超参数](#term-hyperparameter)　[神经网络](#term-neural-network)　[损失函数](#term-loss-function)　[梯度](#term-gradient)　[梯度下降](#term-gradient-descent)　[学习率](#term-learning-rate)　[批次](#term-batch)　[训练轮次](#term-epoch)　[过拟合](#term-overfitting)　[泛化](#term-generalization)
 - **语言**　[大模型](#term-large-model)　[语言模型](#term-language-model)　[词元](#term-token)　[分词器](#term-tokenizer)　[嵌入](#term-embedding)　[注意力](#term-attention)　[Transformer 架构](#term-transformer)　[上下文窗口](#term-context-window)　[预训练](#term-pretraining)　[微调](#term-fine-tuning)　[解码](#term-decoding)　[温度](#term-temperature)
 - **应用**　[提示词](#term-prompt)　[应用程序编程接口](#term-api)　[检索增强生成](#term-rag)　[切块](#term-chunking)　[检索](#term-retrieval)　[向量数据库](#term-vector-database)　[重排](#term-reranking)　[幻觉](#term-hallucination)　[工具调用](#term-tool-calling)　[智能体](#term-agent)　[工作流](#term-workflow)　[评测集](#term-evaluation-set)
-- **行业用语**　[模型卡](#term-model-card)　[大语言模型](#term-llm)　[参数量](#term-parameter-count)　[开放权重](#term-open-weights)　[多模态](#term-multimodal)　[混合专家模型](#term-moe)　[量化](#term-quantization)　[图形处理器](#term-gpu)　[延迟](#term-latency)　[吞吐量](#term-throughput)　[基准测试](#term-benchmark)　[部署](#term-deployment)　[对齐](#term-alignment)
+- **行业用语**　[模型卡](#term-model-card)　[大语言模型](#term-llm)　[参数量](#term-parameter-count)　[开放权重](#term-open-weights)　[开源人工智能](#term-open-source-ai)　[多模态](#term-multimodal)　[混合专家模型](#term-moe)　[量化](#term-quantization)　[图形处理器](#term-gpu)　[延迟](#term-latency)　[吞吐量](#term-throughput)　[基准测试](#term-benchmark)　[部署](#term-deployment)　[对齐](#term-alignment)
 
 ## 延伸阅读
 
