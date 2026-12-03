@@ -93,6 +93,13 @@ function rewriteLinks(article,path,ref) {
     else if(readable(file) && file.startsWith("code/")) a.href="book/"+file;
     else a.href=gitRoot+"/blob/"+ref+"/"+file+target.hash;
   }
+  // Chinese full-width spaces can hang past the screen between chapter links.
+  for (const anchor of article.querySelectorAll("p > a + a")) {
+    const separator = anchor.previousSibling;
+    if (separator?.nodeType === Node.TEXT_NODE && separator.textContent.trim() === "｜") {
+      separator.textContent = " ｜ ";
+    }
+  }
   for(const img of article.querySelectorAll("img[src]")){
     const dest=new URL(img.getAttribute("src"),new URL(path,"https://book.invalid/"));
     if(dest.origin==="https://book.invalid") img.src=rawRoot+ref+dest.pathname;
@@ -127,13 +134,35 @@ marked.use({ extensions: [{
   }
 }] });
 
+function setupReadingSize(article) {
+  const control = $("reading-size");
+  const key = "gradient.readingSize";
+  try {
+    const saved = Number(localStorage.getItem(key));
+    if (Number.isInteger(saved) && saved >= Number(control.min) && saved <= Number(control.max)) {
+      control.value = String(saved);
+    }
+  } catch { /* The control still works without storage. */ }
+  function apply() {
+    const size = control.valueAsNumber;
+    article.style.setProperty("--reading-size", (size / 16) + "rem");
+    $("size-value").value = size + " px";
+    control.setAttribute("aria-valuetext", size + " 像素");
+  }
+  control.addEventListener("input", () => {
+    apply();
+    try { localStorage.setItem(key, control.value); } catch { /* Optional preference. */ }
+  });
+  apply();
+}
+
 async function main(){
   const saved=await fetchText("book/README.md");
   const parts=contents(saved);
   if (!requested || requested==="README.md"){
     showCatalog(parts);
     $("filter").addEventListener("input",e=>showCatalog(parts,e.target.value));
-    if(location.hash==="#contents") $("contents").scrollIntoView();
+    if (["#contents", "#music-credits", "#credits-title"].includes(location.hash)) $(location.hash.slice(1)).scrollIntoView();
     return;
   }
   $("hero").hidden=true;$("contents").hidden=true;$("reader").hidden=false;sidebar(parts);
@@ -143,6 +172,8 @@ async function main(){
     throw Error("这一页不在本书目录中。");
   }
   const md=await fetchText("book/"+requested);
+  setupReadingSize(article);
+  setupReadingMusic();
   if(!requested.endsWith(".md")){
     const pre=element("pre"),code=element("code",md);pre.append(code);article.append(pre);return;
   }
@@ -155,7 +186,6 @@ async function main(){
       });
     }
   }
-  setupReadingMusic();
   document.title=(article.querySelector("h1")?.textContent || "阅读")+" · Gradient";
   rewriteLinks(article,requested,"main");
   const practice = await import("./practice.js").catch(() => null);

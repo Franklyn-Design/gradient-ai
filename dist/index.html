@@ -11,17 +11,8 @@
     <div><dt>项目协作</dt><dd>Google Antigravity</dd></div>
   </dl>
   <p class="platforms"><strong>技术平台</strong>书稿和版本记录托管在 GitHub。公开阅读站由 Cloudflare Pages 托管。</p>
-</section></section>
-<div class="layout shell" id="reader" hidden><aside>
-<section class="reading-music" id="reading-music" aria-label="轻音乐" hidden>
-  <div class="music-bar">
-    <div><strong>轻音乐</strong><span id="music-track" aria-live="polite"></span></div>
-    <button type="button" id="music-toggle" aria-label="播放轻音乐">播放</button>
-  </div>
-  <audio id="music-audio" preload="none"></audio>
-  <p id="music-message" role="status" hidden></p>
-  <details class="music-credits">
-    <summary>曲目与署名</summary>
+  <section id="music-credits" aria-labelledby="music-credits-title">
+    <h3 id="music-credits-title">阅读配乐</h3>
     <p>埃里克·萨蒂作曲，Kevin MacLeod 演奏。三首《裸舞曲》依次循环。</p>
     <ol>
       <li><a href="https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100787" data-file="assets/music/gymnopedie-1.mp3">Gymnopedie No. 1</a></li>
@@ -29,8 +20,23 @@
       <li><a href="https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100785" data-file="assets/music/gymnopedie-3.mp3">Gymnopedie No. 3</a></li>
     </ol>
     <p>录音来自 Incompetech，按 <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权。</p>
-  </details>
+  </section>
+</section></section>
+<div class="layout shell" id="reader" hidden><aside class="reader-tools" aria-label="阅读设置与目录">
+<section class="reading-music" id="reading-music" aria-label="轻音乐" hidden>
+  <div class="music-bar">
+    <strong>轻音乐</strong><span id="music-track" lang="en" aria-live="polite"></span>
+    <button type="button" id="music-toggle" aria-label="播放轻音乐">播放</button>
+  </div>
+  <audio id="music-audio" preload="none"></audio>
+  <p id="music-message" role="status" hidden></p>
+
 </section>
+<div class="font-setting">
+  <label for="reading-size">文字大小</label>
+  <input type="range" id="reading-size" min="16" max="26" step="1" value="20" aria-controls="article">
+  <output for="reading-size" id="size-value">20 px</output>
+</div>
 <details id="shelf"><summary>本书目录</summary><div id="shelf-list"></div></details></aside><article id="article" tabindex="-1"></article></div>
 <p id="notice" class="shell" role="status"></p></main><footer><div class="bar"><a class="brand" href="./">Gradient</a><span>From Zero to Frontier in AI</span><a href="./#contents">全书目录</a></div></footer>
 <noscript><p>请开启 JavaScript 阅读本站，或在 GitHub 阅读同一版本的书。[ <a href="https://github.com/Franklyn-Design/gradient-ai">打开图书目录</a> ]</p></noscript></body></html>

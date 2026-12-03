@@ -6,7 +6,7 @@ function setupReadingMusic() {
   const button = document.getElementById("music-toggle");
   const label = document.getElementById("music-track");
   const message = document.getElementById("music-message");
-  const tracks = Array.from(panel.querySelectorAll("[data-file]"));
+  const tracks = Array.from(document.querySelectorAll("#music-credits [data-file]"));
   const key = "gradient.readingMusic";
   let saved = null;
   try {
@@ -18,7 +18,7 @@ function setupReadingMusic() {
   audio.volume = 0.35;
 
   function showTrack() {
-    label.textContent = "裸舞曲 · 第 " + (index + 1) + " 首";
+    label.textContent = tracks[index].textContent;
   }
   function syncButton() {
     button.textContent = audio.paused ? "播放" : "暂停";
