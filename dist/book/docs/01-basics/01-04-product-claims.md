@@ -18,7 +18,7 @@
 |---|---|---|
 | 72.7B | B 代表英文 billion，即十亿。72.7B 是约 727 亿个可调数值。 | [参数量](../../appendix/glossary.md#term-parameter-count) |
 | 131,072 tokens | 描述这款[模型](../../appendix/glossary.md#term-model)的上下文容量。这里数的是它分出来的文字片段；一个汉字、一页纸和一个片段是三种计量方式。若按每 K 为 1,024 计，131,072 就是 128K。 | [上下文窗口](../../appendix/glossary.md#term-context-window)、[词元](../../appendix/glossary.md#term-token) |
-| generation 8192 tokens | 这张卡还单独写明可以生成的长度上限。在实际服务中，剩余上下文空间也会限制一次能写多少。 | [分词器](../../appendix/glossary.md#term-tokenizer) |
+| generation 8192 tokens | 一次回答最多能写 8192 个[词元](../../appendix/glossary.md#term-token)。实际能写多少，还要看这次服务的限制，以及输入读完后还剩多少空间。 | [上下文窗口](../../appendix/glossary.md#term-context-window) |
 
 继续往下读，会遇到一句比大数字更有用的话：“The current `config.json` is set for context length up to 32,768 tokens.” 这句话说，作者给出的默认配置把上下文长度设到了 32,768。说明卡另有启用更长上下文的说明。采购时真正该问的是，你接入的那个服务**实际启用了哪个配置**。[Qwen 团队的模型卡，固定版本](https://huggingface.co/Qwen/Qwen2.5-72B-Instruct/blob/495f39366efef23836d0cfae4fbe635880d2be31/README.md)
 

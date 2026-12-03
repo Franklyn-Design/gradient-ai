@@ -1,6 +1,8 @@
 "use strict";
+const englishEdition = document.documentElement.lang === "en";
+const localized = (chinese, english) => englishEdition ? english : chinese;
+const bookRoot = localized("book/", "../book/en/");
 const repository = "Franklyn-Design/gradient-ai";
-const rawRoot = "https://raw.githubusercontent.com/" + repository + "/";
 const gitRoot = "https://github.com/" + repository;
 const query = new URLSearchParams(location.search);
 const requested = query.get("read");
@@ -32,15 +34,17 @@ function contents(markdown) {
   const parts = [];
   let part;
   for (const line of markdown.split("\n")) {
-    const group = /^## (第[^　 ]+部)[　 ]+(.+)$/.exec(line);
+    const group = (englishEdition ? /^## (Part [IVXLCDM]+) · (.+)$/ : /^## (第[^　 ]+部)[　 ]+(.+)$/).exec(line);
     if (group) {
       part = {number:group[1], name:group[2], rows:[]};
       parts.push(part);
     }
-    const row = /^\| \[([^\]]+)\]\((docs\/[\w./-]+\.md)\) \| (.*) \|$/.exec(line);
+    const guide = (englishEdition ? /^\[(Part [IVXLCDM]+ introduction)\]\((docs\/00-guide\/[\w-]+\.md)\) +(.+)$/ : /^\[(第[^\]]+部导读)\]\((docs\/00-guide\/[\w-]+\.md)\)[　 ]+(.+)$/).exec(line);
+    if (part && guide) part.guide = {title:guide[1], path:guide[2], description:plain(guide[3])};
+    const row = /^\| \[([^\]]+)\]\((docs\/[\w./-]+\.md)\) \| (.*?) \|(?: ([\d,]+) \|)?$/.exec(line);
     if (part && row) {
-      const [number, ...rest] = row[1].split("　");
-      part.rows.push({path:row[2], number, title:rest.join("　") || row[1], question:plain(row[3])});
+      const [number, ...rest] = row[1].split(localized("　", " · "));
+      part.rows.push({path:row[2], number, title:rest.join(localized("　", " · ")) || row[1], question:plain(row[3]), words:row[4]});
     }
   }
   return parts.filter(group => group.rows.length);
@@ -55,32 +59,43 @@ function showCatalog(parts, term = "") {
     const section = element("details", "", "part");
     section.open = !!needle || i === 0;
     const heading = element("summary");
-    heading.append(element("span",part.number,"part-no"),element("span",part.name),element("span",rows.length+" 章","count"));
+    heading.append(element("span",part.number,"part-no"),element("span",part.name),element("span",rows.length+localized(" 章", rows.length === 1 ? " chapter" : " chapters"),"count"));
     const list = element("ol","","rows");
     rows.forEach(row => {
       const item = element("li"), a=link("",row.path);
-      a.append(element("small",row.number),element("span",row.title));
+      const title = element("span",row.title);
+      if (row.words) title.append(element("small"," · "+row.words+localized(" 字"," words"),"chapter-extent"));
+      a.append(element("small",row.number),title);
       item.append(a); list.append(item);
     });
-    section.append(heading,list); root.append(section);
+    section.append(heading);
+    if (part.guide) {
+      const intro = element("p", "", "part-intro");
+      intro.append(link(part.guide.title,part.guide.path), document.createTextNode("　"+part.guide.description));
+      section.append(intro);
+    }
+    section.append(list); root.append(section);
   });
-  if (!root.children.length) root.append(element("p","没有找到匹配章节，请试试另一个词。"));
+  if (!root.children.length) root.append(element("p",localized("没有找到匹配章节，请试试另一个词。","No matching chapters. Try another word.")));
 }
 function sidebar(parts) {
   $("shelf").open = matchMedia("(min-width:651px)").matches;
   const root = $("shelf-list");
+  function readingLink(label, path) {
+    const a = link(label, path, "side-link");
+    if (path === requested) { a.classList.add("current"); a.setAttribute("aria-current", "page"); }
+    return a;
+  }
+  root.append(readingLink(localized("前言","Preface"), "docs/00-guide/00-00-preface.md"));
   for (const part of parts) {
     const group = element("details");
-    group.open = part.rows.some(row => row.path === requested);
+    group.open = part.guide?.path === requested || part.rows.some(row => row.path === requested);
     group.append(element("summary",part.number+"　"+part.name));
-    part.rows.forEach(row => {
-      const a=link(row.number+"　"+row.title,row.path,"side-link");
-      if (row.path===requested) {a.classList.add("current");a.setAttribute("aria-current","page");}
-      group.append(a);
-    });
+    if (part.guide) group.append(readingLink(part.guide.title,part.guide.path));
+    part.rows.forEach(row => group.append(readingLink(row.number+"　"+row.title,row.path)));
     root.append(group);
   }
-  root.append(link("入门自测","docs/00-guide/00-03-self-check.md","side-link"),link("术语词典","appendix/glossary.md","side-link"));
+  root.append(readingLink(localized("入门自测","Opening quiz"),"docs/00-guide/00-03-self-check.md"),readingLink(localized("术语词典","Glossary"),"appendix/glossary.md"));
 }
 function rewriteLinks(article,path,ref) {
   for(const a of article.querySelectorAll("a[href]")) {
@@ -90,8 +105,8 @@ function rewriteLinks(article,path,ref) {
     if (target.origin!=="https://book.invalid") continue;
     const file = decodeURIComponent(target.pathname.slice(1));
     if(file==="README.md" || (readable(file) && file.endsWith(".md"))) a.href=route(file,target.hash);
-    else if(readable(file) && file.startsWith("code/")) a.href="book/"+file;
-    else a.href=gitRoot+"/blob/"+ref+"/"+file+target.hash;
+    else if(readable(file) && file.startsWith("code/")) a.href=bookRoot+file;
+    else a.href=gitRoot+"/blob/"+ref+"/"+(englishEdition ? "en/" : "")+file+target.hash;
   }
   // Chinese full-width spaces can hang past the screen between chapter links.
   for (const anchor of article.querySelectorAll("p > a + a")) {
@@ -102,7 +117,7 @@ function rewriteLinks(article,path,ref) {
   }
   for(const img of article.querySelectorAll("img[src]")){
     const dest=new URL(img.getAttribute("src"),new URL(path,"https://book.invalid/"));
-    if(dest.origin==="https://book.invalid") img.src=rawRoot+ref+dest.pathname;
+    if(dest.origin==="https://book.invalid") img.src=bookRoot+dest.pathname.slice(1);
   }
   for(const table of article.querySelectorAll("table")){
     const frame=element("div","","table-wrap");table.before(frame);frame.append(table);
@@ -112,7 +127,7 @@ async function diagrams(article) {
   const blocks=[...article.querySelectorAll("pre > code.language-mermaid")];
   if (!blocks.length) return;
   await new Promise((resolve,reject)=>{
-    const tag=element("script");tag.src="vendor/mermaid.js";tag.onload=resolve;tag.onerror=reject;document.head.append(tag);
+    const tag=element("script");tag.src=localized("vendor/mermaid.js","../vendor/mermaid.js");tag.onload=resolve;tag.onerror=reject;document.head.append(tag);
   });
   mermaid.initialize({startOnLoad:false,securityLevel:"strict",theme:"base",themeVariables:{primaryColor:"#eee7fb",primaryBorderColor:"#aa93d0",primaryTextColor:"#261936",lineColor:"#705790",fontFamily:"system-ui, sans-serif"}});
   for(const [i,block] of blocks.entries()){
@@ -147,7 +162,7 @@ function setupReadingSize(article) {
     const size = control.valueAsNumber;
     article.style.setProperty("--reading-size", (size / 16) + "rem");
     $("size-value").value = size + " px";
-    control.setAttribute("aria-valuetext", size + " 像素");
+    control.setAttribute("aria-valuetext", size + localized(" 像素"," pixels"));
   }
   control.addEventListener("input", () => {
     apply();
@@ -157,9 +172,21 @@ function setupReadingSize(article) {
 }
 
 async function main(){
-  const saved=await fetchText("book/README.md");
+  const language = $("edition-switch");
+  language.href = localized("en/", "../") + location.search + location.hash;
+  window.addEventListener("hashchange", () => {
+    language.href = localized("en/", "../") + location.search + location.hash;
+  });
+  const saved=await fetchText(bookRoot+"README.md");
   const parts=contents(saved);
   if (!requested || requested==="README.md"){
+    const extent = (englishEdition ? /^\*\*Edition length\*\* +(.+)$/m : /^\*\*本版篇幅\*\*[　 ]+(.+)$/m).exec(saved);
+    const method = (englishEdition ? /^Word counts include.*$/m : /^篇幅按目录.*$/m).exec(saved);
+    if (extent && method) {
+      $("book-extent").textContent = extent[1];
+      $("extent-method").textContent = method[0];
+      $("extent-note").hidden = false;
+    }
     showCatalog(parts);
     $("filter").addEventListener("input",e=>showCatalog(parts,e.target.value));
     if (["#contents", "#music-credits", "#credits-title"].includes(location.hash)) $(location.hash.slice(1)).scrollIntoView();
@@ -169,9 +196,9 @@ async function main(){
   const article=$("article");
   const found=parts.some(part=>part.rows.some(row=>row.path===requested));
   if (!readable(requested) || !(found || requested.startsWith("appendix/") || requested.startsWith("docs/00-guide/") || requested.startsWith("code/"))){
-    throw Error("这一页不在本书目录中。");
+    throw Error(localized("这一页不在本书目录中。","This page is outside the book."));
   }
-  const md=await fetchText("book/"+requested);
+  const md=await fetchText(bookRoot+requested);
   setupReadingSize(article);
   setupReadingMusic();
   if(!requested.endsWith(".md")){
@@ -186,7 +213,7 @@ async function main(){
       });
     }
   }
-  document.title=(article.querySelector("h1")?.textContent || "阅读")+" · Gradient";
+  document.title=(article.querySelector("h1")?.textContent || localized("阅读","Read"))+" · Gradient";
   rewriteLinks(article,requested,"main");
   const practice = await import("./practice.js").catch(() => null);
   practice?.mountPractice(article, requested);
@@ -201,5 +228,5 @@ async function main(){
   scrollToAnchor();
 }
 main().catch(()=>{
-  $("notice").replaceChildren(document.createTextNode("暂时无法打开这一页。"),link("回到目录","README.md"));
+  $("notice").replaceChildren(document.createTextNode(localized("暂时无法打开这一页。","This page could not be opened. ")),link(localized("回到目录","Return to contents"),"README.md"));
 });

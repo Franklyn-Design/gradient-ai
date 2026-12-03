@@ -174,3 +174,23 @@ article .chapter-lab h3 { margin: 0; font-size: 1.3rem; }
 #article table, #article .lab-meter { font-size: .95em; }
 #article pre { font-size: .9em; }
 #article button { font-size: 1em; }
+
+.book-opening { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: .4rem 1.2rem; margin: 0 0 1.15rem; }
+.book-opening a { font-weight: 600; }
+#book-extent, .part-intro, .rows .chapter-extent { color: var(--muted); }
+#book-extent, .part-intro { font-size: .93rem; }
+.part-intro { margin: 0 .2rem .7rem; }
+.chapter-extent { white-space: nowrap; }
+.extent-note { max-width: 32rem; font-size: .93rem; }
+.extent-note summary { padding-block: .45rem; }
+.extent-note p { margin: .25rem 0 .75rem; color: var(--muted); }
+
+.language { white-space: nowrap; }
+html:lang(en) { --serif: Georgia, "Times New Roman", serif; }
+html:lang(en) .rows a { grid-template-columns: minmax(5rem, auto) minmax(0, 1fr); }
+html:lang(en) .part summary { flex-wrap: wrap; }
+html:lang(en) article { line-height: 1.7; }
+@media (max-width: 650px) {
+  header nav { gap: clamp(.35rem, 2vw, .85rem); }
+  html:lang(en) .cover-heading h1 { font-size: clamp(1.85rem, 6.7vw, 2.9rem); line-height: 1.1; }
+}

@@ -1,6 +1,7 @@
 "use strict";
 
 function setupReadingMusic() {
+  const en = document.documentElement.lang === "en";
   const panel = document.getElementById("reading-music");
   const audio = document.getElementById("music-audio");
   const button = document.getElementById("music-toggle");
@@ -21,8 +22,8 @@ function setupReadingMusic() {
     label.textContent = tracks[index].textContent;
   }
   function syncButton() {
-    button.textContent = audio.paused ? "播放" : "暂停";
-    button.setAttribute("aria-label", button.textContent + "轻音乐");
+    button.textContent = audio.paused ? (en ? "Play" : "播放") : (en ? "Pause" : "暂停");
+    button.setAttribute("aria-label", button.textContent + (en ? " reading music" : "轻音乐"));
   }
   async function play() {
     message.hidden = true;
@@ -34,7 +35,7 @@ function setupReadingMusic() {
       await audio.play();
     } catch (error) {
       if (error.name !== "NotAllowedError" && error.name !== "AbortError") {
-        message.textContent = "这首音乐暂时无法播放，点播放可重试。";
+        message.textContent = en ? "This track could not be played. Select Play to try again." : "这首音乐暂时无法播放，点播放可重试。";
         message.hidden = false;
       }
       syncButton();

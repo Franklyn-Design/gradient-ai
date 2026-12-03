@@ -1,4 +1,5 @@
-import { activities } from "./book/assets/practice/chapters.js";
+const en = document.documentElement.lang === "en";
+const { activities } = await import(en ? "./book/en/assets/practice/chapters.js" : "./book/assets/practice/chapters.js");
 
 function node(tag, text, className) {
   const el = document.createElement(tag);
@@ -41,7 +42,8 @@ function drawResult(container, outcome) {
 }
 
 function mountActivity(article, activity) {
-  const heading = [...article.querySelectorAll("h2")].find(h => h.textContent.startsWith(activity.section));
+  const headings = [...article.querySelectorAll("h2")];
+  const heading = Number.isInteger(activity.section) ? headings[activity.section] : headings.find(h => h.textContent.startsWith(activity.section));
   if (!heading) return;
   let next = heading.nextElementSibling;
   while (next && next.tagName !== "H2") next = next.nextElementSibling;
@@ -88,22 +90,22 @@ function mountQuiz(article) {
   const questions = [...article.querySelectorAll("h3")].map(heading => {
     const list = heading.nextElementSibling;
     const details = list?.nextElementSibling;
-    const answer = details?.querySelector("p")?.textContent.match(/^选 ([AB])。/);
+    const answer = details?.querySelector("p")?.textContent.match(en ? /^Answer ([AB])\./ : /^选 ([AB])。/);
     return {heading, list, details, key: answer?.[1]};
   });
   if (questions.length !== 10 || questions.some(q => q.list?.tagName !== "UL" || !q.key)) return;
   const picks = new Map();
   const score = node("p", undefined, "quiz-score");
   score.setAttribute("role","status");
-  const reset = button("重新作答");
-  const resultHeading = [...article.querySelectorAll("h2")].find(h => h.textContent === "从哪里读起");
+  const reset = button(en ? "Try again" : "重新作答");
+  const resultHeading = [...article.querySelectorAll("h2")].find(h => h.textContent === (en ? "Where to Start" : "从哪里读起"));
   if (!resultHeading) return;
   resultHeading.after(score, reset);
   const refresh = () => {
     const correct = questions.filter(q => picks.get(q) === q.key).length;
     score.textContent = picks.size === questions.length
-      ? "十题已完成，第一次选对了 " + correct + " 题。按下面的分数段选阅读起点。"
-      : "已答 " + picks.size + " / " + questions.length + " 题。";
+      ? en ? `You answered ${correct} of 10 correctly on your first try. Use the guide below to choose a starting point.` : "十题已完成，第一次选对了 " + correct + " 题。按下面的分数段选阅读起点。"
+      : en ? `${picks.size} of ${questions.length} answered.` : "已答 " + picks.size + " / " + questions.length + " 题。";
     reset.hidden = picks.size === 0;
   };
   refresh();
@@ -118,7 +120,7 @@ function mountQuiz(article) {
         picks.set(q, key);
         option.setAttribute("aria-pressed", "true");
         for (const other of q.list.querySelectorAll("button")) other.setAttribute("aria-disabled", "true");
-        q.details.querySelector("summary").textContent = key===q.key ? "选对了 · 看理由" : "再想一想 · 看理由";
+        q.details.querySelector("summary").textContent = key===q.key ? (en ? "Correct · See why" : "选对了 · 看理由") : (en ? "Take another look · See why" : "再想一想 · 看理由");
         q.details.open = true;
         refresh();
       });
@@ -134,7 +136,7 @@ function mountQuiz(article) {
         option.setAttribute("aria-pressed","false");
       }
       q.details.open = false;
-      q.details.querySelector("summary").textContent = "看理由";
+      q.details.querySelector("summary").textContent = en ? "See why" : "看理由";
     }
     refresh();
     questions[0].list.querySelector("button").focus();

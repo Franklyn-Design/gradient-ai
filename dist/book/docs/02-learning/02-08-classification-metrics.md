@@ -97,4 +97,4 @@ flowchart TD
 
 **本章词语**　[准确率](../../appendix/glossary.md#term-accuracy) · [精确率](../../appendix/glossary.md#term-precision) · [召回率](../../appendix/glossary.md#term-recall)
 
-[← 第十四章　助手读了我的信，就已经重新学过了吗？](02-07-training-and-inference.md)　｜　[按词查找](../../appendix/glossary.md)　｜　[回到目录](../../README.md)　｜　[翻到第三部　三张人物卡，哪两张更相近？ →](../03-toolbox/03-01-vectors.md)
+[← 第十四章　助手读了我的信，就已经重新学过了吗？](02-07-training-and-inference.md)　｜　[按词查找](../../appendix/glossary.md)　｜　[回到目录](../../README.md)　｜　[翻到第三部导读 →](../00-guide/part-3.md)

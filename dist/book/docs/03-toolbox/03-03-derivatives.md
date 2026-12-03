@@ -62,6 +62,8 @@ flowchart LR
 
 **“坡度为零，错误一定为零。”** 统一加数调到 8，两套一高一低各差 2 万，分数为 4。往左一点或往右一点都会升分，当前位置的[导数](../../appendix/glossary.md#term-derivative)却是零。
 
+<a id="symmetric-probe"></a>
+
 ## 进阶：为什么有时测左右两边？
 
 <details><summary>想看 −8+h 是怎样算出来的？</summary>
