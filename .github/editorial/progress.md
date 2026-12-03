@@ -1,8 +1,10 @@
 # 出版进度
 
-第一至三部已齐。下一篇进入第四部，[04-01 神经元与神经网络](plans/04-01/outline.md) 已存[教学估价单完整待审稿](plans/04-01/draft.md)，接续时建第四部目录并双审。术语随章补齐。00-01 的阅读路线已体现在首页，00-03 入门自测已上线，00-02 路线图随主线扩展。
+第一至三部已齐。第四部已完成 04-01。下一篇 [04-02 激活函数](plans/04-02/outline.md) 已存[含绘图与门槛练习的待审稿](plans/04-02/draft.md)，接续时配词条、导航并双审。术语随章补齐。00-01 的阅读路线已体现在首页，00-03 入门自测已上线，00-02 路线图随主线扩展。
 
 ## 已出版篇目
+
+- [04-01 估价器中间的两格数，究竟做了什么？](archive/04-01-neurons/)
 
 - [03-07 一千个帮厨，为什么有时比一个厨师慢？](archive/03-07-gpu/)
 
@@ -145,3 +147,7 @@
 | [中央处理器](../../appendix/glossary.md#term-cpu) | `term-cpu` | Central Processing Unit | 03-07 | 无 |
 | [显存](../../appendix/glossary.md#term-video-memory) | `term-video-memory` | Video Memory | 03-07 | 图形处理器 |
 | [内存带宽](../../appendix/glossary.md#term-memory-bandwidth) | `term-memory-bandwidth` | Memory Bandwidth | 03-07 | 显存 |
+| [权重](../../appendix/glossary.md#term-weight) | `term-weight` | Weight | 04-01 | 参数 |
+| [偏置](../../appendix/glossary.md#term-bias) | `term-bias` | Bias | 04-01 | 参数 |
+| [人工神经元](../../appendix/glossary.md#term-artificial-neuron) | `term-artificial-neuron` | Artificial Neuron | 04-01 | 权重、偏置 |
+| [隐藏层](../../appendix/glossary.md#term-hidden-layer) | `term-hidden-layer` | Hidden Layer | 04-01 | 人工神经元 |

@@ -47,12 +47,12 @@ flowchart LR
 
 ## 能打开聊天窗口，能拿到里面的东西吗？
 
-阿乔接着问：“既然我能用网页，能不能把它搬到图书馆自己的电脑上？”回到三格，先说清楚想搬什么。想把聊天记录带走，要看产品的导出功能；想在别的机器运行[模型](../../appendix/glossary.md#term-model)，需要运行程序、合适的硬件和学到的那组数值。权重就是这些数值中的一类，也是[参数](../../appendix/glossary.md#term-parameter)的例子。能取得它们，是“[开放权重](../../appendix/glossary.md#term-open-weights)”关心的那一步。对只提供远程服务、没有提供权重下载的版本，你仍然可以使用服务，却不能凭一个网址就把那一版搬走。
+阿乔接着问：“既然我能用网页，能不能把它搬到图书馆自己的电脑上？”回到三格，先说清楚想搬什么。想把聊天记录带走，要看产品的导出功能；想在别的机器运行[模型](../../appendix/glossary.md#term-model)，需要运行程序、合适的硬件和学到的那组数值。[权重](../../appendix/glossary.md#term-weight)就是这些数值中的一类，也是[参数](../../appendix/glossary.md#term-parameter)的例子。能取得它们，是“[开放权重](../../appendix/glossary.md#term-open-weights)”关心的那一步。对只提供远程服务、没有提供[权重](../../appendix/glossary.md#term-weight)下载的版本，你仍然可以使用服务，却不能凭一个网址就把那一版搬走。
 
-以 2024 年 4 月发布的 Meta Llama 3 为例，它的代码仓库说明了如何申请下载权重，写明接受许可证的步骤。下一页的社区许可证还单列了额外商业条款。看见下载入口，可以记录“有权重获取途径”；准备修改或分发时，要读选中版本的条款。聊天助手 Meta [AI](../../appendix/glossary.md#term-ai)、Llama 3 的下载材料和社区许可证分别回答三个不同问题。[2024 年 4 月 18 日的仓库说明](https://github.com/meta-llama/llama3/blob/7f91eaa1037954c4600d4a80126933408103aba6/README.md) · [这版的社区许可证](https://github.com/meta-llama/llama3/blob/7f91eaa1037954c4600d4a80126933408103aba6/LICENSE)
+以 2024 年 4 月发布的 Meta Llama 3 为例，它的代码仓库说明了如何申请下载[权重](../../appendix/glossary.md#term-weight)，写明接受许可证的步骤。下一页的社区许可证还单列了额外商业条款。看见下载入口，可以记录“有[权重](../../appendix/glossary.md#term-weight)获取途径”；准备修改或分发时，要读选中版本的条款。聊天助手 Meta [AI](../../appendix/glossary.md#term-ai)、Llama 3 的下载材料和社区许可证分别回答三个不同问题。[2024 年 4 月 18 日的仓库说明](https://github.com/meta-llama/llama3/blob/7f91eaa1037954c4600d4a80126933408103aba6/README.md) · [这版的社区许可证](https://github.com/meta-llama/llama3/blob/7f91eaa1037954c4600d4a80126933408103aba6/LICENSE)
 
 <a id="open-source-ai"></a>
-有人会把这些情况都简写成“开源”。若要使用**[开源人工智能](../../appendix/glossary.md#term-open-source-ai)（[Open Source AI](../../appendix/glossary.md#term-open-source-ai)）**这个说法，最好同时写明判断依据。依照开放源代码促进会（OSI）的 1.0 版定义，人们应能自由使用、研究、修改和分享系统，同时要能取得可供修改的形式，包括足够详细的[训练](../../appendix/glossary.md#term-training)数据信息、相应代码和[参数](../../appendix/glossary.md#term-parameter)。它对数据信息有具体要求，不能简写成“每一份原始数据必须公开下载”。只拿到权重，还不足以逐项作出这个判断。[OSI 定义原文](https://opensource.org/ai/open-source-ai-definition)
+有人会把这些情况都简写成“开源”。若要使用**[开源人工智能](../../appendix/glossary.md#term-open-source-ai)（[Open Source AI](../../appendix/glossary.md#term-open-source-ai)）**这个说法，最好同时写明判断依据。依照开放源代码促进会（OSI）的 1.0 版定义，人们应能自由使用、研究、修改和分享系统，同时要能取得可供修改的形式，包括足够详细的[训练](../../appendix/glossary.md#term-training)数据信息、相应代码和[参数](../../appendix/glossary.md#term-parameter)。它对数据信息有具体要求，不能简写成“每一份原始数据必须公开下载”。只拿到[权重](../../appendix/glossary.md#term-weight)，还不足以逐项作出这个判断。[OSI 定义原文](https://opensource.org/ai/open-source-ai-definition)
 
 ## 动手试试：纠正一张消息卡
 

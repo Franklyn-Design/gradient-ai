@@ -1,0 +1,10 @@
+{
+  "files": {
+    "README.md": "6f0f5c5048589d95c0d33459ca69bd54ffa8e5779fcb643aba3a15b47f6c482f",
+    "appendix/glossary.md": "4686cf6d891cebbbbbc93facb5966929ebdf910a028740a800fa0188bce0788f",
+    "docs/01-basics/01-07-product-model-organization.md": "3dae902b3027a8bdae059b97d726207fa2f571807eb54370c89f61f5bc90519b",
+    "docs/03-toolbox/03-07-gpu.md": "7f99fc1c6c6ba6b7b9c3af72aa6f0299d37528a2c664f27641b4debe2accf38a",
+    "docs/04-deep-learning/04-01-neurons.md": "b02b4bef48f259ce2d78223416c39cb96d44bb0e6b1406e106a7728128b21c44"
+  },
+  "version": "78e7e418648ac1eabe2c0a69cd157da9f6afaf4d98f8d966f9ea914ff36004cd"
+}
