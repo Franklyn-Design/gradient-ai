@@ -193,3 +193,29 @@ html:lang(en) article { line-height: 1.7; }
   header nav { gap: clamp(.35rem, 2vw, .85rem); }
   html:lang(en) .cover-heading h1 { font-size: clamp(1.85rem, 6.7vw, 2.9rem); line-height: 1.1; }
 }
+
+#contents > .reading-music {
+  width: min(100%, 23rem); margin: 0 0 1.2rem; padding-inline: .8rem;
+  background: #fcfbfd; border: 1px solid var(--line); border-radius: .65rem;
+}
+.glossary .term-fields { margin: .35em 0 1.8em; }
+.term-fields > div {
+  display: grid; grid-template-columns: minmax(6.5em, 23%) minmax(0, 1fr);
+  gap: .3em 1em; padding: .55em .2em; border-bottom: 1px solid var(--line);
+}
+.term-fields dt { color: var(--muted); font: 600 .87em/1.6 var(--sans); }
+.term-fields dd { margin: 0; line-height: 1.65; }
+.term-sound {
+  display: inline-grid; place-items: center; vertical-align: middle;
+  width: 44px; height: 44px; margin-inline-start: .35em;
+  color: var(--purple); background: var(--soft); border: 0; border-radius: 50%; cursor: pointer;
+}
+.term-sound:hover, .term-sound:focus-visible { outline: 2px solid currentColor; }
+.pronunciation-status { font: .85rem var(--sans); }
+@media (max-width: 650px) {
+  .term-fields > div { grid-template-columns: 1fr; gap: .12em; padding: .65em .2em; }
+  .layout:has(.glossary) .reader-tools {
+    position: sticky; top: 0; z-index: 2; max-height: 42vh; overflow: auto;
+  }
+  .glossary [id] { scroll-margin-top: 11rem; }
+}
