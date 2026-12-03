@@ -1,8 +1,10 @@
 # 出版进度
 
-第一部已齐，第二部已完成 02-05。下一篇 [02-06 四种学习方式](plans/02-06/outline.md) 使用读书会的四道题区分反馈方式。[正文初稿](plans/02-06/draft.md)已保存，接续时补零基础自测、术语与路线图，再完成同版双审。术语随章补齐。00-01 的阅读路线已体现在首页，00-03 入门自测已上线，00-02 路线图随主线扩展。
+第一部已齐，第二部已完成 02-06。下一篇 [02-07 训练与推理](plans/02-07/outline.md) 接着用读书会来信讲解学习与使用。术语随章补齐。00-01 的阅读路线已体现在首页，00-03 入门自测已上线，00-02 路线图随主线扩展。
 
 ## 已出版篇目
+
+- [02-06 没有人逐题批改，还可以怎样学？](archive/02-06-learning-signals/)
 
 - [02-05 为什么旧卡全对，新卡反而猜得差？](archive/02-05-fitting/)
 
@@ -99,3 +101,7 @@
 | [数据泄漏](../../appendix/glossary.md#term-data-leakage) | `term-data-leakage` | Data Leakage、数据泄露 | 02-02 | 特征、标签、测试集 |
 | [欠拟合](../../appendix/glossary.md#term-underfitting) | `term-underfitting` | Underfitting | 02-05 | 训练集、过拟合 |
 | [验证集](../../appendix/glossary.md#term-validation-set) | `term-validation-set` | Validation Set | 02-05 | 训练集、测试集 |
+| [监督学习](../../appendix/glossary.md#term-supervised-learning) | `term-supervised-learning` | Supervised Learning | 02-06 | 标签 |
+| [无监督学习](../../appendix/glossary.md#term-unsupervised-learning) | `term-unsupervised-learning` | Unsupervised Learning | 02-06 | 机器学习 |
+| [自监督学习](../../appendix/glossary.md#term-self-supervised-learning) | `term-self-supervised-learning` | Self-Supervised Learning | 02-06 | 预训练 |
+| [强化学习](../../appendix/glossary.md#term-reinforcement-learning) | `term-reinforcement-learning` | Reinforcement Learning | 02-06 | 智能体 |

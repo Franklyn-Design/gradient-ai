@@ -104,4 +104,4 @@ flowchart LR
 
 **本章词语**　[欠拟合](../../appendix/glossary.md#term-underfitting) · [过拟合](../../appendix/glossary.md#term-overfitting) · [验证集](../../appendix/glossary.md#term-validation-set) · [测试集](../../appendix/glossary.md#term-test-set)
 
-[← 第十一章　估价错了，该往哪边转旋钮？](02-04-gradient-descent.md)　｜　[按词查找](../../appendix/glossary.md)　｜　[回到目录](../../README.md)
+[← 第十一章　估价错了，该往哪边转旋钮？](02-04-gradient-descent.md)　｜　[按词查找](../../appendix/glossary.md)　｜　[回到目录](../../README.md)　｜　[第十三章　没有人逐题批改，还可以怎样学？ →](02-06-learning-signals.md)

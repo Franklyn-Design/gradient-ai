@@ -836,6 +836,21 @@
 <a id="letter-r"></a>
 ## R
 
+<a id="term-reinforcement-learning"></a>
+### Reinforcement Learning
+
+| 项目 | 内容 |
+|---|---|
+| 全称 | Reinforcement Learning |
+| 中文 | 强化学习 |
+| 读音 | /ˌriːɪnˈfɔrsmənt ˈlɝːnɪŋ/，近似“里因福尔斯门特·勒宁”。 |
+| 别名 | 强化学习 |
+| 一句话 | 利用行动产生的经验与奖励，学习在不同情形下怎样行动以提高预期累计回报。 |
+| 小白类比 | 展台每周换书，本周摆哪本会影响以后几周可以怎样选。 |
+| 难度 | ⭐⭐☆☆☆ |
+| 首次讲解 | [第十三章　强化学习](../docs/02-learning/02-06-learning-signals.md#reinforcement-learning) |
+| 相关词 | [智能体](#term-agent) |
+
 <a id="term-rag"></a>
 ### RAG
 
@@ -883,6 +898,39 @@
 | 首次讲解 | [第三章　检索](../docs/01-basics/01-03-sixty-terms.md#lookup-retrieval) |
 | 相关词 | [数据集](#term-dataset) |
 
+
+<a id="letter-s"></a>
+## S
+
+<a id="term-self-supervised-learning"></a>
+### Self-Supervised Learning
+
+| 项目 | 内容 |
+|---|---|
+| 全称 | Self-Supervised Learning |
+| 中文 | 自监督学习 |
+| 读音 | /ˌself ˈsuːpɚvaɪzd ˈlɝːnɪŋ/，近似“塞尔夫·苏珀瓦伊兹德·勒宁”。 |
+| 别名 | 自监督学习 |
+| 一句话 | 从资料自身构造学习目标，例如遮住原文的一部分，用被遮住的内容作为答案。 |
+| 小白类比 | 抄一句书摘，盖住其中一小段，猜好后翻回原文核对。 |
+| 难度 | ⭐⭐☆☆☆ |
+| 首次讲解 | [第十三章　自监督学习](../docs/02-learning/02-06-learning-signals.md#self-supervised-learning) |
+| 相关词 | [预训练](#term-pretraining) |
+
+<a id="term-supervised-learning"></a>
+### Supervised Learning
+
+| 项目 | 内容 |
+|---|---|
+| 全称 | Supervised Learning |
+| 中文 | 监督学习 |
+| 读音 | /ˈsuːpɚvaɪzd ˈlɝːnɪŋ/，近似“苏珀瓦伊兹德·勒宁”。 |
+| 别名 | 监督学习 |
+| 一句话 | 利用输入和对应答案成对出现的旧例，学习给新输入作预测。 |
+| 小白类比 | 分拣员给你一叠已分过栏的来信，你用它们练习给下一封归栏。 |
+| 难度 | ⭐⭐☆☆☆ |
+| 首次讲解 | [第十三章　监督学习](../docs/02-learning/02-06-learning-signals.md#supervised-learning) |
+| 相关词 | [标签](#term-label) |
 
 <a id="letter-t"></a>
 ## T
@@ -1034,6 +1082,21 @@
 <a id="letter-u"></a>
 ## U
 
+<a id="term-unsupervised-learning"></a>
+### Unsupervised Learning
+
+| 项目 | 内容 |
+|---|---|
+| 全称 | Unsupervised Learning |
+| 中文 | 无监督学习 |
+| 读音 | /ˌʌnˈsuːpɚvaɪzd ˈlɝːnɪŋ/，近似“安苏珀瓦伊兹德·勒宁”。 |
+| 别名 | 无监督学习 |
+| 一句话 | 从没有给定目标答案的资料中学习其中的结构或分布。 |
+| 小白类比 | 找哪些书经常出现在同一张借阅单上，借阅单上没有标准组名。 |
+| 难度 | ⭐⭐☆☆☆ |
+| 首次讲解 | [第十三章　无监督学习](../docs/02-learning/02-06-learning-signals.md#unsupervised-learning) |
+| 相关词 | [机器学习](#term-machine-learning) |
+
 <a id="term-underfitting"></a>
 ### Underfitting
 
@@ -1104,7 +1167,6 @@
 
 <a id="letter-j"></a>
 <a id="letter-k"></a>
-<a id="letter-s"></a>
 <a id="letter-x"></a>
 <a id="letter-y"></a>
 <a id="letter-z"></a>
@@ -1115,6 +1177,7 @@
 
 - **基础**　[人工智能](#term-ai)　[专家系统](#term-expert-system)　[机器学习](#term-machine-learning)　[深度学习](#term-deep-learning)　[数据集](#term-dataset)　[样本](#term-example)　[特征](#term-feature)　[标签](#term-label)　[训练](#term-training)　[推理](#term-inference)　[训练集](#term-training-set)　[验证集](#term-validation-set)　[测试集](#term-test-set)　[数据泄漏](#term-data-leakage)
 - **[模型](#term-model)**　[模型](#term-model)　[参数](#term-parameter)　[超参数](#term-hyperparameter)　[神经网络](#term-neural-network)　[损失函数](#term-loss-function)　[梯度](#term-gradient)　[梯度下降](#term-gradient-descent)　[学习率](#term-learning-rate)　[批次](#term-batch)　[训练轮次](#term-epoch)　[欠拟合](#term-underfitting)　[过拟合](#term-overfitting)　[泛化](#term-generalization)
+- **学习方式**　[监督学习](#term-supervised-learning)　[无监督学习](#term-unsupervised-learning)　[自监督学习](#term-self-supervised-learning)　[强化学习](#term-reinforcement-learning)
 - **语言**　[大模型](#term-large-model)　[语言模型](#term-language-model)　[词元](#term-token)　[分词器](#term-tokenizer)　[嵌入](#term-embedding)　[注意力](#term-attention)　[Transformer 架构](#term-transformer)　[上下文窗口](#term-context-window)　[预训练](#term-pretraining)　[微调](#term-fine-tuning)　[解码](#term-decoding)　[温度](#term-temperature)
 - **应用**　[提示词](#term-prompt)　[应用程序编程接口](#term-api)　[检索增强生成](#term-rag)　[切块](#term-chunking)　[检索](#term-retrieval)　[向量数据库](#term-vector-database)　[重排](#term-reranking)　[幻觉](#term-hallucination)　[工具调用](#term-tool-calling)　[智能体](#term-agent)　[工作流](#term-workflow)　[评测集](#term-evaluation-set)
 - **行业用语**　[模型卡](#term-model-card)　[大语言模型](#term-llm)　[参数量](#term-parameter-count)　[开放权重](#term-open-weights)　[开源人工智能](#term-open-source-ai)　[多模态](#term-multimodal)　[混合专家模型](#term-moe)　[量化](#term-quantization)　[图形处理器](#term-gpu)　[延迟](#term-latency)　[吞吐量](#term-throughput)　[基准测试](#term-benchmark)　[部署](#term-deployment)　[对齐](#term-alignment)
