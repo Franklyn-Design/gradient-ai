@@ -1,0 +1,19 @@
+[
+  1,
+  "What changes when you turn over the card?",
+  "Predict a usable reply for each front, then check both the place and the requested form.",
+  [
+    [
+      "East gate · location only",
+      "East gate office. The place matches the log and a place name fits the field."
+    ],
+    [
+      "West gate · location only",
+      "West gate office. The place changes with the entry. A bare place name still fits."
+    ],
+    [
+      "East gate · sentence for family",
+      "Please collect the blue umbrella at the east gate office. The place stays the same. A complete sentence is ready to forward."
+    ]
+  ]
+]

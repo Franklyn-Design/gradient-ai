@@ -1,0 +1,11 @@
+{
+  "files": {
+    "en/05-05-instruction-tuning.md": "d3b024294a808dfb5a69a68105781cbfa048fbc5fbb07c97d3e443808089c154",
+    "en/activity.json": "675190b707a133a36eea0765a15455d750a964faa42bd50031f002b51a76ef12",
+    "en/glossary.md": "fb330f386c87dc6e18561b1a3ab7fd3cc73950952bca290eb6f58340610d2586",
+    "zh/05-05-instruction-tuning.md": "c11c3986a1fdeaff6aecb5f917fe31cf92caeb36bc3609e0605ec7d02eef9847",
+    "zh/activity.json": "76c275012f8c2ce85a1e35f867ede0af69a0ab91431412aa58fb2ea160c33cc2",
+    "zh/glossary.md": "b20499406631ce8d870457e8532d36842699dceebb6f3224ccee77a8077d38e3"
+  },
+  "version": "3d62a38fa7079a8a14893b2b31eb265d2cc323bb08eaf4a41ff508d2d7113607"
+}
