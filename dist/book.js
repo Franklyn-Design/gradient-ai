@@ -217,16 +217,20 @@ function mountChapterNavigation(article, previous, next) {
     anchor.setAttribute("aria-label", label + " · " + anchor.title);
     return anchor;
   }
-  if (previous) {
-    const top = element("nav", "", "chapter-turns");
-    top.setAttribute("aria-label", localized("章首导航", "Chapter opening"));
-    top.append(chapterLink(localized("← 上一章", "← Previous"), previous, "prev"));
-    heading?.after(top);
-  }
   const bottom = element("nav", "", "chapter-turns chapter-end");
   bottom.setAttribute("aria-label", localized("章末导航", "Chapter ending"));
-  bottom.append(link(localized("术语词典", "Glossary"), "appendix/glossary.md"),
-    link(localized("目录", "Contents"), "README.md"));
+  if (previous) {
+    const back = chapterLink(localized("← 上一章", "← Previous"), previous, "prev");
+    const top = element("nav", "", "chapter-turns");
+    top.setAttribute("aria-label", localized("章首导航", "Chapter opening"));
+    top.append(back);
+    bottom.append(back.cloneNode(true));
+    heading?.after(top);
+  }
+  const references = element("span", "", "chapter-references");
+  references.append(link(localized("目录", "Contents"), "README.md"),
+    link(localized("术语词典", "Glossary"), "appendix/glossary.md"));
+  bottom.append(references);
   if (next) bottom.append(chapterLink(localized("下一章 →", "Next →"), next, "next"));
   article.append(bottom);
 }
