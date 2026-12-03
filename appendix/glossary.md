@@ -628,6 +628,36 @@
 <a id="letter-m"></a>
 ## M
 
+<a id="term-matrix-multiplication"></a>
+### Matrix Multiplication
+
+| 项目 | 内容 |
+|---|---|
+| 全称 | Matrix Multiplication |
+| 中文 | 矩阵乘法 |
+| 读音 | /ˈmeɪtrɪks ˌmʌltəpləˈkeɪʃən/，近似“梅特里克斯·马尔特普利凯申”。 |
+| 别名 | 矩阵乘法 |
+| 一句话 | 左表逐行与右表逐列配对，对应位置相乘再求和；左表列数须等于右表行数。 |
+| 小白类比 | 房间所订各种包的数量乘以每包的讲义数，再加在一起。 |
+| 难度 | ⭐⭐☆☆☆ |
+| 首次讲解 | [第十七章　矩阵乘法](../docs/03-toolbox/03-02-matrix-multiplication.md#multiplying-tables) |
+| 相关词 | [矩阵](#term-matrix) |
+
+<a id="term-matrix"></a>
+### Matrix
+
+| 项目 | 内容 |
+|---|---|
+| 全称 | Matrix |
+| 中文 | 矩阵 |
+| 读音 | /ˈmeɪtrɪks/，近似“梅特里克斯”。 |
+| 别名 | 矩阵 |
+| 一句话 | 在本书中，按固定行列排列的长方形数表。 |
+| 小白类比 | 每行是一间房，每列是一种包，格中记录订了几包。 |
+| 难度 | ⭐⭐☆☆☆ |
+| 首次讲解 | [第十七章　矩阵](../docs/03-toolbox/03-02-matrix-multiplication.md#order-matrix) |
+| 相关词 | [向量](#term-vector) |
+
 <a id="term-machine-learning"></a>
 ### ML
 
@@ -1252,7 +1282,7 @@
 
 - **基础**　[人工智能](#term-ai)　[专家系统](#term-expert-system)　[机器学习](#term-machine-learning)　[深度学习](#term-deep-learning)　[数据集](#term-dataset)　[样本](#term-example)　[特征](#term-feature)　[标签](#term-label)　[训练](#term-training)　[推理](#term-inference)　[训练集](#term-training-set)　[验证集](#term-validation-set)　[测试集](#term-test-set)　[数据泄漏](#term-data-leakage)
 - **[模型](#term-model)**　[模型](#term-model)　[参数](#term-parameter)　[超参数](#term-hyperparameter)　[神经网络](#term-neural-network)　[损失函数](#term-loss-function)　[梯度](#term-gradient)　[梯度下降](#term-gradient-descent)　[学习率](#term-learning-rate)　[批次](#term-batch)　[训练轮次](#term-epoch)　[欠拟合](#term-underfitting)　[过拟合](#term-overfitting)　[泛化](#term-generalization)
-- **数学工具**　[向量](#term-vector)　[欧氏距离](#term-euclidean-distance)
+- **数学工具**　[矩阵](#term-matrix)　[矩阵乘法](#term-matrix-multiplication)　[向量](#term-vector)　[欧氏距离](#term-euclidean-distance)
 - **分类结果**　[准确率](#term-accuracy)　[精确率](#term-precision)　[召回率](#term-recall)
 - **学习方式**　[监督学习](#term-supervised-learning)　[无监督学习](#term-unsupervised-learning)　[自监督学习](#term-self-supervised-learning)　[强化学习](#term-reinforcement-learning)
 - **语言**　[大模型](#term-large-model)　[语言模型](#term-language-model)　[词元](#term-token)　[分词器](#term-tokenizer)　[嵌入](#term-embedding)　[注意力](#term-attention)　[Transformer 架构](#term-transformer)　[上下文窗口](#term-context-window)　[预训练](#term-pretraining)　[微调](#term-fine-tuning)　[解码](#term-decoding)　[温度](#term-temperature)

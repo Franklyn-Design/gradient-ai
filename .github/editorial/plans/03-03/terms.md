@@ -1,0 +1,1 @@
+新增导数（Derivative，term-derivative）。已讲：梯度 term-gradient、梯度下降 term-gradient-descent、损失函数 term-loss-function、参数 term-parameter、学习率 term-learning-rate、向量 term-vector。若用偏导数一词，新增偏导数（Partial Derivative，term-partial-derivative），讲清是固定其他旋钮的变化率。

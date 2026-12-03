@@ -1,0 +1,9 @@
+{
+  "files": {
+    "README.md": "d7f3ca69b610f8d0b4ee5ebc6151b64f9d82ad916291f24f9311a5c192889145",
+    "appendix/glossary.md": "e91a3d00902f50f786025cf843e1f4acc22d6d4ffc419e1bce737e0a1937c9ee",
+    "docs/03-toolbox/03-01-vectors.md": "ca28d60b0661273ea914342b1d18d456044229e2e2af8bed874b4f88fe10bb93",
+    "docs/03-toolbox/03-02-matrix-multiplication.md": "18fff6cdeebff03aa29d9dd2405af298dd4a2f5e145d37cc9d60fe2bce999ae9"
+  },
+  "version": "5c956ba64fe36f7bf2b4f4b59cf8c12d24293e89763e0a74a4c2286cb823aafe"
+}

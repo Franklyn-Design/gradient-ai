@@ -1,8 +1,10 @@
 # 出版进度
 
-第一、二部已齐，第三部已完成 03-01。下一篇 [03-02 矩阵与矩阵乘法](plans/03-02/outline.md) 用两间活动室的配料表讲批量计算。术语随章补齐。00-01 的阅读路线已体现在首页，00-03 入门自测已上线，00-02 路线图随主线扩展。
+第一、二部已齐，第三部已完成 03-02。下一篇 [03-03 导数与梯度](plans/03-03/outline.md) 返回第十一章的估价器。[正文初稿](plans/03-03/draft.md)已保存，接续时核对运算、补词典与相邻导航，送同版双审。术语随章补齐。00-01 的阅读路线已体现在首页，00-03 入门自测已上线，00-02 路线图随主线扩展。
 
 ## 已出版篇目
+
+- [03-02 两间活动室各要多少张讲义？](archive/03-02-matrix-multiplication/)
 
 - [03-01 三张人物卡，哪两张更相近？](archive/03-01-vectors/)
 
@@ -116,3 +118,5 @@
 | [召回率](../../appendix/glossary.md#term-recall) | `term-recall` | Recall、查全率 | 02-08 | 测试集、标签 |
 | [向量](../../appendix/glossary.md#term-vector) | `term-vector` | Vector | 03-01 | 特征 |
 | [欧氏距离](../../appendix/glossary.md#term-euclidean-distance) | `term-euclidean-distance` | Euclidean Distance | 03-01 | 向量 |
+| [矩阵](../../appendix/glossary.md#term-matrix) | `term-matrix` | Matrix | 03-02 | 向量 |
+| [矩阵乘法](../../appendix/glossary.md#term-matrix-multiplication) | `term-matrix-multiplication` | Matrix Multiplication | 03-02 | 矩阵 |

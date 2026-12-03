@@ -88,4 +88,4 @@ flowchart LR
 
 **本章词语**　[向量](../../appendix/glossary.md#term-vector) · [欧氏距离](../../appendix/glossary.md#term-euclidean-distance)
 
-[← 第十五章　两个分信员都对了八封，你选哪一个？](../02-learning/02-08-classification-metrics.md)　｜　[按词查找](../../appendix/glossary.md)　｜　[回到目录](../../README.md)
+[← 第十五章　两个分信员都对了八封，你选哪一个？](../02-learning/02-08-classification-metrics.md)　｜　[按词查找](../../appendix/glossary.md)　｜　[回到目录](../../README.md)　｜　[第十七章　两间活动室各要多少张讲义？ →](03-02-matrix-multiplication.md)
