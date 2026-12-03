@@ -1,0 +1,19 @@
+[
+  0,
+  "Same pair of replies. Which one works?",
+  "Choose A, B, or “revise both” before you switch conditions and check your reason.",
+  [
+    [
+      "Recipient has no idea what was lost",
+      "Choose B. It names both the east gate office and the umbrella, so the forwarded message stands on its own."
+    ],
+    [
+      "Recipient has a photo and wants the shorter reply",
+      "Choose A. The item is known, both give the correct gate and A is shorter."
+    ],
+    [
+      "Log updated to the west gate",
+      "Revise both. Both name the east gate. Correct the location before comparing the wording for this recipient."
+    ]
+  ]
+]

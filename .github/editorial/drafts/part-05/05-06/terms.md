@@ -1,0 +1,1 @@
+沿用速查章已有的 Alignment（term-alignment）词条，首次系统展开。新增两版词条：RLHF（term-rlhf）、Reward Model（term-reward-model）、DPO（term-dpo）。复用强化学习（term-reinforcement-learning）、模型（term-model）、监督微调（term-sft，05-05 草稿）。参考助手、成对选择、选中和落选均就地用大白话解释；PPO 只在来源标示或作已解释步骤的算法名，不作新的知识依赖。英文缩写均解释读法。
