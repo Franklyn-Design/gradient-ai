@@ -1,8 +1,10 @@
 # 出版进度
 
-第一、二部已齐，第三部已完成 03-03。下一篇 [03-04 概率与概率分布](plans/03-04/outline.md) 已存[掷骰与抽词卡的开篇练习](plans/03-04/draft.md)，接续时扩写成章并双审。术语随章补齐。00-01 的阅读路线已体现在首页，00-03 入门自测已上线，00-02 路线图随主线扩展。
+第一、二部已齐，第三部已完成 03-04。下一篇 [03-05 Python 最小必备](plans/03-05/outline.md) 已存[计数器开篇](plans/03-05/draft.md)，接续时补可运行代码、实测与双审。术语随章补齐。00-01 的阅读路线已体现在首页，00-03 入门自测已上线，00-02 路线图随主线扩展。
 
 ## 已出版篇目
+
+- [03-04 猜下一张词卡，概率表说了什么？](archive/03-04-probability/)
 
 - [03-03 旋钮只挪一点，误差会变多快？](archive/03-03-derivatives/)
 
@@ -124,3 +126,6 @@
 | [矩阵乘法](../../appendix/glossary.md#term-matrix-multiplication) | `term-matrix-multiplication` | Matrix Multiplication | 03-02 | 矩阵 |
 | [导数](../../appendix/glossary.md#term-derivative) | `term-derivative` | Derivative | 03-03 | 损失函数 |
 | [偏导数](../../appendix/glossary.md#term-partial-derivative) | `term-partial-derivative` | Partial Derivative | 03-03 | 导数 |
+| [概率](../../appendix/glossary.md#term-probability) | `term-probability` | Probability | 03-04 | 无 |
+| [概率分布](../../appendix/glossary.md#term-probability-distribution) | `term-probability-distribution` | Probability Distribution | 03-04 | 概率 |
+| [条件概率](../../appendix/glossary.md#term-conditional-probability) | `term-conditional-probability` | Conditional Probability | 03-04 | 概率 |

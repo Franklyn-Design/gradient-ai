@@ -1,0 +1,10 @@
+{
+  "files": {
+    "README.md": "c43e9a2e27895d408491ca92284570aed22701bea978323c1f960322998163bb",
+    "appendix/glossary.md": "05d73dc296035cf98307d20ba729934a66d43fb26e6598eed24293ee20cb8f6f",
+    "docs/01-basics/01-03-sixty-terms.md": "550b4a87c90a78164941a793e1e1f06f5953666fd20aed63a61245679c108a61",
+    "docs/03-toolbox/03-03-derivatives.md": "cb1f9871698977d23ff33c1a805a91f7c7afbdc79c958b8fa360a805491e3cd3",
+    "docs/03-toolbox/03-04-probability.md": "165ace611a8a459226bfad47a31d0a640bb907c221ed0276e44ffb4f54098a58"
+  },
+  "version": "1186af7363e7f905f11174a380cd6b30ef72ecebb58ba36d531209dab7bf9976"
+}

@@ -94,4 +94,4 @@ flowchart LR
 
 **本章词语**　[导数](../../appendix/glossary.md#term-derivative) · [偏导数](../../appendix/glossary.md#term-partial-derivative) · [梯度](../../appendix/glossary.md#term-gradient)
 
-[← 第十七章　两间活动室各要多少张讲义？](03-02-matrix-multiplication.md)　｜　[按词查找](../../appendix/glossary.md)　｜　[回到目录](../../README.md)
+[← 第十七章　两间活动室各要多少张讲义？](03-02-matrix-multiplication.md)　｜　[按词查找](../../appendix/glossary.md)　｜　[回到目录](../../README.md)　｜　[第十九章　猜下一张词卡，概率表说了什么？ →](03-04-probability.md)

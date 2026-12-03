@@ -405,7 +405,7 @@
 <a id="lookup-temperature"></a>
 ### 温度（Temperature）
 
-**一句话**　采样时用来调节候选概率集中程度的数值，通常越高，低概率候选获得的机会越多。
+**一句话**　采样时用来调节候选[概率](../../appendix/glossary.md#term-probability)集中程度的数值，通常越高，低[概率](../../appendix/glossary.md#term-probability)候选获得的机会越多。
 
 **生活类比**　像把抽签盒里极受欢迎的几张签和冷门签的机会拉近一些。
 

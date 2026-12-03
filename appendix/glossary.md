@@ -142,6 +142,21 @@
 <a id="letter-c"></a>
 ## C
 
+<a id="term-conditional-probability"></a>
+### Conditional Probability
+
+| 项目 | 内容 |
+|---|---|
+| 全称 | Conditional Probability |
+| 中文 | 条件概率 |
+| 读音 | /kənˈdɪʃənəl ˌprɑːbəˈbɪləti/，近似“肯迪舍讷尔·普拉伯比利蒂”。 |
+| 别名 | 条件概率 |
+| 一句话 | 已知某个条件成立时，一件事发生的可能性。 |
+| 小白类比 | 只看已经抽到书的那一批，接下来抽到句号的机会。 |
+| 难度 | ⭐⭐☆☆☆ |
+| 首次讲解 | [第十九章　条件概率](../docs/03-toolbox/03-04-probability.md#conditional) |
+| 相关词 | [概率](#term-probability) |
+
 <a id="term-chunking"></a>
 ### Chunking
 
@@ -825,6 +840,36 @@
 <a id="letter-p"></a>
 ## P
 
+<a id="term-probability-distribution"></a>
+### Probability Distribution
+
+| 项目 | 内容 |
+|---|---|
+| 全称 | Probability Distribution |
+| 中文 | 概率分布 |
+| 读音 | /ˌprɑːbəˈbɪləti ˌdɪstrəˈbjuːʃən/，近似“普拉伯比利蒂·迪斯特里比尤申”。 |
+| 别名 | 概率分布 |
+| 一句话 | 描述机会如何分配给各种可能结果的规则。有限种互斥且穷尽的结果可以用一张总和为 1 的表表示。 |
+| 小白类比 | 十张纸签中五张给笔、三张给书、两张给水。 |
+| 难度 | ⭐⭐☆☆☆ |
+| 首次讲解 | [第十九章　概率分布](../docs/03-toolbox/03-04-probability.md#distribution) |
+| 相关词 | [概率](#term-probability) |
+
+<a id="term-probability"></a>
+### Probability
+
+| 项目 | 内容 |
+|---|---|
+| 全称 | Probability |
+| 中文 | 概率 |
+| 读音 | /ˌprɑːbəˈbɪləti/，近似“普拉伯比利蒂”。 |
+| 别名 | 概率 |
+| 一句话 | 在给定条件下，用 0 到 1 之间的数表示一件事发生的可能性。 |
+| 小白类比 | 公平六面骰子下一次掷出六点的机会是六分之一。 |
+| 难度 | ⭐⭐☆☆☆ |
+| 首次讲解 | [第十九章　概率](../docs/03-toolbox/03-04-probability.md#chance) |
+| 相关词 | [概率分布](#term-probability-distribution) |
+
 <a id="term-partial-derivative"></a>
 ### Partial Derivative
 
@@ -1064,7 +1109,7 @@
 | 中文 | 温度 |
 | 读音 | /ˈtemprətʃɚ/，近似“滕普勒彻”。 |
 | 别名 | 温度 |
-| 一句话 | 采样时用来调节候选概率集中程度的数值，通常越高，低概率候选获得的机会越多。 |
+| 一句话 | 采样时用来调节候选[概率](#term-probability)集中程度的数值，通常越高，低[概率](#term-probability)候选获得的机会越多。 |
 | 小白类比 | 像把抽签盒里极受欢迎的几张签和冷门签的机会拉近一些。 |
 | 难度 | ⭐⭐☆☆☆ |
 | 首次讲解 | [第三章　温度](../docs/01-basics/01-03-sixty-terms.md#lookup-temperature) |
@@ -1312,7 +1357,7 @@
 
 - **基础**　[人工智能](#term-ai)　[专家系统](#term-expert-system)　[机器学习](#term-machine-learning)　[深度学习](#term-deep-learning)　[数据集](#term-dataset)　[样本](#term-example)　[特征](#term-feature)　[标签](#term-label)　[训练](#term-training)　[推理](#term-inference)　[训练集](#term-training-set)　[验证集](#term-validation-set)　[测试集](#term-test-set)　[数据泄漏](#term-data-leakage)
 - **[模型](#term-model)**　[模型](#term-model)　[参数](#term-parameter)　[超参数](#term-hyperparameter)　[神经网络](#term-neural-network)　[损失函数](#term-loss-function)　[梯度](#term-gradient)　[梯度下降](#term-gradient-descent)　[学习率](#term-learning-rate)　[批次](#term-batch)　[训练轮次](#term-epoch)　[欠拟合](#term-underfitting)　[过拟合](#term-overfitting)　[泛化](#term-generalization)
-- **数学工具**　[导数](#term-derivative)　[偏导数](#term-partial-derivative)　[矩阵](#term-matrix)　[矩阵乘法](#term-matrix-multiplication)　[向量](#term-vector)　[欧氏距离](#term-euclidean-distance)
+- **数学工具**　[概率](#term-probability)　[概率分布](#term-probability-distribution)　[条件概率](#term-conditional-probability)　[导数](#term-derivative)　[偏导数](#term-partial-derivative)　[矩阵](#term-matrix)　[矩阵乘法](#term-matrix-multiplication)　[向量](#term-vector)　[欧氏距离](#term-euclidean-distance)
 - **分类结果**　[准确率](#term-accuracy)　[精确率](#term-precision)　[召回率](#term-recall)
 - **学习方式**　[监督学习](#term-supervised-learning)　[无监督学习](#term-unsupervised-learning)　[自监督学习](#term-self-supervised-learning)　[强化学习](#term-reinforcement-learning)
 - **语言**　[大模型](#term-large-model)　[语言模型](#term-language-model)　[词元](#term-token)　[分词器](#term-tokenizer)　[嵌入](#term-embedding)　[注意力](#term-attention)　[Transformer 架构](#term-transformer)　[上下文窗口](#term-context-window)　[预训练](#term-pretraining)　[微调](#term-fine-tuning)　[解码](#term-decoding)　[温度](#term-temperature)
