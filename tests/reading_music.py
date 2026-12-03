@@ -70,6 +70,53 @@ def check_reader(browser, base, locale, width):
         page.close()
 
 
+def check_glossary(browser, base, root):
+    page = browser.new_page(viewport={"width": 360, "height": 800})
+    audio_requests = []
+    page.on("request", lambda req: audio_requests.append(req.url) if "/pronunciation/" in req.url and req.url.endswith(".mp3") else None)
+    page.add_init_script("""window.clips = [];
+        const start = AudioBufferSourceNode.prototype.start;
+        AudioBufferSourceNode.prototype.start = function(...args) {
+          clips.push(this.buffer.duration);
+          return start.apply(this, args);
+        };""")
+    try:
+        page.goto(base + "/zh-cn/?read=appendix%2Fglossary.md#term-prompt")
+        prompt = page.get_by_role("button", name="听 Prompt 的英文发音")
+        expect(prompt).to_be_visible()
+        count = len(list((root / "assets/pronunciation").glob("*.mp3")))
+        expect(page.locator(".term-sound")).to_have_count(count)
+        expect(page.locator(".term-fields")).to_have_count(count)
+        assert not audio_requests
+        page.locator("#music-toggle").click()
+        page.wait_for_function("document.querySelector('audio').currentTime > 0")
+        page.evaluate("""() => {
+          window.player = document.querySelector('audio');
+          window.stops = 0;
+          player.addEventListener('pause', () => stops++);
+        }""")
+        prompt.click()
+        page.wait_for_function("clips.length === 1 && clips[0] > 0")
+        assert audio_requests[-1].endswith("/prompt.mp3")
+        page.locator("#reading-size").fill("26")
+        assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
+        page.locator("#edition-switch").click()
+        expect(page.get_by_role("button", name="Hear Prompt")).to_be_visible()
+        expect(page.locator("#reading-size")).to_have_value("26")
+        page.locator('header a[href="./#contents"]').click()
+        expect(page.locator(".part").first).to_be_visible()
+        expect(page.locator(".term-sound")).to_have_count(0)
+        page.locator("#start").click()
+        expect(page.locator("#article h1")).to_be_visible()
+        expect(page.locator(".term-sound")).to_have_count(0)
+        page.go_back()
+        page.go_back()
+        expect(page.get_by_role("button", name="Hear Prompt")).to_be_visible()
+        assert page.evaluate("player === document.querySelector('audio') && !player.paused && stops === 0")
+    finally:
+        page.close()
+
+
 if __name__ == "__main__":
     root = Path(__file__).resolve().parents[1] / "dist"
     with ThreadingHTTPServer(("127.0.0.1", 0), partial(QuietFiles, directory=root)) as server:
@@ -81,6 +128,8 @@ if __name__ == "__main__":
                 for locale, width in (("zh-cn", 390), ("en", 1280)):
                     check_reader(browser, f"http://127.0.0.1:{server.server_port}", locale, width)
                     print(f"Continuous playback verified: {locale}, {width}px")
+                check_glossary(browser, f"http://127.0.0.1:{server.server_port}", root)
+                print("Glossary pronunciation, mobile layout, edition switching and audio continuity verified")
                 browser.close()
         finally:
             server.shutdown()

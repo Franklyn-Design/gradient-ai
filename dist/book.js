@@ -1,7 +1,7 @@
 "use strict";
-const englishEdition = document.documentElement.lang === "en";
+let englishEdition = document.documentElement.lang === "en";
 const localized = (chinese, english) => englishEdition ? english : chinese;
-const bookRoot = localized("../book/", "../book/en/");
+let bookRoot = localized("../book/", "../book/en/");
 const repository = "Franklyn-Design/gradient-ai";
 const gitRoot = "https://github.com/" + repository;
 const readingPath = () => new URLSearchParams(location.search).get("read");
@@ -168,25 +168,25 @@ marked.use({ extensions: [{
 }] });
 
 function setupReadingSize() {
-  const control = $("reading-size");
-  const key = "gradient.readingSize";
+  let size = $("reading-size").valueAsNumber;
   try {
-    const saved = Number(localStorage.getItem(key));
-    if (Number.isInteger(saved) && saved >= Number(control.min) && saved <= Number(control.max)) {
-      control.value = String(saved);
-    }
-  } catch { /* The control still works without storage. */ }
-  function apply() {
-    const size = control.valueAsNumber;
+    const saved = Number(localStorage.getItem("gradient.readingSize"));
+    if (Number.isInteger(saved) && saved >= Number($("reading-size").min) && saved <= Number($("reading-size").max)) size = saved;
+  } catch { /* The control also works without browser storage. */ }
+  function sync() {
+    const control = $("reading-size");
+    control.value = String(size);
     $("reader").style.setProperty("--reading-size", (size / 16) + "rem");
     $("size-value").value = size + " px";
-    control.setAttribute("aria-valuetext", size + localized(" 像素"," pixels"));
+    control.setAttribute("aria-valuetext", size + localized(" 像素", " pixels"));
   }
-  control.addEventListener("input", () => {
-    apply();
-    try { localStorage.setItem(key, control.value); } catch { /* Optional preference. */ }
+  document.addEventListener("input", event => {
+    if (event.target.id !== "reading-size") return;
+    size = event.target.valueAsNumber;
+    sync();
+    try { localStorage.setItem("gradient.readingSize", String(size)); } catch { /* Optional preference. */ }
   });
-  apply();
+  return sync;
 }
 
 function scrollToAnchor() {
@@ -222,9 +222,14 @@ async function renderChapter(article, requested, parts) {
   }
   document.title=(article.querySelector("h1")?.textContent || localized("阅读","Read"))+" · Gradient";
   rewriteLinks(article,requested,"main");
+  if (requested === "appendix/glossary.md") {
+    const {mountGlossary} = await import("./glossary.js");
+    if (article.isConnected) mountGlossary(article);
+  }
   const practice = await import("./practice.js").catch(() => null);
   if (!article.isConnected) return;
-  practice?.mountPractice(article, requested);
+  await practice?.mountPractice(article, requested);
+  if (!article.isConnected) return;
   scrollToAnchor();
   await diagrams(article).catch(()=>{});
   if (article.isConnected) scrollToAnchor();
@@ -234,69 +239,109 @@ function showReadError() {
   $("notice").replaceChildren(document.createTextNode(localized("暂时无法打开这一页。","This page could not be opened. ")),link(localized("回到目录","Return to contents"),"README.md"));
 }
 
-async function main(){
-  const language = $("edition-switch");
-  const alternate = language.getAttribute("href");
-  const updateLanguageLink = () => { language.href = alternate + location.search + location.hash; };
-  updateLanguageLink();
-  window.addEventListener("hashchange", updateLanguageLink);
-  const saved=await fetchText(bookRoot+"README.md");
-  const parts=contents(saved);
-  const requested = readingPath();
-  if (!requested || requested==="README.md"){
-    const extent = (englishEdition ? /^\*\*Edition length\*\* +(.+)$/m : /^\*\*本版篇幅\*\*[　 ]+(.+)$/m).exec(saved);
-    const method = (englishEdition ? /^Word counts include.*$/m : /^篇幅按目录.*$/m).exec(saved);
-    if (extent && method) {
-      $("book-extent").textContent = extent[1];
-      $("extent-method").textContent = method[0];
-      $("extent-note").hidden = false;
-    }
-    showCatalog(parts);
-    $("filter").addEventListener("input",e=>showCatalog(parts,e.target.value));
-    if (["#contents", "#music-credits", "#credits-title"].includes(location.hash)) $(location.hash.slice(1)).scrollIntoView();
-    return;
+function prepareEdition(saved) {
+  const parts = contents(saved);
+  const extent = (englishEdition ? /^\*\*Edition length\*\* +(.+)$/m : /^\*\*本版篇幅\*\*[　 ]+(.+)$/m).exec(saved);
+  const method = (englishEdition ? /^Word counts include.*$/m : /^篇幅按目录.*$/m).exec(saved);
+  if (extent && method) {
+    $("book-extent").textContent = extent[1];
+    $("extent-method").textContent = method[0];
+    $("extent-note").hidden = false;
   }
-  $("hero").hidden = true;
-  $("contents").hidden = true;
-  $("reader").hidden = false;
+  showCatalog(parts);
+  $("filter").addEventListener("input",e=>showCatalog(parts,e.target.value));
   $("shelf").open = matchMedia("(min-width:651px)").matches;
-  setupReadingSize();
-  setupReadingMusic();
+  return parts;
+}
 
-  // Keep the reader controls and its playing audio alive across chapter changes.
-  let currentPath;
-  function openChapter(path, focus = false) {
-    currentPath = path;
-    updateLanguageLink();
-    sidebar(parts, path);
-    $("notice").replaceChildren();
-    const previous = $("article");
-    const article = previous.cloneNode(false);
-    previous.replaceWith(article);
-    if (focus) {
-      article.focus({preventScroll:true});
-      window.scrollTo(0, 0);
+async function main() {
+  const syncMusic = setupReadingMusic();
+  const syncSize = setupReadingSize();
+  const editions = new Map();
+  const shellParts = ["header", "main", "footer", ".skip"];
+  let shellPath = location.pathname;
+  let routeKey;
+  let sequence = 0;
+
+  // Keep the audio element outside both translated page shells.
+  async function editionAt(path) {
+    if (!editions.has(path)) {
+      const load = async () => {
+        const isEnglish = path === "/en/";
+        const root = isEnglish ? "../book/en/" : "../book/";
+        const html = path === shellPath ? document : new DOMParser().parseFromString(await fetchText(path), "text/html");
+        const nodes = shellParts.map(selector => html.querySelector(selector));
+        const saved = await fetchText(root + "README.md");
+        return {nodes, saved, root, lang: html.documentElement.lang, title: html.title,
+          description: html.querySelector('meta[name="description"]').content};
+      };
+      editions.set(path, load().catch(error => { editions.delete(path); throw error; }));
     }
-    renderChapter(article, path, parts).catch(() => {
-      if (article.isConnected) showReadError();
-    });
+    return editions.get(path);
+  }
+
+  function updateLanguageLink() {
+    $("edition-switch").href = (englishEdition ? "/zh-cn/" : "/en/") + location.search + location.hash;
+  }
+  async function navigate(focus = false) {
+    const ticket = ++sequence;
+    const path = location.pathname;
+    routeKey = path + location.search;
+    const requested = readingPath();
+    try {
+      const edition = await editionAt(path);
+      if (ticket !== sequence) return;
+      if (shellPath !== path) {
+        shellParts.forEach((selector, i) => document.querySelector(selector).replaceWith(edition.nodes[i]));
+        shellPath = path;
+      }
+      document.documentElement.lang = edition.lang;
+      document.querySelector('meta[name="description"]').content = edition.description;
+      englishEdition = edition.lang === "en";
+      bookRoot = edition.root;
+      document.title = edition.title;
+      if (!edition.parts) edition.parts = prepareEdition(edition.saved);
+      updateLanguageLink();
+      const home = !requested || requested === "README.md";
+      $("hero").hidden = !home;
+      $("contents").hidden = !home;
+      $("reader").hidden = home;
+      const music = $("reading-music");
+      if (home) $("parts").before(music);
+      else document.querySelector(".reader-tools").prepend(music);
+      syncMusic();
+      syncSize();
+      $("notice").replaceChildren();
+      const previous = $("article");
+      const article = previous.cloneNode(false);
+      article.classList.remove("glossary");
+      previous.replaceWith(article);
+      if (focus) {
+        (home ? $("main") : article).focus({preventScroll:true});
+        window.scrollTo(0, 0);
+      }
+      if (home) { scrollToAnchor(); return; }
+      sidebar(edition.parts, requested);
+      await renderChapter(article, requested, edition.parts);
+    } catch {
+      if (ticket === sequence) showReadError();
+    }
   }
   document.addEventListener("click", event => {
     if (event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
     const anchor = event.target.closest("a[href]");
     if (!(anchor instanceof HTMLAnchorElement) || anchor.hasAttribute("download") || (anchor.target && anchor.target !== "_self")) return;
     const url = new URL(anchor.href);
-    if (url.origin !== location.origin || url.pathname !== location.pathname) return;
-    const path = url.searchParams.get("read");
-    if (!path || !readable(path) || (url.search === location.search && url.hash)) return;
+    if (url.origin !== location.origin || !["/en/", "/zh-cn/"].includes(url.pathname)) return;
+    if (url.pathname + url.search === routeKey && url.hash) return;
     event.preventDefault();
     if (url.href !== location.href) history.pushState(null, "", url);
-    openChapter(path, true);
+    navigate(true);
   });
   window.addEventListener("popstate", () => {
-    const path = readingPath();
-    if (path && path !== currentPath) openChapter(path);
+    if (location.pathname + location.search !== routeKey) navigate();
   });
-  openChapter(requested);
+  window.addEventListener("hashchange", updateLanguageLink);
+  await navigate();
 }
 main().catch(showReadError);

@@ -1,5 +1,3 @@
-const en = document.documentElement.lang === "en";
-const { activities } = await import(en ? "./book/en/assets/practice/chapters.js" : "./book/assets/practice/chapters.js");
 
 function node(tag, text, className) {
   const el = document.createElement(tag);
@@ -86,7 +84,7 @@ function mountActivity(article, activity) {
   article.insertBefore(card, next);
 }
 
-function mountQuiz(article) {
+function mountQuiz(article, en) {
   const questions = [...article.querySelectorAll("h3")].map(heading => {
     const list = heading.nextElementSibling;
     const details = list?.nextElementSibling;
@@ -143,8 +141,11 @@ function mountQuiz(article) {
   });
 }
 
-export function mountPractice(article, path) {
-  if (path === "docs/00-guide/00-03-self-check.md") return mountQuiz(article);
+export async function mountPractice(article, path) {
+  const en = document.documentElement.lang === "en";
+  if (path === "docs/00-guide/00-03-self-check.md") return mountQuiz(article, en);
   const id = path.match(/^docs\/[^/]+\/(\d\d-\d\d)-/)?.[1];
-  if (activities[id]) mountActivity(article, activities[id]);
+  if (!id) return;
+  const {activities} = await import(en ? "./book/en/assets/practice/chapters.js" : "./book/assets/practice/chapters.js");
+  if (article.isConnected && activities[id]) mountActivity(article, activities[id]);
 }
