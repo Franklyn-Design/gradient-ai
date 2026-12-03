@@ -1,6 +1,6 @@
 # 第一章　一封邮件，四个常被混用的词
 
-[目录](../../README.md)　·　第一部　机器怎样学会判断
+[目录](../../README.md)　｜　[← 第一部导读](../00-guide/part-1.md)
 
 **阅读约 9 分钟，无需编程。** 读完你可以画出三个概念的包含关系，解释第四个词描述什么，还能用六封邮件检验一条自己写的规则。
 
@@ -18,7 +18,7 @@
 
 **[人工智能](../../appendix/glossary.md#term-ai)（[Artificial Intelligence](../../appendix/glossary.md#term-ai)，简称 [AI](../../appendix/glossary.md#term-ai)）**研究怎样让机器完成感知环境、根据线索作判断等任务。收件箱能不能理解来信的用意，是这个领域可以研究的问题。要检验它分得好不好，可以先看看只按发件人邮箱查名单能分对多少封；光看产品上写着“智能收件箱”，还看不出它用了什么方法。
 
-**[机器学习](../../appendix/glossary.md#term-machine-learning)（[Machine Learning](../../appendix/glossary.md#term-machine-learning)，简称 [ML](../../appendix/glossary.md#term-machine-learning)）**给了我们另一种做法。你挑出过去的邮件，给每封标出你当时选的文件夹，再交给电脑。它尝试找出哪些线索有助于重现这些判断。比如“全场”“领取”和某种促销措辞一起出现时，广告的可能性较高。以后商家即使换个邮箱发广告，只要用词仍有相似之处，它也有机会分对。你仍然要告诉它目标，也仍然要检查它学到了什么。例子来自书店时表现好，并不保证它认得招聘广告。
+**[机器学习](../../appendix/glossary.md#term-machine-learning)（[Machine Learning](../../appendix/glossary.md#term-machine-learning)，简称 [ML](../../appendix/glossary.md#term-machine-learning)）**给了我们另一种做法。你挑出过去的邮件，给每封标出你当时选的文件夹，再交给电脑。电脑把你放进广告文件夹的邮件和留在收件箱的邮件放在一起比较。假如前一组常把“限时领取”和“点击选购”写在一起，后一组很少这样写，这个差别就可能帮它认出下一封广告。以后商家即使换个邮箱发广告，只要用词仍有相似之处，它也有机会分对。你仍然要告诉它目标，也仍然要检查它学到了什么。例子来自书店时表现好，并不保证它认得招聘广告。
 
 **[深度学习](../../appendix/glossary.md#term-deep-learning)（[Deep Learning](../../appendix/glossary.md#term-deep-learning)，简称 [DL](../../appendix/glossary.md#term-deep-learning)）**是[机器学习](../../appendix/glossary.md#term-machine-learning)中的一类方法。你可以想象一组接力分信的人。前面的人看到局部措辞，后面的人把几处线索合起来，尝试判断整封信的用途。这样，“领券下单”和“上次下单的发票抬头有误”虽然都有“下单”，却能得到不同判断。
 
@@ -72,7 +72,7 @@ flowchart TD
 
 假设两种办法都在一百封练习信里分错两封。第一种放过两封广告，第二种藏起两封待付款的通知。统计上看，答对的总数相同；对收件人来说，错过付款期限可能要花半天补救。因此，“哪个好”还需要知道错误落在谁身上、出现在哪种步骤、能否撤回。可以先把可疑来信放进待复核区，记录人最终怎样处理，再决定是否值得自动移走。
 
-对熟悉[模型](../../appendix/glossary.md#term-model)的读者，还有一个容易忽略的实验细节。如果同一场促销给十个人发了近乎相同的邮件，把其中九封拿来教、最后一封拿来考，结果可能看上去异常漂亮。要估计陌生商家的表现，可以按商家分开准备学习用和检验用的[样本](../../appendix/glossary.md#term-example)；要估计下个月的表现，就按时间分开。两种切分回答的产品问题不同。评价之前先说清楚你想把结果推广到哪里。[延伸阅读：scikit-learn 关于检验数据泄漏的说明](https://scikit-learn.org/stable/common_pitfalls.html#data-leakage)
+对熟悉[模型](../../appendix/glossary.md#term-model)的读者，还有一个容易忽略的实验细节。如果同一场促销给十个人发了近乎相同的邮件，把其中九封拿来教、最后一封拿来考，结果可能看上去异常漂亮。要估计陌生商家的表现，可以按商家分开准备学习用和检验用的[样本](../../appendix/glossary.md#term-example)；要估计下个月的表现，就按时间分开。两种切分回答的产品问题不同。评价之前先说清楚你想把结果推广到哪里。[按组留出整组记录](https://scikit-learn.org/stable/modules/cross_validation.html#cross-validation-iterators-for-grouped-data) · [按时间留出后来的记录](https://scikit-learn.org/stable/modules/cross_validation.html#cross-validation-of-time-series-data)
 
 ## 小结与自测
 

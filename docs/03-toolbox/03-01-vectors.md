@@ -1,6 +1,6 @@
 # 第十六章　三张人物卡，哪两张更相近？
 
-[目录](../../README.md)　｜　[上一章　两个分信员都对了八封，你选哪一个？](../02-learning/02-08-classification-metrics.md)
+[目录](../../README.md)　｜　[← 第三部导读](../00-guide/part-3.md)
 
 **难度 ⭐⭐☆☆☆　阅读约 7 分钟，纸笔即可。**
 
@@ -39,7 +39,7 @@ flowchart LR
 
 请把三张卡的身高全部改写成毫米，其他两栏照旧。先猜一猜：没有谁长高，谁更靠近甲的答案会变吗？
 
-甲、乙的身高现在是 1700 与 1730，差 30。原样套用刚才的规则，平方和变成 900 加 16，即 916。它的平方根大于 30。甲、丙身高本来就相同，距离仍是 6。现在轮到丙排在前面了。你不必求出 916 精确的平方根才能比较。[SciPy 对欧氏距离的定义](https://docs.scipy.org/doc/scipy/reference/generated/scipy.spatial.distance.euclidean.html)
+甲、乙的身高现在是 1700 与 1730，差 30。原样套用刚才的规则，平方和变成 900 加 16，即 916。它的平方根大于 30。甲、丙身高本来就相同，距离仍是 6。现在轮到丙排在前面了。你不必求出 916 精确的平方根才能比较。打开下面的软件说明，如果公式一时看不懂，可以先找输入说明里的 u 和 v：它们分别装一个人的各项数字。前面算的“各项差先平方、加起来再开平方”，就是这项工具在各项同等计入时算的距离。[SciPy 的距离计算说明](https://docs.scipy.org/doc/scipy/reference/generated/scipy.spatial.distance.euclidean.html)
 
 如果你本来就想维持那套厘米口径，要么先把毫米除以 10 转回厘米，要么在算身高差时用 10 毫米作为一份。30 毫米仍算三份，平方和又回到 25。若真的想让年龄差占更重的分量，也可以明说，并试着把调整后的次序与这次排练想解决的问题核对。
 
@@ -88,4 +88,4 @@ flowchart LR
 
 **本章词语**　[向量](../../appendix/glossary.md#term-vector) · [欧氏距离](../../appendix/glossary.md#term-euclidean-distance)
 
-[← 第十五章　两个分信员都对了八封，你选哪一个？](../02-learning/02-08-classification-metrics.md)　｜　[按词查找](../../appendix/glossary.md)　｜　[回到目录](../../README.md)　｜　[第十七章　两间活动室各要多少张讲义？ →](03-02-matrix-multiplication.md)
+[← 第三部导读](../00-guide/part-3.md)　｜　[按词查找](../../appendix/glossary.md)　｜　[回到目录](../../README.md)　｜　[第十七章　两间活动室各要多少张讲义？ →](03-02-matrix-multiplication.md)

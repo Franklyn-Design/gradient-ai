@@ -1,0 +1,29 @@
+{
+  "files": {
+    "README.md": "56fbb4fe892d081efc6a5c7a9e78fe26f2ddbd0556411fdd9a6b6507bfb7edf7",
+    "docs/00-guide/00-00-preface.md": "84a590b3020f7672ac6570e4c5052e276651c625e4dcd1faec33dbb1e61ef531",
+    "docs/00-guide/part-1.md": "c74c43262999654bcdbcfcaf63c35aa1af90c1c632718eebdf0ab0fa9f11fdf2",
+    "docs/00-guide/part-2.md": "21544c899e5605c7effc645608a29497477b8ed279b81cbf35c2e51b51201fa3",
+    "docs/00-guide/part-3.md": "97f3a802be1e0a71a3417829ffb6285c8bef23d489f8e2c4cb69802a75325834",
+    "docs/00-guide/part-4.md": "f4934868f03273ea1e7418600877f9c40928629f7bb4d678c3e004211e781a94",
+    "docs/01-basics/01-01-learning.md": "a6dcf256489d23ca299afa7c200b3285741b45c527fbc908bc85cbb664d0fbb3",
+    "docs/01-basics/01-02-history.md": "76317f8a8a686dc8bbdf2b3f7b628570da23b9f69661a8c574084548e38a4ee0",
+    "docs/01-basics/01-03-sixty-terms.md": "3385e371791db4d2bc2c01dc5e5e714cc418166ec651fac4aa03edc6180745d2",
+    "docs/01-basics/01-04-product-claims.md": "d590f53bebcd4fd60a0bcc07c7e5434c3fb3ac9352e4173f6aec0de64ce90927",
+    "docs/01-basics/01-05-capabilities.md": "16f5e0b392105222f0b045036368c02f851486c635726a9b8b03a3844ab5bab5",
+    "docs/01-basics/01-07-product-model-organization.md": "7ef15090d1c5a2b5f920be679f1205af1cb249b242fe970c328438947dd4615c",
+    "docs/02-learning/02-01-learning-from-sales.md": "25512615dc0d3536cac61bc505190bc8afac45c1fa2f28788b965c121008d076",
+    "docs/02-learning/02-04-gradient-descent.md": "847532f64ab6c1d10e21dd37ebfbfdace243c26a41d290d00117ea357b4e3f7f",
+    "docs/02-learning/02-08-classification-metrics.md": "84f3bb3bc5ea34cf9d0a749a9298c82147223fd1938cab2638be8e1146def752",
+    "docs/03-toolbox/03-01-vectors.md": "8898f2aadfcbaaaca9e142c43d61f53eadfcc4a006c391ff9aa0c9a3ab515735",
+    "docs/03-toolbox/03-03-derivatives.md": "08ef26ef569dcf9e26a8fa383f94b2ffbc6081ce9d244b944f38837101780cb2",
+    "docs/03-toolbox/03-06-autograd.md": "928b9c3a3b624d23295dbde8cff35c7f95d0826b4c53c6bed433595e8c0928ed",
+    "docs/03-toolbox/03-07-gpu.md": "22866d0cad6c6c1174ee6417cb5f8e9bad5785aa92a270f2f5499e9b2d302c5b",
+    "docs/04-deep-learning/04-01-neurons.md": "1dd853f11b4179ea666d54e2de78d26c13b7bef9eaedb6e8626ee743b41e14da",
+    "docs/04-deep-learning/04-04-training-controls.md": "0bc40e7372df81cbb40bf44525ae79e790c7bb14c9ce27b520902cc854176ba3",
+    "docs/04-deep-learning/04-07-attention.md": "8efdfead3f1e163e606307d04d99aec40df16018d8192e377620e8d6bb3e168c",
+    "docs/04-deep-learning/04-08-transformer.md": "4f5e66b6f3c21b8da138ca3a37f777db737e98074c94d1fa8695d415f809469d",
+    "docs/04-deep-learning/04-09-mini-transformer.md": "b4ae025af7ac921a6ae45c2c0bee437ae30d08e0b4f3f2608a15c9d6cc9c2a70"
+  },
+  "version": "d10ae2429fb29ca46aafe951c8cecbab2daa95ca4f0fc4393e9483cb959bcf5e"
+}

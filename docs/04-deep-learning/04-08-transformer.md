@@ -31,7 +31,9 @@ flowchart LR
 | 按份额取回内容 | 3 × 2 | 每个提问位置拿回两列 |
 | 两个头的结果并排放 | 3 × 4 | 同一个位置的两份结果各占两列 |
 
-并排放好后，还要做一次列与列之间的变换，输出保留四列。把原来的三行四列逐格加回来，这条近路叫[残差连接](../../appendix/glossary.md#term-residual-connection)。尺寸相同才能直接相加。再在每一行内部校准数值尺度，这叫[层归一化](../../appendix/glossary.md#term-layer-normalization)。接着，每一行分别经过同一套小网络，例如把四列变八列、中间经过一次非线性变换、再收回四列，然后再走一次加回原输入和校准。这里“原输入”指进入这套小网络时的表。各行共用这套计算，它不负责让甲行去查乙行。
+并排放好后，还要做一次列与列之间的变换，输出保留四列。把原来的三行四列逐格加回来，这条近路叫[残差连接](../../appendix/glossary.md#term-residual-connection)。尺寸相同才能直接相加。
+
+接着，只看第一张词卡自己的四个数，用这四个数求平均值，量一量它们围绕平均值有多分散，再依此调整这一行。第二张卡的四个数另算。这样逐行校准，叫[层归一化](../../appendix/glossary.md#term-layer-normalization)。接着，每一行分别经过同一套小网络，例如把四列变八列、中间经过一次非线性变换、再收回四列，然后再走一次加回原输入和校准。这里“原输入”指进入这套小网络时的表。各行共用这套计算，它不负责让甲行去查乙行。
 
 上面讲的是原论文里先加再校准的次序，有些实现把校准放到子层之前。多层叠起来，总表始终保留一行对应一个输入位置。这一侧叫编码器。把它比作三位中文同事各自整理笔记很方便，但他们交出的其实是连续数值，里面不会出现可以逐句朗读的中文解释。
 
@@ -41,7 +43,7 @@ flowchart LR
 
 英文侧先做这样的[自注意力](../../appendix/glossary.md#term-self-attention)，再用得到的英文表示作为问题，向中文那三行要卡面提示和内容。这就是[交叉注意力](../../appendix/glossary.md#term-cross-attention)。看一个头：两行问题各要比较三个中文位置，打分表是 **2 × 3**；取回内容后是 **2 × 2**，两头合回 **2 × 4**。答复回到英文位置，总数仍是两行。经过近路、校准和逐行的小网络，最后把四列投到候选词表上。假设词表大小为六，每行会给出六个分数，最终是 **2 × 6**。要继续写，就取最后一行的分数选下一个词，把选出的词接回英文输入。
 
-这套由编码器和译文侧的[解码器](../../appendix/glossary.md#term-decoder)配合的结构，是 [Transformer](../../appendix/glossary.md#term-transformer) 最初的机器翻译设计。如今常见的续写[模型](../../appendix/glossary.md#term-model)也用其中的构件，但可以只留有遮挡的[解码器](../../appendix/glossary.md#term-decoder)，不设单独的中文输入侧。下一章做的就是后一种小实验。[原论文结构图及第 3 节](https://arxiv.org/abs/1706.03762) · [编码与解码的逐层说明](https://d2l.ai/chapter_transformers/encoders-decoders.html)
+这套由编码器和译文侧的[解码器](../../appendix/glossary.md#term-decoder)配合的结构，是 [Transformer](../../appendix/glossary.md#term-transformer) 最初的机器翻译设计。如今常见的续写[模型](../../appendix/glossary.md#term-model)也用其中的构件，但可以只留有遮挡的[解码器](../../appendix/glossary.md#term-decoder)，不设单独的中文输入侧。下一章做的就是后一种小实验。[原论文结构图及第 3 节](https://arxiv.org/html/1706.03762#S3) · [编码与解码的逐层说明](https://d2l.ai/chapter_transformers/encoders-decoders.html)
 
 ## 动手　只添一张卡
 
@@ -56,7 +58,7 @@ flowchart LR
 
 **一次算出两行等于一次生成两个未知词吗？** 练习时两个输入已经给定，可在遮挡条件下并行算多行。真正生成时，后一行要用上刚选出来的词，通常还要再走一步。只看[矩阵](../../appendix/glossary.md#term-matrix)形状无法判断程序有没有偷看后文。
 
-**为何既要位置又要遮挡？** 位置告诉计算“这张卡在第几格”，遮挡决定“这一行被允许读哪些格”。给卡片印上页码，不会自动盖住后面的答案。若输入行数从三增加到六，完整的内部比较会从九个位置对增至三十六个；逐行小网络仍然只处理六行。研究替代结构或比较长文成本时，要先问是哪一项随长度增长。[多头计算的图解](https://d2l.ai/chapter_attention-mechanisms-and-transformers/multihead-attention.html)
+**为何既要位置又要遮挡？** 位置告诉计算“这张卡在第几格”，遮挡决定“这一行被允许读哪些格”。给卡片印上页码，不会自动盖住后面的答案。若输入行数从三增加到六，完整的内部比较会从九个位置对增至三十六个；逐行小网络仍然只处理六行。研究替代结构或比较长文成本时，要先问是哪一项随长度增长。[原论文第 4 节：为什么句子变长后，逐对比较会变贵](https://arxiv.org/html/1706.03762#S4)
 
 **本章词语**　[Transformer](../../appendix/glossary.md#term-transformer) · [自注意力](../../appendix/glossary.md#term-self-attention) · [交叉注意力](../../appendix/glossary.md#term-cross-attention)
 

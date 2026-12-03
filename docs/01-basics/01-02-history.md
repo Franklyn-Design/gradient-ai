@@ -22,7 +22,7 @@
 
 你已经积累了许多封亲手分类的来信。与其继续猜所有表达，可以把一部分邮件连同正确类别交给[机器学习](../../appendix/glossary.md#term-machine-learning)方法，让它学着判断另一部分邮件。立刻出现了新的分工：人负责界定“待办”的意义，系统从示例里找规律。
 
-早期做这类任务时，人经常先挑好可供学习的线索，例如某个词是否出现。遇到图像这样的输入，要人列出“猫耳朵”“车轮边缘”的所有可靠写法就困难得多。[深度学习](../../appendix/glossary.md#term-deep-learning)让许多层计算一起学习怎样提取和组合线索。2012 年，Krizhevsky、Sutskever 和 Hinton 在大规模图像分类任务中展示了这种做法的效果。丰富的标注图像、网络设计和可用的计算能力都参与了这次进展。2012 年标记的是一次有影响的实验，研究者在此前已研究[神经网络](../../appendix/glossary.md#term-neural-network)多年。[论文：ImageNet Classification with Deep Convolutional Neural Networks](https://proceedings.neurips.cc/paper/2012/hash/c399862d3b9d6b76c8436e924a68c45b-Abstract.html)
+早期做这类任务时，人经常先挑好可供学习的线索，例如某个词是否出现。遇到图像这样的输入，要人列出“猫耳朵”“车轮边缘”的所有可靠写法就困难得多。[深度学习](../../appendix/glossary.md#term-deep-learning)让许多层计算一起学习怎样提取和组合线索。2012 年，Krizhevsky、Sutskever 和 Hinton 在大规模图像分类任务中展示了这种做法的效果。丰富的标注图像、网络设计和可用的计算能力都参与了这次进展。2012 年标记的是一次有影响的实验，研究者在此前已研究[神经网络](../../appendix/glossary.md#term-neural-network)多年。[原论文：怎样给照片中的物体分类（2012）](https://proceedings.neurips.cc/paper/2012/hash/c399862d3b9d6b76c8436e924a68c45b-Abstract.html)
 
 ## 第三站：读到这个词时，该看信里的哪一处
 
@@ -30,7 +30,7 @@
 
 可以把这个难题想成用荧光笔做阅读。处理“老地方”这几个字时，让旧信中某些位置的信息占较大分量，其他位置占较小分量。这叫**[注意力](../../appendix/glossary.md#term-attention)（[attention](../../appendix/glossary.md#term-attention)）**。比方的局限是，人涂了哪一句能直接展示；[模型](../../appendix/glossary.md#term-model)算出来的分量来自数值运算，单凭它们无法证明[模型](../../appendix/glossary.md#term-model)作出某种回答的全部理由。
 
-2017 年，Vaswani 等人提出 **[Transformer](../../appendix/glossary.md#term-transformer)**，一种借助[注意力](../../appendix/glossary.md#term-attention)把不同位置的信息联系起来的计算结构。原论文展示的是机器翻译。后来，许多根据已有文字估计后续文字的生成式[语言模型](../../appendix/glossary.md#term-language-model)沿用了这条技术路线。换回我们的例子，有了更合适的办法联系信中不同位置的文字，“老地方”仍然可能指错地方。如果没有把旧信交给它，再擅长联系文字的[模型](../../appendix/glossary.md#term-model)也看不见那封旧信。[论文：Attention Is All You Need](https://arxiv.org/abs/1706.03762)
+2017 年，Vaswani 等人提出 **[Transformer](../../appendix/glossary.md#term-transformer)**，一种借助[注意力](../../appendix/glossary.md#term-attention)把不同位置的信息联系起来的计算结构。原论文展示的是机器翻译。后来，许多根据已有文字估计后续文字的生成式[语言模型](../../appendix/glossary.md#term-language-model)沿用了这条技术路线。换回我们的例子，有了更合适的办法联系信中不同位置的文字，“老地方”仍然可能指错地方。如果没有把旧信交给它，再擅长联系文字的[模型](../../appendix/glossary.md#term-model)也看不见那封旧信。[原论文：同一句话里的词怎样互相参考来完成翻译（2017）](https://arxiv.org/abs/1706.03762)
 
 ```mermaid
 flowchart TD
@@ -45,7 +45,7 @@ flowchart TD
 
 再把任务换一下。这次电脑的输出是文字。常见的写信助手用生成式[语言模型](../../appendix/glossary.md#term-language-model)，根据已经看到的文字，估计接下来哪些文字片段更合适，选出一个，再接着往下写。从大量文本中学习这种任务，使同一套计算方法可以用于许多写作场景。要让它听懂“请拟一封简短回信”，研究者还会用指令示例和人的反馈调整它回答问题的方式。
 
-2022 年 11 月 30 日，ChatGPT 以对话产品的形式开放试用。最容易被忽略的一点就在这儿：打开网页就能用，是人接触技术的方式发生了变化。那一天并非[语言模型](../../appendix/glossary.md#term-language-model)、对话系统或[注意力](../../appendix/glossary.md#term-attention)的发明日。[产品发布说明：Introducing ChatGPT](https://openai.com/index/chatgpt/)
+2022 年 11 月 30 日，ChatGPT 以对话产品的形式开放试用。最容易被忽略的一点就在这儿：打开网页就能用，是人接触技术的方式发生了变化。那一天并非[语言模型](../../appendix/glossary.md#term-language-model)、对话系统或[注意力](../../appendix/glossary.md#term-attention)的发明日。[OpenAI 当时怎样介绍这款对话产品](https://openai.com/index/chatgpt/)
 
 草稿写着“好的，星期五在图书馆二楼见”。它可能恰好正确。若旧信还写了“二楼周五封闭维修”，则这封语气自然的回信恰好漏了最重要的条件。让[模型](../../appendix/glossary.md#term-model)起草、要求它列出依据、再核对原文，是三次不同的操作。文风流畅只能帮你判断第一项。
 

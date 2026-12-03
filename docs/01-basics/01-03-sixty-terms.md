@@ -323,7 +323,7 @@
 
 **你会在哪听到**　“测长度时用的是实际服务配套的那套切分规则吗？”
 
-[读音与完整词条](../../appendix/glossary.md#term-tokenizer)　·　[Hugging Face 语言模型课程](https://huggingface.co/learn/llm-course/chapter1/1)
+[读音与完整词条](../../appendix/glossary.md#term-tokenizer)　·　[看一行文字怎样切成片段并变为编号](https://huggingface.co/learn/llm-course/chapter2/4)
 
 <a id="lookup-embedding"></a>
 ### 嵌入（Embedding）
@@ -367,7 +367,7 @@
 
 **你会在哪听到**　“整本手册和聊天记录都放进来，还留得下回信吗？”
 
-[读音与完整词条](../../appendix/glossary.md#term-context-window)　·　[Hugging Face 语言模型课程](https://huggingface.co/learn/llm-course/chapter1/1)
+[读音与完整词条](../../appendix/glossary.md#term-context-window)　·　[Google 词表：一次可容纳多少文字](https://developers.google.com/machine-learning/glossary#context-window)
 
 <a id="lookup-pretraining"></a>
 ### 预训练（Pretraining）
@@ -500,9 +500,9 @@
 
 **生活类比**　像回信里郑重写了一个退款天数，却找不到任何支持这个天数的条款。
 
-**你会在哪听到**　“能让它指出“七天内退款”来自馆规的哪一段吗？”
+**你会在哪听到**　“它说七天内退款。馆规里哪一段写了这个期限？”
 
-[读音与完整词条](../../appendix/glossary.md#term-hallucination)　·　[不可靠生成的讨论](https://arxiv.org/abs/2305.14251)
+[读音与完整词条](../../appendix/glossary.md#term-hallucination)　·　[Google 词表：回答可能凭空添加什么](https://developers.google.com/machine-learning/glossary#hallucination)
 
 <a id="lookup-tool-calling"></a>
 ### 工具调用（Tool Calling）
@@ -648,7 +648,7 @@
 
 **你会在哪听到**　“同时接待许多人以后，每分钟能完成多少封回信？”
 
-[读音与完整词条](../../appendix/glossary.md#term-throughput)　·　[Google 机器学习词汇表](https://developers.google.com/machine-learning/glossary)
+[读音与完整词条](../../appendix/glossary.md#term-throughput)　·　[NVIDIA 示例：完成的请求数怎样折算成每秒处理量](https://docs.nvidia.com/deeplearning/triton-inference-server/user-guide/docs/perf_analyzer/docs/measurements_metrics.html#how-throughput-is-calculated)
 
 <a id="lookup-benchmark"></a>
 ### 基准测试（Benchmark）

@@ -4,6 +4,8 @@
 
 ## 已出版篇目
 
+- [前言、四部导读、篇幅与引用释读](archive/preface-reader-edition/)
+
 - [第四部全九章；新增第 27–31 章及五个实验](archive/fourth-complete/)
 
 - [邮件例子与中文用词修订](archive/mail-language/)

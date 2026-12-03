@@ -22,7 +22,7 @@
 |---|---|---|---|
 | 2022 年 11 月 30 日 | OpenAI | ChatGPT | 当时支撑聊天服务的系统也叫 ChatGPT，来自对 GPT-3.5 系列中一个[模型](../../appendix/glossary.md#term-model)的进一步[训练](../../appendix/glossary.md#term-training)。[发布说明](https://openai.com/index/chatgpt/) |
 | 2024 年 5 月 13 日 | OpenAI | ChatGPT | GPT-4o 的文字和图像能力从当天起陆续进入 ChatGPT。[发布说明](https://openai.com/index/hello-gpt-4o/) |
-| 2024 年 4 月 18 日 | Meta | Meta [AI](../../appendix/glossary.md#term-ai) 聊天助手 | Meta 在这次公告中明确说助手采用了 Llama 3。公告没有列出某次对话使用的具体版本。[发布说明](https://about.fb.com/news/2024/04/meta-ai-assistant-built-with-llama-3/) |
+| 2024 年 4 月 18 日 | Meta | [Meta AI](https://about.fb.com/news/2024/04/meta-ai-assistant-built-with-llama-3/) 聊天助手 | Meta 在这次公告中明确说助手采用了 Llama 3。公告没有列出某次对话使用的具体版本。[发布说明](https://about.fb.com/news/2024/04/meta-ai-assistant-built-with-llama-3/) |
 
 先把表里的第一、二行连起来。产品名字相同，两个日期对应的技术说明却有变化。再看第三行，产品名里有公司名，剩下的两个字母也没告诉你它采用哪一代系统。要知道这些关系，要看公告怎么写。
 
@@ -49,20 +49,20 @@ flowchart LR
 
 阿乔接着问：“既然我能用网页，能不能把它搬到图书馆自己的电脑上？”回到三格，先说清楚想搬什么。想把聊天记录带走，要看产品的导出功能；想在别的机器运行[模型](../../appendix/glossary.md#term-model)，需要运行程序、合适的硬件和学到的那组数值。[权重](../../appendix/glossary.md#term-weight)就是这些数值中的一类，也是[参数](../../appendix/glossary.md#term-parameter)的例子。能取得它们，是“[开放权重](../../appendix/glossary.md#term-open-weights)”关心的那一步。对只提供远程服务、没有提供[权重](../../appendix/glossary.md#term-weight)下载的版本，你仍然可以使用服务，却不能凭一个网址就把那一版搬走。
 
-以 2024 年 4 月发布的 Meta Llama 3 为例，它的代码仓库说明了如何申请下载[权重](../../appendix/glossary.md#term-weight)，写明接受许可证的步骤。下一页的社区许可证还单列了额外商业条款。看见下载入口，可以记录“有[权重](../../appendix/glossary.md#term-weight)获取途径”；准备修改或分发时，要读选中版本的条款。聊天助手 Meta [AI](../../appendix/glossary.md#term-ai)、Llama 3 的下载材料和社区许可证分别回答三个不同问题。[2024 年 4 月 18 日的仓库说明](https://github.com/meta-llama/llama3/blob/7f91eaa1037954c4600d4a80126933408103aba6/README.md) · [这版的社区许可证](https://github.com/meta-llama/llama3/blob/7f91eaa1037954c4600d4a80126933408103aba6/LICENSE)
+以 2024 年 4 月发布的 Meta Llama 3 为例，它的代码仓库说明了如何申请下载[权重](../../appendix/glossary.md#term-weight)，写明接受许可证的步骤。下一页的社区许可证还单列了额外商业条款。看见下载入口，可以记录“有[权重](../../appendix/glossary.md#term-weight)获取途径”；准备修改或分发时，要读选中版本的条款。聊天助手 [Meta AI](https://about.fb.com/news/2024/04/meta-ai-assistant-built-with-llama-3/)、Llama 3 的下载材料和社区许可证分别回答三个不同问题。[2024 年 4 月 18 日的仓库说明](https://github.com/meta-llama/llama3/blob/7f91eaa1037954c4600d4a80126933408103aba6/README.md) · [这版的社区许可证](https://github.com/meta-llama/llama3/blob/7f91eaa1037954c4600d4a80126933408103aba6/LICENSE)
 
 <a id="open-source-ai"></a>
 有人会把这些情况都简写成“开源”。若要使用**[开源人工智能](../../appendix/glossary.md#term-open-source-ai)（[Open Source AI](../../appendix/glossary.md#term-open-source-ai)）**这个说法，最好同时写明判断依据。依照开放源代码促进会（OSI）的 1.0 版定义，人们应能自由使用、研究、修改和分享系统，同时要能取得可供修改的形式，包括足够详细的[训练](../../appendix/glossary.md#term-training)数据信息、相应代码和[参数](../../appendix/glossary.md#term-parameter)。它对数据信息有具体要求，不能简写成“每一份原始数据必须公开下载”。只拿到[权重](../../appendix/glossary.md#term-weight)，还不足以逐项作出这个判断。[OSI 定义原文](https://opensource.org/ai/open-source-ai-definition)
 
 ## 动手试试：纠正一张消息卡
 
-> “我们用的都是 Meta。群友能打开 Meta [AI](../../appendix/glossary.md#term-ai)，所以这次回答一定来自某个指定大小的 Llama 3，我们也可以把它原样装到馆里的电脑，再发给别的馆。”
+> “我们用的都是 Meta。群友能打开 [Meta AI](https://about.fb.com/news/2024/04/meta-ai-assistant-built-with-llama-3/)，所以这次回答一定来自某个指定大小的 Llama 3，我们也可以把它原样装到馆里的电脑，再发给别的馆。”
 
 拿笔给消息里的四个判断分别圈出依据。你手上只有表中的 Meta 公告、Llama 3 仓库说明和对应的许可证。哪些信息已经够，哪些需要去找别的记录？
 
 <details><summary>一张可以发回群里的更正</summary>
 
-“请先写明所用产品叫 Meta [AI](../../appendix/glossary.md#term-ai)。2024 年 4 月的公告说明它当时采用 Llama 3，没有给出你这次对话使用的具体大小。Llama 3 的相应文件可以按说明申请取得；在自己的机器运行还要核对资源和软件，能否按计划分发要核对该版本的许可条款。即使成功在馆里运行了[模型](../../appendix/glossary.md#term-model)，也还没有复制 Meta [AI](../../appendix/glossary.md#term-ai) 聊天服务的全部功能。”
+“请先写明所用产品叫 [Meta AI](https://about.fb.com/news/2024/04/meta-ai-assistant-built-with-llama-3/)。2024 年 4 月的公告说明它当时采用 Llama 3，没有给出你这次对话使用的具体大小。Llama 3 的相应文件可以按说明申请取得；在自己的机器运行还要核对资源和软件，能否按计划分发要核对该版本的许可条款。即使成功在馆里运行了[模型](../../appendix/glossary.md#term-model)，也还没有复制 [Meta AI](https://about.fb.com/news/2024/04/meta-ai-assistant-built-with-llama-3/) 聊天服务的全部功能。”
 
 回看这段话，发布方是谁、发布过什么、一次实际使用留下了什么证据，各自都有落脚处。
 </details>
@@ -102,4 +102,4 @@ flowchart LR
 
 **本章词语**　[模型](../../appendix/glossary.md#term-model) · [开放权重](../../appendix/glossary.md#term-open-weights) · [开源人工智能](../../appendix/glossary.md#term-open-source-ai)
 
-[← 第六章　第一次用好 AI 助手](01-06-first-assistant.md)　｜　[按词查找](../../appendix/glossary.md)　｜　[回到目录](../../README.md)　｜　[翻到第二部　盖住成交价，你还能猜出多少？ →](../02-learning/02-01-learning-from-sales.md)
+[← 第六章　第一次用好 AI 助手](01-06-first-assistant.md)　｜　[按词查找](../../appendix/glossary.md)　｜　[回到目录](../../README.md)　｜　[翻到第二部导读 →](../00-guide/part-2.md)
