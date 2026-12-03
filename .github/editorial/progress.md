@@ -1,8 +1,10 @@
 # 出版进度
 
-主线从 01-01 与 01-02 开始；01-03 速查已收录 60 词；下一篇按总目录推进 01-04，[大纲、实查模型卡与开篇素材](plans/01-04/outline.md)已经就绪。术语随章补齐。00-01 的阅读路线已体现在首页，00-03 入门自测已上线，00-02 路线图随主线扩展。
+主线已完成至 01-04，下一篇是 01-05《AI 能做什么、不能做什么》。术语随章补齐。00-01 的阅读路线已体现在首页，00-03 入门自测已上线，00-02 路线图随主线扩展。
 
 ## 已出版篇目
+
+- [01-04 听懂一段产品介绍](archive/01-04-product-claims/)
 
 - [01-03 必会 60 词速查](archive/01-03-sixty/)
 
@@ -61,7 +63,7 @@
 | [向量数据库](../../appendix/glossary.md#term-vector-database) | `term-vector-database` | Vector Database、向量数据库 | 01-03 | 嵌入（前文已讲或本条当场解释） |
 | [重排](../../appendix/glossary.md#term-reranking) | `term-reranking` | Reranking、重排 | 01-03 | 检索（前文已讲或本条当场解释） |
 | [幻觉](../../appendix/glossary.md#term-hallucination) | `term-hallucination` | Hallucination、幻觉 | 01-03 | 语言模型（前文已讲或本条当场解释） |
-| [工具调用](../../appendix/glossary.md#term-tool-calling) | `term-tool-calling` | Tool Calling、工具调用 | 01-03 | 应用程序编程接口（前文已讲或本条当场解释） |
+| [工具调用](../../appendix/glossary.md#term-tool-calling) | `term-tool-calling` | Tool Calling、工具调用、函数调用、Function calling | 01-03 | 应用程序编程接口（前文已讲或本条当场解释） |
 | [工作流](../../appendix/glossary.md#term-workflow) | `term-workflow` | Workflow、工作流 | 01-03 | 工具调用（前文已讲或本条当场解释） |
 | [评测集](../../appendix/glossary.md#term-evaluation-set) | `term-evaluation-set` | Evaluation Set、评测集 | 01-03 | 样本（前文已讲或本条当场解释） |
 | [大语言模型](../../appendix/glossary.md#term-llm) | `term-llm` | Large Language Model、大语言模型、大型语言模型 | 01-03 | 语言模型（前文已讲或本条当场解释） |
@@ -76,3 +78,4 @@
 | [基准测试](../../appendix/glossary.md#term-benchmark) | `term-benchmark` | Benchmark、基准测试 | 01-03 | 评测集（前文已讲或本条当场解释） |
 | [部署](../../appendix/glossary.md#term-deployment) | `term-deployment` | Deployment、部署 | 01-03 | 推理（前文已讲或本条当场解释） |
 | [对齐](../../appendix/glossary.md#term-alignment) | `term-alignment` | Alignment、对齐 | 01-03 | 模型（前文已讲或本条当场解释） |
+| [模型卡](../../appendix/glossary.md#term-model-card) | `term-model-card` | Model Card、模型说明卡 | 01-04 | 模型 |
