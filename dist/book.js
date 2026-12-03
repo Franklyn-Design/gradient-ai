@@ -4,8 +4,7 @@ const localized = (chinese, english) => englishEdition ? english : chinese;
 const bookRoot = localized("../book/", "../book/en/");
 const repository = "Franklyn-Design/gradient-ai";
 const gitRoot = "https://github.com/" + repository;
-const query = new URLSearchParams(location.search);
-const requested = query.get("read");
+const readingPath = () => new URLSearchParams(location.search).get("read");
 const $ = (id) => document.getElementById(id);
 const route = (path, hash = "") => path === "README.md" ? "./#contents" : "?read=" + encodeURIComponent(path) + hash;
 const readable = (p) => /^(?:docs|appendix|code)\/[\w./-]+$/.test(p) && !p.includes("..");
@@ -78,9 +77,9 @@ function showCatalog(parts, term = "") {
   });
   if (!root.children.length) root.append(element("p",localized("没有找到匹配章节，请试试另一个词。","No matching chapters. Try another word.")));
 }
-function sidebar(parts) {
-  $("shelf").open = matchMedia("(min-width:651px)").matches;
+function sidebar(parts, requested) {
   const root = $("shelf-list");
+  root.replaceChildren();
   function readingLink(label, path) {
     const a = link(label, path, "side-link");
     if (path === requested) { a.classList.add("current"); a.setAttribute("aria-current", "page"); }
@@ -123,18 +122,37 @@ function rewriteLinks(article,path,ref) {
     const frame=element("div","","table-wrap");table.before(frame);frame.append(table);
   }
 }
+let diagramLibrary;
+let diagramId = 0;
+function loadDiagramLibrary() {
+  if (!diagramLibrary) {
+    diagramLibrary = new Promise((resolve, reject) => {
+      const tag = element("script");
+      tag.src = "../vendor/mermaid.js";
+      tag.onload = resolve;
+      tag.onerror = reject;
+      document.head.append(tag);
+    }).then(() => {
+      mermaid.initialize({startOnLoad:false,securityLevel:"strict",theme:"base",themeVariables:{primaryColor:"#eee7fb",primaryBorderColor:"#aa93d0",primaryTextColor:"#261936",lineColor:"#705790",fontFamily:"system-ui, sans-serif"}});
+    }).catch(error => {
+      diagramLibrary = null;
+      throw error;
+    });
+  }
+  return diagramLibrary;
+}
 async function diagrams(article) {
-  const blocks=[...article.querySelectorAll("pre > code.language-mermaid")];
+  const blocks = article.querySelectorAll("pre > code.language-mermaid");
   if (!blocks.length) return;
-  await new Promise((resolve,reject)=>{
-    const tag=element("script");tag.src="../vendor/mermaid.js";tag.onload=resolve;tag.onerror=reject;document.head.append(tag);
-  });
-  mermaid.initialize({startOnLoad:false,securityLevel:"strict",theme:"base",themeVariables:{primaryColor:"#eee7fb",primaryBorderColor:"#aa93d0",primaryTextColor:"#261936",lineColor:"#705790",fontFamily:"system-ui, sans-serif"}});
-  for(const [i,block] of blocks.entries()){
-    try{
-      const result=await mermaid.render("book-diagram-"+i,block.textContent);
-      const frame=element("div","","diagram");frame.innerHTML=result.svg;block.parentElement.replaceWith(frame);
-    } catch { /* The text diagram stays readable if rendering is unavailable. */ }
+  await loadDiagramLibrary();
+  for (const block of blocks) {
+    if (!article.isConnected) return;
+    try {
+      const result = await mermaid.render("book-diagram-" + (++diagramId), block.textContent);
+      const frame = element("div", "", "diagram");
+      frame.innerHTML = result.svg;
+      block.parentElement.replaceWith(frame);
+    } catch { /* Keep the text diagram if rendering is unavailable. */ }
   }
 }
 // A glossary link often touches Chinese prose on both sides. CommonMark can
@@ -149,7 +167,7 @@ marked.use({ extensions: [{
   }
 }] });
 
-function setupReadingSize(article) {
+function setupReadingSize() {
   const control = $("reading-size");
   const key = "gradient.readingSize";
   try {
@@ -160,7 +178,7 @@ function setupReadingSize(article) {
   } catch { /* The control still works without storage. */ }
   function apply() {
     const size = control.valueAsNumber;
-    article.style.setProperty("--reading-size", (size / 16) + "rem");
+    $("reader").style.setProperty("--reading-size", (size / 16) + "rem");
     $("size-value").value = size + " px";
     control.setAttribute("aria-valuetext", size + localized(" 像素"," pixels"));
   }
@@ -171,36 +189,25 @@ function setupReadingSize(article) {
   apply();
 }
 
-async function main(){
-  const language = $("edition-switch");
-  const alternate = language.getAttribute("href");
-  const updateLanguageLink = () => { language.href = alternate + location.search + location.hash; };
-  updateLanguageLink();
-  window.addEventListener("hashchange", updateLanguageLink);
-  const saved=await fetchText(bookRoot+"README.md");
-  const parts=contents(saved);
-  if (!requested || requested==="README.md"){
-    const extent = (englishEdition ? /^\*\*Edition length\*\* +(.+)$/m : /^\*\*本版篇幅\*\*[　 ]+(.+)$/m).exec(saved);
-    const method = (englishEdition ? /^Word counts include.*$/m : /^篇幅按目录.*$/m).exec(saved);
-    if (extent && method) {
-      $("book-extent").textContent = extent[1];
-      $("extent-method").textContent = method[0];
-      $("extent-note").hidden = false;
-    }
-    showCatalog(parts);
-    $("filter").addEventListener("input",e=>showCatalog(parts,e.target.value));
-    if (["#contents", "#music-credits", "#credits-title"].includes(location.hash)) $(location.hash.slice(1)).scrollIntoView();
-    return;
+function scrollToAnchor() {
+  if (!location.hash) return;
+  let id;
+  try { id = decodeURIComponent(location.hash.slice(1)); } catch { return; }
+  const target = document.getElementById(id);
+  if (!target) return;
+  for (let parent = target.parentElement; parent; parent = parent.parentElement) {
+    if (parent.tagName === "DETAILS") parent.open = true;
   }
-  $("hero").hidden=true;$("contents").hidden=true;$("reader").hidden=false;sidebar(parts);
-  const article=$("article");
+  target.scrollIntoView();
+}
+
+async function renderChapter(article, requested, parts) {
   const found=parts.some(part=>part.rows.some(row=>row.path===requested));
   if (!readable(requested) || !(found || requested.startsWith("appendix/") || requested.startsWith("docs/00-guide/") || requested.startsWith("code/"))){
     throw Error(localized("这一页不在本书目录中。","This page is outside the book."));
   }
   const md=await fetchText(bookRoot+requested);
-  setupReadingSize(article);
-  setupReadingMusic();
+  if (!article.isConnected) return;
   if(!requested.endsWith(".md")){
     const pre=element("pre"),code=element("code",md);pre.append(code);article.append(pre);return;
   }
@@ -216,17 +223,80 @@ async function main(){
   document.title=(article.querySelector("h1")?.textContent || localized("阅读","Read"))+" · Gradient";
   rewriteLinks(article,requested,"main");
   const practice = await import("./practice.js").catch(() => null);
+  if (!article.isConnected) return;
   practice?.mountPractice(article, requested);
-  const scrollToAnchor=()=>{
-    if (!location.hash) return;
-    let id;try{id=decodeURIComponent(location.hash.slice(1));}catch{return;}
-    const target=document.getElementById(id);
-    if(target){for(let e=target.parentElement;e;e=e.parentElement) if(e.tagName==="DETAILS") e.open=true;target.scrollIntoView();}
-  };
   scrollToAnchor();
   await diagrams(article).catch(()=>{});
-  scrollToAnchor();
+  if (article.isConnected) scrollToAnchor();
 }
-main().catch(()=>{
+
+function showReadError() {
   $("notice").replaceChildren(document.createTextNode(localized("暂时无法打开这一页。","This page could not be opened. ")),link(localized("回到目录","Return to contents"),"README.md"));
-});
+}
+
+async function main(){
+  const language = $("edition-switch");
+  const alternate = language.getAttribute("href");
+  const updateLanguageLink = () => { language.href = alternate + location.search + location.hash; };
+  updateLanguageLink();
+  window.addEventListener("hashchange", updateLanguageLink);
+  const saved=await fetchText(bookRoot+"README.md");
+  const parts=contents(saved);
+  const requested = readingPath();
+  if (!requested || requested==="README.md"){
+    const extent = (englishEdition ? /^\*\*Edition length\*\* +(.+)$/m : /^\*\*本版篇幅\*\*[　 ]+(.+)$/m).exec(saved);
+    const method = (englishEdition ? /^Word counts include.*$/m : /^篇幅按目录.*$/m).exec(saved);
+    if (extent && method) {
+      $("book-extent").textContent = extent[1];
+      $("extent-method").textContent = method[0];
+      $("extent-note").hidden = false;
+    }
+    showCatalog(parts);
+    $("filter").addEventListener("input",e=>showCatalog(parts,e.target.value));
+    if (["#contents", "#music-credits", "#credits-title"].includes(location.hash)) $(location.hash.slice(1)).scrollIntoView();
+    return;
+  }
+  $("hero").hidden = true;
+  $("contents").hidden = true;
+  $("reader").hidden = false;
+  $("shelf").open = matchMedia("(min-width:651px)").matches;
+  setupReadingSize();
+  setupReadingMusic();
+
+  // Keep the reader controls and its playing audio alive across chapter changes.
+  let currentPath;
+  function openChapter(path, focus = false) {
+    currentPath = path;
+    updateLanguageLink();
+    sidebar(parts, path);
+    $("notice").replaceChildren();
+    const previous = $("article");
+    const article = previous.cloneNode(false);
+    previous.replaceWith(article);
+    if (focus) {
+      article.focus({preventScroll:true});
+      window.scrollTo(0, 0);
+    }
+    renderChapter(article, path, parts).catch(() => {
+      if (article.isConnected) showReadError();
+    });
+  }
+  document.addEventListener("click", event => {
+    if (event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    const anchor = event.target.closest("a[href]");
+    if (!(anchor instanceof HTMLAnchorElement) || anchor.hasAttribute("download") || (anchor.target && anchor.target !== "_self")) return;
+    const url = new URL(anchor.href);
+    if (url.origin !== location.origin || url.pathname !== location.pathname) return;
+    const path = url.searchParams.get("read");
+    if (!path || !readable(path) || (url.search === location.search && url.hash)) return;
+    event.preventDefault();
+    if (url.href !== location.href) history.pushState(null, "", url);
+    openChapter(path, true);
+  });
+  window.addEventListener("popstate", () => {
+    const path = readingPath();
+    if (path && path !== currentPath) openChapter(path);
+  });
+  openChapter(requested);
+}
+main().catch(showReadError);
