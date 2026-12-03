@@ -1,7 +1,7 @@
 "use strict";
 const englishEdition = document.documentElement.lang === "en";
 const localized = (chinese, english) => englishEdition ? english : chinese;
-const bookRoot = localized("book/", "../book/en/");
+const bookRoot = localized("../book/", "../book/en/");
 const repository = "Franklyn-Design/gradient-ai";
 const gitRoot = "https://github.com/" + repository;
 const query = new URLSearchParams(location.search);
@@ -127,7 +127,7 @@ async function diagrams(article) {
   const blocks=[...article.querySelectorAll("pre > code.language-mermaid")];
   if (!blocks.length) return;
   await new Promise((resolve,reject)=>{
-    const tag=element("script");tag.src=localized("vendor/mermaid.js","../vendor/mermaid.js");tag.onload=resolve;tag.onerror=reject;document.head.append(tag);
+    const tag=element("script");tag.src="../vendor/mermaid.js";tag.onload=resolve;tag.onerror=reject;document.head.append(tag);
   });
   mermaid.initialize({startOnLoad:false,securityLevel:"strict",theme:"base",themeVariables:{primaryColor:"#eee7fb",primaryBorderColor:"#aa93d0",primaryTextColor:"#261936",lineColor:"#705790",fontFamily:"system-ui, sans-serif"}});
   for(const [i,block] of blocks.entries()){
@@ -173,10 +173,10 @@ function setupReadingSize(article) {
 
 async function main(){
   const language = $("edition-switch");
-  language.href = localized("en/", "../") + location.search + location.hash;
-  window.addEventListener("hashchange", () => {
-    language.href = localized("en/", "../") + location.search + location.hash;
-  });
+  const alternate = language.getAttribute("href");
+  const updateLanguageLink = () => { language.href = alternate + location.search + location.hash; };
+  updateLanguageLink();
+  window.addEventListener("hashchange", updateLanguageLink);
   const saved=await fetchText(bookRoot+"README.md");
   const parts=contents(saved);
   if (!requested || requested==="README.md"){
