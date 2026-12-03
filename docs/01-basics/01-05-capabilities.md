@@ -105,4 +105,4 @@ flowchart TD
 
 **本章词语**　[幻觉](../../appendix/glossary.md#term-hallucination) · [语言模型](../../appendix/glossary.md#term-language-model) · [工具调用](../../appendix/glossary.md#term-tool-calling)
 
-[← 第四章　听懂一段产品介绍](01-04-product-claims.md)　｜　[按词查找](../../appendix/glossary.md)　｜　[回到目录](../../README.md)
+[← 第四章　听懂一段产品介绍](01-04-product-claims.md)　｜　[按词查找](../../appendix/glossary.md)　｜　[回到目录](../../README.md)　｜　[第六章　第一次用好 AI 助手 →](01-06-first-assistant.md)
