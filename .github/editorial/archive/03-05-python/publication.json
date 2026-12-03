@@ -1,0 +1,10 @@
+{
+  "files": {
+    "README.md": "2c3c2d626f0f40c9a61a2c1ab5e978fe7d8ffd7e5e128c3a023044605f7a809d",
+    "appendix/glossary.md": "188358a44d967efd11cbbd41fac8d5ddfe8561a3cc6b1b818fa924c9777ca787",
+    "code/03-05-python/count_cards.py": "119a836a7b040411aeca7a441af3ae183132ca143a4a467c9a00ff1e76f6b564",
+    "docs/03-toolbox/03-04-probability.md": "9b7362bda1e1360c66fa34299513915f4ea37060bd8d499a52faacbe776c6513",
+    "docs/03-toolbox/03-05-python.md": "a6192f067f67940b4f0f361e0c09bb8235f08c3784b4aa9dadf9e111327dd5cd"
+  },
+  "version": "323bf4b2f610c39c16b308eeaf1fc28255f790ac713be626bc4192291368ccf4"
+}

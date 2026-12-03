@@ -1,8 +1,10 @@
 # 出版进度
 
-第一、二部已齐，第三部已完成 03-04。下一篇 [03-05 Python 最小必备](plans/03-05/outline.md) 已存[计数器开篇](plans/03-05/draft.md)，接续时补可运行代码、实测与双审。术语随章补齐。00-01 的阅读路线已体现在首页，00-03 入门自测已上线，00-02 路线图随主线扩展。
+第一、二部已齐，第三部已完成 03-05。下一篇 [03-06 NumPy 与 PyTorch 入门](plans/03-06/outline.md) 已存[完整实战待审稿](plans/03-06/draft.md)和[待审起步脚本](plans/03-06/estimate.py)，接续时配词条、实测并双审。术语随章补齐。00-01 的阅读路线已体现在首页，00-03 入门自测已上线，00-02 路线图随主线扩展。
 
 ## 已出版篇目
+
+- [03-05 把抽签记录交给电脑，能数对几张？](archive/03-05-python/)
 
 - [03-04 猜下一张词卡，概率表说了什么？](archive/03-04-probability/)
 
@@ -129,3 +131,6 @@
 | [概率](../../appendix/glossary.md#term-probability) | `term-probability` | Probability | 03-04 | 无 |
 | [概率分布](../../appendix/glossary.md#term-probability-distribution) | `term-probability-distribution` | Probability Distribution | 03-04 | 概率 |
 | [条件概率](../../appendix/glossary.md#term-conditional-probability) | `term-conditional-probability` | Conditional Probability | 03-04 | 概率 |
+| [Python 编程语言](../../appendix/glossary.md#term-python) | `term-python` | Python | 03-05 | 无 |
+| [解释器](../../appendix/glossary.md#term-interpreter) | `term-interpreter` | Interpreter | 03-05 | Python |
+| [循环](../../appendix/glossary.md#term-loop) | `term-loop` | Loop | 03-05 | Python |

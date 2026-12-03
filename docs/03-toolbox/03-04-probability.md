@@ -85,4 +85,4 @@ flowchart LR
 
 **本章词语**　[概率](../../appendix/glossary.md#term-probability) · [概率分布](../../appendix/glossary.md#term-probability-distribution) · [条件概率](../../appendix/glossary.md#term-conditional-probability)
 
-[← 第十八章　旋钮只挪一点，误差会变多快？](03-03-derivatives.md)　｜　[按词查找](../../appendix/glossary.md)　｜　[回到目录](../../README.md)
+[← 第十八章　旋钮只挪一点，误差会变多快？](03-03-derivatives.md)　｜　[按词查找](../../appendix/glossary.md)　｜　[回到目录](../../README.md)　｜　[第二十章　把抽签记录交给电脑，能数对几张？ →](03-05-python.md)
