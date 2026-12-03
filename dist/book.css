@@ -173,6 +173,15 @@ article .chapter-lab h3 { margin: 0; font-size: 1.3rem; }
 #article table, #article .lab-meter { font-size: .95em; }
 #article pre { font-size: .9em; }
 #article button { font-size: 1em; }
+.chapter-turns { display: flex; flex-wrap: wrap; gap: .25rem .5rem; }
+.chapter-turns a {
+  display: inline-flex; align-items: center; justify-content: center;
+  min-height: 44px; min-width: 44px; padding-inline: .5rem; border-radius: .4rem;
+  font: 600 .96rem/1.4 var(--sans); color: var(--purple); white-space: nowrap;
+}
+.chapter-turns a:hover { background: var(--soft); }
+.chapter-end { margin-top: 2rem; padding-top: .6rem; border-top: 1px solid var(--line); }
+.chapter-end a[rel="next"] { margin-inline-start: auto; background: var(--soft); }
 
 .book-opening { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: .4rem 1.2rem; margin: 0 0 1.15rem; }
 .book-opening a { font-weight: 600; }
