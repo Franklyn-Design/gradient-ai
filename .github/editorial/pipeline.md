@@ -29,14 +29,20 @@ flowchart TD
 
 每次只处理出版进度中的一个任务。全书词表可以分批评审；只有全书依赖和遗漏检查完成后才把整项标为完成。在 `.github/editorial/archive/<任务或批次>/` 留存大纲、术语清单、自检、词条更新、修订记录、两份审稿报告和送审文件的指纹。依赖顺序相同的词在同一篇中依次解释。
 
-双审通过后，主笔核对指纹并运行 `python3 .github/scripts/check_glossary.py`，将定稿、词条、进度和档案一起普通推送。GitHub Actions 在推送和拉取请求时自动复查术语链接。遇到并发更新，先同步并对变动材料重新送审。归档编号和最新进度用于恢复任务并避免重复发布。
+双审通过后，主笔核对指纹并运行 `python3 .github/scripts/check_glossary.py`，将定稿、词条、进度和档案提交到工作分支。GitHub Actions 在推送和拉取请求时自动复查术语链接。遇到并发更新，先同步并对变动材料重新送审。归档编号和最新进度用于恢复任务并避免重复发布。
+
+## 工作分支与合并
+
+每项维护改动单独开分支，修订继续提交在该分支上。书稿按一部组织，逐章将草稿和审稿档案推送到该部的工作分支。准备整部书稿 PR 时，从最新的 main 建发布候选分支，将已审定的整部读者文件和档案作为一个出版提交，供现有逐提交出版校验核对。
+
+主笔把通过检查的 PR 链接交给 Franklyn，由 Franklyn 手动合并到 main。待 GitHub 确认书稿已合并且检查成功，主笔从 cloudflare-pages 创建网站发布分支，基于已合并的书稿制作站点，另提 PR 给 Franklyn 合并。正式站部署后核验网址与版本。等待合并时沿用已有 PR。
 
 ## 主笔的出版检查
 
 1. 把已送审的读者文件加入 Git 暂存区。运行 `python3 .github/scripts/check_edition.py --describe` 得到文件指纹和整批版本号。小白审入门部分，专家审同版全文及小白报告；两名子 Agent 均只读并将原文返回主笔。
 2. 把上述命令的输出存为本批档案的 `publication.json`。把两名子 Agent 的真实任务标识、原始报告、结论、同一版本分别存入 `reader.json` 和 `expert.json`，字段为 `agent`、`report`、`decision` 和 `version`。专家记录还要写入所收到初审原文（UTF-8）的 `reader_report_sha256`。所有意见均由实际对话产生。
-3. 把两份审稿记录及交接文件 `outline.md`、`terms.md`、`selfcheck.md`、`glossary-update.md`、`changes.md` 加入暂存区。执行 `python3 .github/scripts/check_glossary.py` 和 `python3 .github/scripts/check_edition.py`。主笔确认两项通过，提交并推送，之后核实远端提交和 GitHub 检查结果。
-4. 连续运行时，以远端 main 的进度和档案为准。从已上线章节末尾接续，按目录补正文，同时完成该章需要的术语、导读和练习。每轮推进一个可独立审核的批次或一篇文章。三轮未通过时记录原始问题并暂停自动任务；队列完成后关闭任务。
+3. 把两份审稿记录及交接文件 `outline.md`、`terms.md`、`selfcheck.md`、`glossary-update.md`、`changes.md` 加入暂存区。执行 `python3 .github/scripts/check_glossary.py` 和 `python3 .github/scripts/check_edition.py`。主笔确认两项通过，提交并推送到工作分支，核实远端提交和 GitHub 检查结果，再将 PR 交给 Franklyn。
+4. 连续运行时，核对远端 main、当前部的工作分支、已有 PR 及审稿档案。从最早尚未完成的篇目接续，按目录补正文，同时完成该章需要的术语、导读和练习。每轮推进一个可独立审核的批次或一篇文章。三轮未通过时记录原始问题并暂停自动任务；队列完成后关闭任务。
 
 ## 网页练习与排版
 
