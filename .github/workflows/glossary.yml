@@ -1,4 +1,4 @@
-name: Glossary
+name: 知识库检查
 on: [push, pull_request]
 permissions:
   contents: read
@@ -7,4 +7,22 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: python3 scripts/check_glossary.py
+        with:
+          fetch-depth: 0
+      - name: 核对术语
+        run: python3 scripts/check_glossary.py
+      - name: 核对出版提交与同版双审
+        env:
+          PUSH_BASE: ${{ github.event.before }}
+          PR_BASE: ${{ github.event.pull_request.base.sha }}
+          PR_HEAD: ${{ github.event.pull_request.head.sha }}
+        run: |
+          set -eu
+          head=${PR_HEAD:-$GITHUB_SHA}
+          base=${PR_BASE:-$PUSH_BASE}
+          if [[ "$base" =~ ^0+$ ]]; then
+            base=$(git merge-base origin/main "$head")
+          fi
+          for commit in $(git rev-list --first-parent --reverse "$base..$head"); do
+            python3 scripts/check_edition.py --base "$commit^1" --head "$commit"
+          done

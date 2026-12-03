@@ -6,9 +6,14 @@
 
 ## 已出版篇目
 
-运行流程后，每次通过的任务在下方追加归档记录。
+全书术语任务进行中。本批收录 01-01 的三个基础词条；其余词条和全书依赖顺序仍待核对。
+
+- [01-01 基础词条首批审稿档案](editorial/archive/terms-01-01-a/)
 
 ## 术语依赖表
 
 | 术语 | 锚点 | 别名 | 首次讲解篇目 | 依赖的前置术语 |
 |---|---|---|---|---|
+| [人工智能](appendix/glossary.md#term-ai) | `term-ai` | [AI](appendix/glossary.md#term-ai)、[Artificial Intelligence](appendix/glossary.md#term-ai) | 01-01 | 无 |
+| [机器学习](appendix/glossary.md#term-machine-learning) | `term-machine-learning` | [ML](appendix/glossary.md#term-machine-learning)、[Machine Learning](appendix/glossary.md#term-machine-learning) | 01-01 | [人工智能](appendix/glossary.md#term-ai)（本篇先讲） |
+| [深度学习](appendix/glossary.md#term-deep-learning) | `term-deep-learning` | [DL](appendix/glossary.md#term-deep-learning)、[Deep Learning](appendix/glossary.md#term-deep-learning) | 01-01 | [机器学习](appendix/glossary.md#term-machine-learning)（本篇先讲） |

@@ -44,7 +44,7 @@ def check(root):
     terms = re.compile('|'.join(patterns), re.I) if patterns else None
     pages = [*root.glob("*.md"), *root.glob("docs/**/*.md"), *root.glob("code/**/*.md"), *root.glob("appendix/**/*.md")]
     for page in pages:
-        if page.name in {"AGENTS.md", "progress.md"}:
+        if page.name == "AGENTS.md":
             continue
         fence = ''
         for number, line in enumerate(page.read_text().splitlines(), 1):
