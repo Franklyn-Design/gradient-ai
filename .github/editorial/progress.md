@@ -4,6 +4,8 @@
 
 ## 已出版篇目
 
+- [十道生活自测及第 1–26 章的网页练习](archive/reader-practice/)
+
 - [04-04 同样四张备货单，为什么有人越练越偏？](archive/04-04-training-controls/)
 
 - [04-03 报价多出两元，往回该查哪几个数？](archive/04-03-backprop/)
