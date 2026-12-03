@@ -112,3 +112,27 @@
 @media (max-width: 440px) {
   .contributors { grid-template-columns: 1fr; gap: 1.3rem; }
 }
+
+.reading-music {
+  margin: 0 0 .85rem;
+  padding: .7rem .8rem;
+  border-radius: .55rem;
+  background: var(--soft);
+}
+.music-bar { display: flex; align-items: center; justify-content: space-between; gap: .65rem; }
+.music-bar strong, #music-track { display: block; }
+.music-bar strong { color: var(--ink); font-size: 1rem; }
+#music-track, .music-credits, #music-message { font-size: .875rem; color: var(--muted); }
+#music-toggle {
+  min-height: 44px; min-width: 3.5rem; padding: .4rem .7rem;
+  background: white; color: var(--purple); border: 1px solid #cbbfe0;
+  border-radius: .45rem; font: 600 .9rem var(--sans); cursor: pointer;
+}
+#music-toggle:focus-visible { outline: 3px solid #9270de; outline-offset: 2px; }
+.music-credits summary { font-weight: 400; padding-bottom: 0; }
+.music-credits p { margin: .4rem 0; }
+.music-credits ol { margin: .4rem 0; padding-left: 1.5rem; }
+@media (max-width: 650px) {
+  .music-bar > div { display: flex; align-items: baseline; flex-wrap: wrap; gap: .25rem .75rem; }
+  .reading-music { margin: .15rem 0 .5rem; }
+}

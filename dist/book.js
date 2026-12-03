@@ -135,6 +135,7 @@ async function main(){
     const pre=element("pre"),code=element("code",md);pre.append(code);article.append(pre);return;
   }
   article.innerHTML=DOMPurify.sanitize(marked.parse(md),{ADD_TAGS:["details","summary"],ADD_ATTR:["id","open"]});
+  setupReadingMusic();
   document.title=(article.querySelector("h1")?.textContent || "阅读")+" · Gradient";
   rewriteLinks(article,requested,"main");
   const scrollToAnchor=()=>{
