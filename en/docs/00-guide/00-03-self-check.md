@@ -1,6 +1,6 @@
 # Before You Begin: Ten Everyday Judgments
 
-[Contents](../../README.md) · [Go straight to Chapter 1](../01-basics/01-01-learning.md)
+[Contents](../../README.md) · [Start with the preface](00-00-preface.md)
 
 You move an alarm from seven to eight, and the next morning it rings at eight. How much programming do you need to explain what happened? The questions below start with judgments just like that one. Treat each question separately and choose before opening the explanation. A hesitation is a useful clue about where to begin reading.
 
@@ -106,10 +106,10 @@ Answer A. Giving it an extra page changed this reply. In fresh conversations, tr
 
 ## Where to Start
 
-Count one point for each correct first choice. The website totals your score. On GitHub you can count it yourself.
+These ten questions draw on everyday judgment. When choosing where to start, think about which answer you would most like to understand.
 
-- **0–3 points** · Start with [Chapter 1](../01-basics/01-01-learning.md) and see which messages a fixed rule misfiles.
+- **0–3 points** · Start with [the preface](00-00-preface.md). Sort two emails using your own judgment, then follow the Part I introduction into Chapter 1 to see what a fixed rule misses.
 - **4–7 points** · If questions 1–5 gave you pause, try [the mail-sorting exercise](../01-basics/01-01-learning.md#mail-exercise). For questions 6–10, [Chapter 5](../01-basics/01-05-capabilities.md) separates what a document establishes from what you still need to check.
 - **8–10 points** · Try estimating a price in [Chapter 8](../02-learning/02-01-learning-from-sales.md). If you'd rather understand how an assistant writes an answer, start with [Chapter 2](../01-basics/01-02-history.md).
 
-[Read Chapter 1 →](../01-basics/01-01-learning.md) · [Contents](../../README.md)
+[Read the preface](00-00-preface.md) · [Read Chapter 1 →](../01-basics/01-01-learning.md) · [Contents](../../README.md)
