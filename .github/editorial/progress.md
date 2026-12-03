@@ -1,8 +1,10 @@
 # 出版进度
 
-第一部已齐，第二部已完成 02-07。下一篇 [02-08 两个分信员都对了八封，你选哪一个？](plans/02-08/outline.md) 收束第二部。术语随章补齐。00-01 的阅读路线已体现在首页，00-03 入门自测已上线，00-02 路线图随主线扩展。
+第一、二部正文均已齐，下一篇 [03-01 三张人物卡，哪两张更相近？](plans/03-01/outline.md) 开始第三部数学与编程工具箱。[人物卡练习初稿](plans/03-01/draft.md)已保存；补齐图示、来源、术语和自测后双审。术语随章补齐。00-01 的阅读路线已体现在首页，00-03 入门自测已上线，00-02 路线图随主线扩展。
 
 ## 已出版篇目
+
+- [02-08 两个分信员都对了八封，你选哪一个？](archive/02-08-classification-metrics/)
 
 - [02-07 助手读了我的信，就已经重新学过了吗？](archive/02-07-training-and-inference/)
 
@@ -107,3 +109,6 @@
 | [无监督学习](../../appendix/glossary.md#term-unsupervised-learning) | `term-unsupervised-learning` | Unsupervised Learning | 02-06 | 机器学习 |
 | [自监督学习](../../appendix/glossary.md#term-self-supervised-learning) | `term-self-supervised-learning` | Self-Supervised Learning | 02-06 | 预训练 |
 | [强化学习](../../appendix/glossary.md#term-reinforcement-learning) | `term-reinforcement-learning` | Reinforcement Learning | 02-06 | 智能体 |
+| [准确率](../../appendix/glossary.md#term-accuracy) | `term-accuracy` | Accuracy | 02-08 | 测试集、标签 |
+| [精确率](../../appendix/glossary.md#term-precision) | `term-precision` | Precision、查准率 | 02-08 | 测试集、标签 |
+| [召回率](../../appendix/glossary.md#term-recall) | `term-recall` | Recall、查全率 | 02-08 | 测试集、标签 |

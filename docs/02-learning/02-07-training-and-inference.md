@@ -94,4 +94,4 @@ flowchart LR
 
 **本章词语**　[训练](../../appendix/glossary.md#term-training) · [推理](../../appendix/glossary.md#term-inference) · [参数](../../appendix/glossary.md#term-parameter) · [词元](../../appendix/glossary.md#term-token)
 
-[← 第十三章　没有人逐题批改，还可以怎样学？](02-06-learning-signals.md)　｜　[按词查找](../../appendix/glossary.md)　｜　[回到目录](../../README.md)
+[← 第十三章　没有人逐题批改，还可以怎样学？](02-06-learning-signals.md)　｜　[按词查找](../../appendix/glossary.md)　｜　[回到目录](../../README.md)　｜　[第十五章　两个分信员都对了八封，你选哪一个？ →](02-08-classification-metrics.md)

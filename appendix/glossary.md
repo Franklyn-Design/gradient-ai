@@ -9,6 +9,21 @@
 <a id="letter-a"></a>
 ## A
 
+<a id="term-accuracy"></a>
+### Accuracy
+
+| 项目 | 内容 |
+|---|---|
+| 全称 | Accuracy |
+| 中文 | 准确率 |
+| 读音 | /ˈækjərəsi/，近似“艾克耶勒西”。 |
+| 别名 | 准确率 |
+| 一句话 | 全部判断中，判断正确的比例。 |
+| 小白类比 | 查全桌十封来信，有八封放对位置，得到八成。 |
+| 难度 | ⭐⭐☆☆☆ |
+| 首次讲解 | [第十五章　第一遍清点来信](../docs/02-learning/02-08-classification-metrics.md#measure-accuracy) |
+| 相关词 | [测试集](#term-test-set) · [标签](#term-label) |
+
 <a id="term-ai"></a>
 ### AI
 
@@ -750,6 +765,21 @@
 <a id="letter-p"></a>
 ## P
 
+<a id="term-precision"></a>
+### Precision
+
+| 项目 | 内容 |
+|---|---|
+| 全称 | Precision |
+| 中文 | 精确率 |
+| 读音 | /prɪˈsɪʒən/，近似“普里西任”。 |
+| 别名 | 查准率 |
+| 一句话 | 在被系统判为目标类别的记录中，真正属于该类别的比例。 |
+| 小白类比 | 只翻隔离格，看放进去的信里真广告占多少。 |
+| 难度 | ⭐⭐☆☆☆ |
+| 首次讲解 | [第十五章　第二遍清点来信](../docs/02-learning/02-08-classification-metrics.md#measure-precision) |
+| 相关词 | [测试集](#term-test-set) · [标签](#term-label) |
+
 <a id="term-parameter"></a>
 ### Parameter
 
@@ -835,6 +865,21 @@
 
 <a id="letter-r"></a>
 ## R
+
+<a id="term-recall"></a>
+### Recall
+
+| 项目 | 内容 |
+|---|---|
+| 全称 | Recall |
+| 中文 | 召回率 |
+| 读音 | /ˈriːkɔːl/，近似“里考尔”，此处读名词。 |
+| 别名 | 查全率 |
+| 一句话 | 在实际属于目标类别的记录中，系统成功识别出来的比例。 |
+| 小白类比 | 拿全部广告的清单点到，看哪些被放进了隔离格。 |
+| 难度 | ⭐⭐☆☆☆ |
+| 首次讲解 | [第十五章　第三遍清点来信](../docs/02-learning/02-08-classification-metrics.md#measure-recall) |
+| 相关词 | [测试集](#term-test-set) · [标签](#term-label) |
 
 <a id="term-reinforcement-learning"></a>
 ### Reinforcement Learning
@@ -1177,6 +1222,7 @@
 
 - **基础**　[人工智能](#term-ai)　[专家系统](#term-expert-system)　[机器学习](#term-machine-learning)　[深度学习](#term-deep-learning)　[数据集](#term-dataset)　[样本](#term-example)　[特征](#term-feature)　[标签](#term-label)　[训练](#term-training)　[推理](#term-inference)　[训练集](#term-training-set)　[验证集](#term-validation-set)　[测试集](#term-test-set)　[数据泄漏](#term-data-leakage)
 - **[模型](#term-model)**　[模型](#term-model)　[参数](#term-parameter)　[超参数](#term-hyperparameter)　[神经网络](#term-neural-network)　[损失函数](#term-loss-function)　[梯度](#term-gradient)　[梯度下降](#term-gradient-descent)　[学习率](#term-learning-rate)　[批次](#term-batch)　[训练轮次](#term-epoch)　[欠拟合](#term-underfitting)　[过拟合](#term-overfitting)　[泛化](#term-generalization)
+- **分类结果**　[准确率](#term-accuracy)　[精确率](#term-precision)　[召回率](#term-recall)
 - **学习方式**　[监督学习](#term-supervised-learning)　[无监督学习](#term-unsupervised-learning)　[自监督学习](#term-self-supervised-learning)　[强化学习](#term-reinforcement-learning)
 - **语言**　[大模型](#term-large-model)　[语言模型](#term-language-model)　[词元](#term-token)　[分词器](#term-tokenizer)　[嵌入](#term-embedding)　[注意力](#term-attention)　[Transformer 架构](#term-transformer)　[上下文窗口](#term-context-window)　[预训练](#term-pretraining)　[微调](#term-fine-tuning)　[解码](#term-decoding)　[温度](#term-temperature)
 - **应用**　[提示词](#term-prompt)　[应用程序编程接口](#term-api)　[检索增强生成](#term-rag)　[切块](#term-chunking)　[检索](#term-retrieval)　[向量数据库](#term-vector-database)　[重排](#term-reranking)　[幻觉](#term-hallucination)　[工具调用](#term-tool-calling)　[智能体](#term-agent)　[工作流](#term-workflow)　[评测集](#term-evaluation-set)
