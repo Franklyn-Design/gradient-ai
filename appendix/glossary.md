@@ -935,6 +935,21 @@
 <a id="letter-n"></a>
 ## N
 
+<a id="term-normalization"></a>
+### Normalization
+
+| 项目 | 内容 |
+|---|---|
+| 全称 | Normalization |
+| 中文 | 归一化 |
+| 读音 | /ˌnɔːrmələˈzeɪʃən/，近似“诺默勒泽申”。 |
+| 别名 | 归一化 |
+| 一句话 | 此处泛指按约定调整输入的数值尺度；使用时需指明具体变换。 |
+| 小白类比 | 把不同大小的计量刻度调整好，再把各列交给估计器。 |
+| 难度 | ⭐⭐☆☆☆ |
+| 首次讲解 | [第二十六章　归一化](../docs/04-deep-learning/04-04-training-controls.md#scale) |
+| 相关词 | [标准化](#term-standardization) |
+
 <a id="term-numpy"></a>
 ### NumPy
 
@@ -1196,6 +1211,21 @@
 <a id="letter-r"></a>
 ## R
 
+<a id="term-regularization"></a>
+### Regularization
+
+| 项目 | 内容 |
+|---|---|
+| 全称 | Regularization |
+| 中文 | 正则化 |
+| 读音 | /ˌreɡjələrəˈzeɪʃən/，近似“雷吉勒勒泽申”。 |
+| 别名 | 正则化 |
+| 一句话 | 在学习中施加偏好或约束以控制拟合，常用做法包括在打分中惩罚某些[参数](#term-parameter)取值。 |
+| 小白类比 | 让变化过陡的备袋规则多记一些代价，再与另一规则比较。 |
+| 难度 | ⭐⭐☆☆☆ |
+| 首次讲解 | [第二十六章　正则化](../docs/04-deep-learning/04-04-training-controls.md#penalty) |
+| 相关词 | [过拟合](#term-overfitting) |
+
 <a id="term-relu"></a>
 ### Rectified Linear Unit
 
@@ -1291,6 +1321,21 @@
 
 <a id="letter-s"></a>
 ## S
+
+<a id="term-standardization"></a>
+### Standardization
+
+| 项目 | 内容 |
+|---|---|
+| 全称 | Standardization |
+| 中文 | 标准化 |
+| 读音 | /ˌstændərdəˈzeɪʃən/，近似“斯坦德尔德泽申”。 |
+| 别名 | 标准化 |
+| 一句话 | 此处指各列减去[训练](#term-training)时的均值，再除以[训练](#term-training)时的标准差；零尺度需单独处理。 |
+| 小白类比 | 把盒数写成距离平时平均水平有多少个常用尺度。 |
+| 难度 | ⭐⭐☆☆☆ |
+| 首次讲解 | [第二十六章　标准化](../docs/04-deep-learning/04-04-training-controls.md#standard) |
+| 相关词 | [归一化](#term-normalization) |
 
 <a id="term-self-supervised-learning"></a>
 ### Self-Supervised Learning
@@ -1629,7 +1674,7 @@
 - **[模型](#term-model)**　[模型](#term-model)　[参数](#term-parameter)　[超参数](#term-hyperparameter)　[神经网络](#term-neural-network)　[损失函数](#term-loss-function)　[梯度](#term-gradient)　[梯度下降](#term-gradient-descent)　[学习率](#term-learning-rate)　[批次](#term-batch)　[训练轮次](#term-epoch)　[欠拟合](#term-underfitting)　[过拟合](#term-overfitting)　[泛化](#term-generalization)
 - **编程工具**　[NumPy 数值计算库](#term-numpy)　[PyTorch 计算框架](#term-pytorch)　[张量](#term-tensor)　[自动求导](#term-automatic-differentiation)　[Python 编程语言](#term-python)　[解释器](#term-interpreter)　[循环](#term-loop)
 - **计算硬件**　[中央处理器](#term-cpu)　[显存](#term-video-memory)　[内存带宽](#term-memory-bandwidth)
-- **网络结构**　[反向传播](#term-backpropagation)　[链式法则](#term-chain-rule)　[激活函数](#term-activation-function)　[整流线性单元](#term-relu)　[人工神经元](#term-artificial-neuron)　[权重](#term-weight)　[偏置](#term-bias)　[隐藏层](#term-hidden-layer)
+- **网络结构**　[正则化](#term-regularization)　[归一化](#term-normalization)　[标准化](#term-standardization)　[反向传播](#term-backpropagation)　[链式法则](#term-chain-rule)　[激活函数](#term-activation-function)　[整流线性单元](#term-relu)　[人工神经元](#term-artificial-neuron)　[权重](#term-weight)　[偏置](#term-bias)　[隐藏层](#term-hidden-layer)
 - **数学工具**　[概率](#term-probability)　[概率分布](#term-probability-distribution)　[条件概率](#term-conditional-probability)　[导数](#term-derivative)　[偏导数](#term-partial-derivative)　[矩阵](#term-matrix)　[矩阵乘法](#term-matrix-multiplication)　[向量](#term-vector)　[欧氏距离](#term-euclidean-distance)
 - **分类结果**　[准确率](#term-accuracy)　[精确率](#term-precision)　[召回率](#term-recall)
 - **学习方式**　[监督学习](#term-supervised-learning)　[无监督学习](#term-unsupervised-learning)　[自监督学习](#term-self-supervised-learning)　[强化学习](#term-reinforcement-learning)

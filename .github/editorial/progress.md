@@ -1,8 +1,10 @@
 # 出版进度
 
-第一至三部已齐，第四部已完成 04-03。下一篇 [04-04 训练技巧](plans/04-04/outline.md) 已存[可接续的正文草稿](plans/04-04/draft.md)。术语随章补齐。00-01 阅读路线在首页，00-03 自测已上线，00-02 路线图随主线扩展。
+第一至三部已齐，第四部已完成 04-04。下一篇 [04-05 卷积神经网络](plans/04-05/outline.md) 已存[可接续的正文草稿](plans/04-05/draft.md)。术语随章补齐。00-01 阅读路线在首页，00-03 自测已上线，00-02 路线图随主线扩展。
 
 ## 已出版篇目
+
+- [04-04 同样四张备货单，为什么有人越练越偏？](archive/04-04-training-controls/)
 
 - [04-03 报价多出两元，往回该查哪几个数？](archive/04-03-backprop/)
 
@@ -159,3 +161,6 @@
 | [整流线性单元](../../appendix/glossary.md#term-relu) | `term-relu` | Rectified Linear Unit、ReLU | 04-02 | 激活函数 |
 | [反向传播](../../appendix/glossary.md#term-backpropagation) | `term-backpropagation` | Backpropagation | 04-03 | 链式法则 |
 | [链式法则](../../appendix/glossary.md#term-chain-rule) | `term-chain-rule` | Chain Rule | 04-03 | 梯度 |
+| [正则化](../../appendix/glossary.md#term-regularization) | `term-regularization` | Regularization | 04-04 | 过拟合 |
+| [归一化](../../appendix/glossary.md#term-normalization) | `term-normalization` | Normalization | 04-04 | 特征 |
+| [标准化](../../appendix/glossary.md#term-standardization) | `term-standardization` | Standardization | 04-04 | 归一化 |

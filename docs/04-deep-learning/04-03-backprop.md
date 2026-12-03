@@ -85,4 +85,4 @@ flowchart RL
 
 **本章词语**　[反向传播](../../appendix/glossary.md#term-backpropagation) · [链式法则](../../appendix/glossary.md#term-chain-rule)
 
-[← 第二十四章　把那道“负数归零”的规矩擦掉，会怎样？](04-02-activation.md)　｜　[按词查找](../../appendix/glossary.md)　｜　[回到目录](../../README.md)
+[← 第二十四章　把那道“负数归零”的规矩擦掉，会怎样？](04-02-activation.md)　｜　[按词查找](../../appendix/glossary.md)　｜　[回到目录](../../README.md)　｜　[第二十六章　同样四张备货单，为什么有人越练越偏？ →](04-04-training-controls.md)

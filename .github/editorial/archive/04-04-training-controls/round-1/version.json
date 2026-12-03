@@ -1,0 +1,9 @@
+{
+  "files": {
+    "README.md": "769f814919492a43eb92e08d3ce2d35bda74bbec639a1f6846f3a8c6fb5a7175",
+    "appendix/glossary.md": "10947ecb989a05ec8b634ba4d8aa689c0078c1b4053c0251de0051cdedf7057a",
+    "docs/04-deep-learning/04-03-backprop.md": "775c69bba36ad2b0209b5c3acc9e2b95e094fd354f963712707c80ffcb79660d",
+    "docs/04-deep-learning/04-04-training-controls.md": "e12d949b061b231010a4660c081ffeaf6b87d64d1a6e6983bbb0dd026ecf43ee"
+  },
+  "version": "d68e7b8f184f94bddb3bd341414ad7ff130d3ba7424009df177748086e86705e"
+}
