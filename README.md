@@ -4,7 +4,7 @@
 
 Franklyn 发起与策划 · OpenAI Codex 执笔
 
-**[在线阅读](https://gradient.franklyn.design/)**　｜　[English edition](en/README.md)
+**[在线阅读](https://gradient.franklyn.design/zh-cn/)**　｜　[English edition](en/README.md)
 
 **[从前言开始阅读 →](docs/00-guide/00-00-preface.md)**　｜　[十道入门自测](docs/00-guide/00-03-self-check.md)　｜　[术语词典](appendix/glossary.md)
 
