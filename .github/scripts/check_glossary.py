@@ -2,6 +2,7 @@
 import re
 import sys
 from pathlib import Path
+from urllib.parse import unquote, urlsplit
 
 FIELDS = "全称 中文 读音 别名 一句话 小白类比 难度 首次讲解 相关词".split()
 TERM = re.compile(r'<a\s+id="(term-[a-z0-9]+(?:-[a-z0-9]+)*)"></a>')
@@ -62,6 +63,13 @@ def check(root):
             line = CODE.sub(" ", line)
             loc = f"{page.relative_to(root)}:{number}"
             for link in LINK.finditer(line):
+                url = urlsplit(link[2])
+                if not url.scheme and not url.netloc and url.path:
+                    path = (page.parent / unquote(url.path)).resolve()
+                    if not path.exists() or not path.is_relative_to(root):
+                        errors.append(f"{loc} 阅读链接没有可达目标 {link[2]}")
+                    elif path.is_relative_to(root / ".github"):
+                        errors.append(f"{loc} 阅读链接指向维护资料 {link[2]}")
                 target, sep, fragment = link[2].partition("#")
                 if sep and (target.endswith("glossary.md") or (not target and page == glossary)):
                     destination = (page.parent / target).resolve() if target else page

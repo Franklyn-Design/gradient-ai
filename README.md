@@ -1,13 +1,20 @@
-# Gradient: From Zero to Frontier in AI
+# Gradient · 从零读懂人工智能
 
-一本面向三类读者的中文 [AI](appendix/glossary.md#term-ai) 知识库。零基础读者可以从一个生活问题开始，程序员可以沿着例子实现和评估应用，从业者可以深入追问设计取舍、失败条件和开放问题。
+*Gradient: From Zero to Frontier in [AI](appendix/glossary.md#term-ai)*
 
-## 从哪里开始
+周一早上，两封邮件同时进了收件箱。一封是商家发来的优惠券，另一封是同事提醒你核对合同。两封都写着“优惠”，你却知道哪封可以稍后再看。要教电脑作出同样的判断，该把规则一条条告诉它，还是给它看你以前怎样分信？
 
-| 如果你…… | 建议路线 | 学习成果 |
-|---|---|---|
-| 用过 [AI](appendix/glossary.md#term-ai) 助手，没写过代码 | 导读 → 扫盲 → [机器学习](appendix/glossary.md#term-machine-learning)直觉 → 按需查工具箱 → 大模型与应用 → 实战 | 用起步代码做自己的手册问答，并定位一次错误回答 |
-| 会写代码，刚开始做 [AI](appendix/glossary.md#term-ai) 应用 | 导读自测 → [深度学习](appendix/glossary.md#term-deep-learning)与大模型 → 应用工程 → 实战 | 自己开发、评估并优化一个应用 |
-| 已经做 [AI](appendix/glossary.md#term-ai) 研发 | 按问题选读进阶与专家视角 → 前沿专题 → 论文与实验 | 说清一种设计何时有效、何时失效，以及证据的边界 |
+从这件小事出发，我们会遇到这本书的第一个问题：一台电脑究竟怎样从经验中学到东西？
 
-[查看全书规划目录](editorial/chatgpt_master_spec.md) · [查看出版进度](progress.md) · [查看审稿与发布流程](editorial/pipeline.md)
+**[从第一章开始阅读 →](docs/01-basics/01-01-learning.md)**
+
+## 第一部　机器怎样学会判断
+
+| 章节 | 带着这个问题读 |
+|---|---|
+| [第一章　一封邮件，四个常被混用的词](docs/01-basics/01-01-learning.md) | 听到“它用了[大模型](appendix/glossary.md#term-large-model)”，我能据此知道什么？还有什么得亲自试？ |
+| [第二章　从规则表到会写回信的助手](docs/01-basics/01-02-history.md) | 同一个收件箱，为什么先后需要几代不同的方法？ |
+
+初次接触这个话题，可以顺着每章的例子读到“动手试试”，做完再翻页。写过程序的读者，可以先做第一章的分信实验，看看自己的规则在哪封邮件上失手。熟悉这个领域的读者，可以直接从[第一章的进阶讨论](docs/01-basics/01-01-learning.md#tradeoffs)进入，比较误分的代价与选择模型的依据。
+
+[附录　术语速查](appendix/glossary.md)

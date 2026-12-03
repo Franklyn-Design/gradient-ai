@@ -5,7 +5,7 @@ import json
 import subprocess
 from pathlib import PurePosixPath
 
-PUBLIC = {"README.md", "ROADMAP.md", "CONTRIBUTING.md", "progress.md"}
+PUBLIC = {"README.md", "ROADMAP.md", "CONTRIBUTING.md"}
 SECTIONS = {"docs", "code", "appendix", "assets"}
 NOTES = ("outline.md", "terms.md", "selfcheck.md", "glossary-update.md", "changes.md")
 
@@ -33,8 +33,9 @@ def validate(base, head, describe):
     if describe:
         print(json.dumps({"files": files, "version": version}, ensure_ascii=False, indent=2))
         return
-    records = [p for p in changed if p.parts[:2] == ("editorial", "archive")
-               and len(p.parts) == 4 and p.name == "publication.json"]
+    records = [p for p in changed if p.parent.parent == PurePosixPath(".github/editorial/archive")
+               and p.name == "publication.json"
+               and not git("ls-tree", base, "--", str(PurePosixPath("editorial/archive") / p.parent.name / p.name)).strip()]
     if not files and not records:
         return
     if len(records) != 1 or not files:
