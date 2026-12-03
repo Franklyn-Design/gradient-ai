@@ -1,8 +1,10 @@
 # 出版进度
 
-主线从 01-01 与 01-02 开始；下一篇按总目录推进 01-03。术语随章补齐。00-01 的阅读路线已体现在首页，00-03 入门自测已上线，00-02 路线图随主线扩展。
+主线从 01-01 与 01-02 开始；01-03 速查已收录 60 词；下一篇按总目录推进 01-04，[大纲、实查模型卡与开篇素材](plans/01-04/outline.md)已经就绪。术语随章补齐。00-01 的阅读路线已体现在首页，00-03 入门自测已上线，00-02 路线图随主线扩展。
 
 ## 已出版篇目
+
+- [01-03 必会 60 词速查](archive/01-03-sixty/)
 
 - [00-03 入门自测](archive/00-03-self-check/)
 
@@ -25,3 +27,52 @@
 | [神经网络](../../appendix/glossary.md#term-neural-network) | `term-neural-network` | Neural Network、人工神经网络 | 01-01 | 机器学习 |
 | [参数](../../appendix/glossary.md#term-parameter) | `term-parameter` | Parameter、参数 | 01-01 | 无（同段当场解释） |
 | [Transformer 架构](../../appendix/glossary.md#term-transformer) | `term-transformer` | Transformer、Transformer | 01-02 | 注意力（本篇先讲） |
+| [数据集](../../appendix/glossary.md#term-dataset) | `term-dataset` | Dataset、数据集、数据集合 | 01-03 | 机器学习（前文已讲或本条当场解释） |
+| [样本](../../appendix/glossary.md#term-example) | `term-example` | Example、样本、数据样本 | 01-03 | 数据集（前文已讲或本条当场解释） |
+| [特征](../../appendix/glossary.md#term-feature) | `term-feature` | Feature、特征 | 01-03 | 样本（前文已讲或本条当场解释） |
+| [标签](../../appendix/glossary.md#term-label) | `term-label` | Label、标签 | 01-03 | 样本（前文已讲或本条当场解释） |
+| [训练](../../appendix/glossary.md#term-training) | `term-training` | Training、训练 | 01-03 | 机器学习（前文已讲或本条当场解释） |
+| [推理](../../appendix/glossary.md#term-inference) | `term-inference` | Inference、推理 | 01-03 | 训练（前文已讲或本条当场解释） |
+| [训练集](../../appendix/glossary.md#term-training-set) | `term-training-set` | Training Set、训练集 | 01-03 | 训练（前文已讲或本条当场解释） |
+| [测试集](../../appendix/glossary.md#term-test-set) | `term-test-set` | Test Set、测试集 | 01-03 | 训练集（前文已讲或本条当场解释） |
+| [模型](../../appendix/glossary.md#term-model) | `term-model` | Model、模型 | 01-01 | 机器学习（前文已讲或本条当场解释） |
+| [超参数](../../appendix/glossary.md#term-hyperparameter) | `term-hyperparameter` | Hyperparameter、超参数 | 01-03 | 参数（前文已讲或本条当场解释） |
+| [损失函数](../../appendix/glossary.md#term-loss-function) | `term-loss-function` | Loss Function、损失函数 | 01-03 | 训练（前文已讲或本条当场解释） |
+| [梯度](../../appendix/glossary.md#term-gradient) | `term-gradient` | Gradient、梯度 | 01-03 | 损失函数（前文已讲或本条当场解释） |
+| [梯度下降](../../appendix/glossary.md#term-gradient-descent) | `term-gradient-descent` | Gradient Descent、梯度下降 | 01-03 | 梯度（前文已讲或本条当场解释） |
+| [学习率](../../appendix/glossary.md#term-learning-rate) | `term-learning-rate` | Learning Rate、学习率 | 01-03 | 梯度下降（前文已讲或本条当场解释） |
+| [批次](../../appendix/glossary.md#term-batch) | `term-batch` | Batch、批次 | 01-03 | 样本（前文已讲或本条当场解释） |
+| [训练轮次](../../appendix/glossary.md#term-epoch) | `term-epoch` | Epoch、训练轮次、训练回合 | 01-03 | 训练集（前文已讲或本条当场解释） |
+| [过拟合](../../appendix/glossary.md#term-overfitting) | `term-overfitting` | Overfitting、过拟合 | 01-03 | 测试集（前文已讲或本条当场解释） |
+| [泛化](../../appendix/glossary.md#term-generalization) | `term-generalization` | Generalization、泛化 | 01-03 | 测试集（前文已讲或本条当场解释） |
+| [词元](../../appendix/glossary.md#term-token) | `term-token` | Token、词元、标记单元 | 01-03 | 语言模型（前文已讲或本条当场解释） |
+| [分词器](../../appendix/glossary.md#term-tokenizer) | `term-tokenizer` | Tokenizer、分词器 | 01-03 | 词元（前文已讲或本条当场解释） |
+| [嵌入](../../appendix/glossary.md#term-embedding) | `term-embedding` | Embedding、嵌入、向量表示 | 01-03 | 模型（前文已讲或本条当场解释） |
+| [上下文窗口](../../appendix/glossary.md#term-context-window) | `term-context-window` | Context Window、上下文窗口 | 01-03 | 词元（前文已讲或本条当场解释） |
+| [预训练](../../appendix/glossary.md#term-pretraining) | `term-pretraining` | Pretraining、预训练 | 01-03 | 训练（前文已讲或本条当场解释） |
+| [微调](../../appendix/glossary.md#term-fine-tuning) | `term-fine-tuning` | Fine-tuning、微调 | 01-03 | 预训练（前文已讲或本条当场解释） |
+| [解码](../../appendix/glossary.md#term-decoding) | `term-decoding` | Decoding、解码 | 01-03 | 语言模型（前文已讲或本条当场解释） |
+| [温度](../../appendix/glossary.md#term-temperature) | `term-temperature` | Temperature、温度 | 01-03 | 解码（前文已讲或本条当场解释） |
+| [提示词](../../appendix/glossary.md#term-prompt) | `term-prompt` | Prompt、提示词 | 01-03 | 语言模型（前文已讲或本条当场解释） |
+| [应用程序编程接口](../../appendix/glossary.md#term-api) | `term-api` | Application Programming Interface、应用程序编程接口 | 01-03 | 推理（前文已讲或本条当场解释） |
+| [检索增强生成](../../appendix/glossary.md#term-rag) | `term-rag` | Retrieval-Augmented Generation、检索增强生成、检索增强 | 01-03 | 语言模型（前文已讲或本条当场解释） |
+| [切块](../../appendix/glossary.md#term-chunking) | `term-chunking` | Chunking、切块、文档分块 | 01-03 | 数据集（前文已讲或本条当场解释） |
+| [检索](../../appendix/glossary.md#term-retrieval) | `term-retrieval` | Retrieval、检索 | 01-03 | 数据集（前文已讲或本条当场解释） |
+| [向量数据库](../../appendix/glossary.md#term-vector-database) | `term-vector-database` | Vector Database、向量数据库 | 01-03 | 嵌入（前文已讲或本条当场解释） |
+| [重排](../../appendix/glossary.md#term-reranking) | `term-reranking` | Reranking、重排 | 01-03 | 检索（前文已讲或本条当场解释） |
+| [幻觉](../../appendix/glossary.md#term-hallucination) | `term-hallucination` | Hallucination、幻觉 | 01-03 | 语言模型（前文已讲或本条当场解释） |
+| [工具调用](../../appendix/glossary.md#term-tool-calling) | `term-tool-calling` | Tool Calling、工具调用 | 01-03 | 应用程序编程接口（前文已讲或本条当场解释） |
+| [工作流](../../appendix/glossary.md#term-workflow) | `term-workflow` | Workflow、工作流 | 01-03 | 工具调用（前文已讲或本条当场解释） |
+| [评测集](../../appendix/glossary.md#term-evaluation-set) | `term-evaluation-set` | Evaluation Set、评测集 | 01-03 | 样本（前文已讲或本条当场解释） |
+| [大语言模型](../../appendix/glossary.md#term-llm) | `term-llm` | Large Language Model、大语言模型、大型语言模型 | 01-03 | 语言模型（前文已讲或本条当场解释） |
+| [参数量](../../appendix/glossary.md#term-parameter-count) | `term-parameter-count` | Parameter Count、参数量、参数数量 | 01-03 | 参数（前文已讲或本条当场解释） |
+| [开放权重](../../appendix/glossary.md#term-open-weights) | `term-open-weights` | Open Weights、开放权重、开放模型权重 | 01-03 | 参数（前文已讲或本条当场解释） |
+| [多模态](../../appendix/glossary.md#term-multimodal) | `term-multimodal` | Multimodal、多模态 | 01-03 | 模型（前文已讲或本条当场解释） |
+| [混合专家模型](../../appendix/glossary.md#term-moe) | `term-moe` | Mixture of Experts、混合专家模型、混合专家 | 01-03 | 神经网络（前文已讲或本条当场解释） |
+| [量化](../../appendix/glossary.md#term-quantization) | `term-quantization` | Quantization、量化 | 01-03 | 参数（前文已讲或本条当场解释） |
+| [图形处理器](../../appendix/glossary.md#term-gpu) | `term-gpu` | Graphics Processing Unit、图形处理器 | 01-03 | 模型（前文已讲或本条当场解释） |
+| [延迟](../../appendix/glossary.md#term-latency) | `term-latency` | Latency、延迟 | 01-03 | 推理（前文已讲或本条当场解释） |
+| [吞吐量](../../appendix/glossary.md#term-throughput) | `term-throughput` | Throughput、吞吐量 | 01-03 | 批次（前文已讲或本条当场解释） |
+| [基准测试](../../appendix/glossary.md#term-benchmark) | `term-benchmark` | Benchmark、基准测试 | 01-03 | 评测集（前文已讲或本条当场解释） |
+| [部署](../../appendix/glossary.md#term-deployment) | `term-deployment` | Deployment、部署 | 01-03 | 推理（前文已讲或本条当场解释） |
+| [对齐](../../appendix/glossary.md#term-alignment) | `term-alignment` | Alignment、对齐 | 01-03 | 模型（前文已讲或本条当场解释） |

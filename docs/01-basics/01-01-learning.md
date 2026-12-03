@@ -16,7 +16,7 @@
 
 ## 先看目标，再看做法
 
-**[人工智能](../../appendix/glossary.md#term-ai)（[Artificial Intelligence](../../appendix/glossary.md#term-ai)，简称 [AI](../../appendix/glossary.md#term-ai)）**研究怎样让机器完成感知、推理和判断等任务。收件箱能不能理解来信的用意，是这个领域可以研究的问题。固定地址清单可以当作最简单的比较对象；光看产品上写着“智能收件箱”，还看不出它用了什么方法。
+**[人工智能](../../appendix/glossary.md#term-ai)（[Artificial Intelligence](../../appendix/glossary.md#term-ai)，简称 [AI](../../appendix/glossary.md#term-ai)）**研究怎样让机器完成感知环境、根据线索作判断等任务。收件箱能不能理解来信的用意，是这个领域可以研究的问题。固定地址清单可以当作最简单的比较对象；光看产品上写着“智能收件箱”，还看不出它用了什么方法。
 
 **[机器学习](../../appendix/glossary.md#term-machine-learning)（[Machine Learning](../../appendix/glossary.md#term-machine-learning)，简称 [ML](../../appendix/glossary.md#term-machine-learning)）**给了我们另一种做法。你挑出过去的邮件，每封都附上你作的判断，再交给电脑。它尝试找出哪些线索有助于重现这些判断。比如“全场”“领取”和某种促销措辞一起出现时，广告的可能性较高。将来即使发件地址换了，只要用词仍有相似之处，它也有机会分对。你仍然要告诉它目标，也仍然要检查它学到了什么。例子来自书店时表现好，并不保证它认得招聘广告。
 
@@ -24,7 +24,7 @@
 
 这个类比到这里就该停下。接力的人能解释自己的分工；真正的系统里，一层只是对前一层传来的数值做一次变换。许多层连在一起，就叫多层[神经网络](../../appendix/glossary.md#term-neural-network)。它们看重哪些线索，会在学习过程中一起调整。某一层究竟负责什么，常常无法用人的岗位名称概括。
 
-**[大模型](../../appendix/glossary.md#term-large-model)（[Large Model](../../appendix/glossary.md#term-large-model)）**说的是规模。这里的“模型”指那套把输入变成判断或回答的计算方法；学习时可以调节的数值叫**[参数](../../appendix/glossary.md#term-parameter)（[parameter](../../appendix/glossary.md#term-parameter)）**。现代语言系统中，人们常把具有大量[参数](../../appendix/glossary.md#term-parameter)、用大量资料训练的模型称为[大模型](../../appendix/glossary.md#term-large-model)。“大”没有一个适用于所有年代和任务的统一数字。在今天讨论语言助手的语境下，常见的[大模型](../../appendix/glossary.md#term-large-model)采用[深度学习](../../appendix/glossary.md#term-deep-learning)。前面三个词讲的是领域和方法之间的关系，第四个词描述规模。给每个小分类器再套上一层“[大模型](../../appendix/glossary.md#term-large-model)”的圈，会把图画错。
+**[大模型](../../appendix/glossary.md#term-large-model)（[Large Model](../../appendix/glossary.md#term-large-model)）**说的是规模。这里的“[模型](../../appendix/glossary.md#term-model)”指那套把输入变成判断或回答的计算方法；学习时可以调节的数值叫**[参数](../../appendix/glossary.md#term-parameter)（[parameter](../../appendix/glossary.md#term-parameter)）**。现代语言系统中，人们常把具有大量[参数](../../appendix/glossary.md#term-parameter)、用大量资料[训练](../../appendix/glossary.md#term-training)的[模型](../../appendix/glossary.md#term-model)称为[大模型](../../appendix/glossary.md#term-large-model)。“大”没有一个适用于所有年代和任务的统一数字。在今天讨论语言助手的语境下，常见的[大模型](../../appendix/glossary.md#term-large-model)采用[深度学习](../../appendix/glossary.md#term-deep-learning)。前面三个词讲的是领域和方法之间的关系，第四个词描述规模。给每个小分类器再套上一层“[大模型](../../appendix/glossary.md#term-large-model)”的圈，会把图画错。
 
 ```mermaid
 flowchart TD
@@ -65,18 +65,18 @@ flowchart TD
 
 “它输出得像人，就说明它理解了我的工作。”回想发票那封信，把它改成“这是发票，不是折扣通知”，再换成一句没出现过的同义说法。观察结果，比听系统解释自己多聪明更有用。
 
-“只要换个更大的模型，分信一定更准。”如果你给出的示例本身前后矛盾，同一种促销有时标成广告、有时标成待办，增加计算能力也无法替你决定读书会到底想留下什么邮件。
+“只要换个更大的[模型](../../appendix/glossary.md#term-model)，分信一定更准。”如果你给出的示例本身前后矛盾，同一种促销有时标成广告、有时标成待办，增加计算能力也无法替你决定读书会到底想留下什么邮件。
 
 <a id="tradeoffs"></a>
 ## 进阶：同样分错一封，代价一样吗
 
 假设两种办法都在一百封练习信里分错两封。第一种放过两封广告，第二种藏起两封待付款的通知。统计上看，答对的总数相同；对收件人来说，错过付款期限可能要花半天补救。因此，“哪个好”还需要知道错误落在谁身上、出现在哪种步骤、能否撤回。可以先把可疑来信放进待复核区，记录人最终怎样处理，再决定是否值得自动移走。
 
-对熟悉模型的读者，还有一个容易忽略的实验细节。如果同一场促销给十个人发了近乎相同的邮件，把其中九封拿来教、最后一封拿来考，结果可能看上去异常漂亮。要估计陌生商家的表现，可以按商家分开准备学习用和检验用的样本；要估计下个月的表现，就按时间分开。两种切分回答的产品问题不同。评价之前先说清楚你想把结果推广到哪里。[延伸阅读：scikit-learn 关于检验数据泄漏的说明](https://scikit-learn.org/stable/common_pitfalls.html#data-leakage)
+对熟悉[模型](../../appendix/glossary.md#term-model)的读者，还有一个容易忽略的实验细节。如果同一场促销给十个人发了近乎相同的邮件，把其中九封拿来教、最后一封拿来考，结果可能看上去异常漂亮。要估计陌生商家的表现，可以按商家分开准备学习用和检验用的[样本](../../appendix/glossary.md#term-example)；要估计下个月的表现，就按时间分开。两种切分回答的产品问题不同。评价之前先说清楚你想把结果推广到哪里。[延伸阅读：scikit-learn 关于检验数据泄漏的说明](https://scikit-learn.org/stable/common_pitfalls.html#data-leakage)
 
 ## 小结与自测
 
-遇到陌生的“智能”产品，可以依次问三个问题：它承诺替我作什么判断？它依据人工规则还是从经验中学？即使模型很大，我有什么贴近实际的办法验证它？
+遇到陌生的“智能”产品，可以依次问三个问题：它承诺替我作什么判断？它依据人工规则还是从经验中学？即使[模型](../../appendix/glossary.md#term-model)很大，我有什么贴近实际的办法验证它？
 
 <details><summary>① 我把老师的地址加入白名单。这一步是不是从例子学出了规律？</summary>
 

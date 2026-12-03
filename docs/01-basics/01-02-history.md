@@ -28,9 +28,9 @@
 
 你把往来邮件接在一起。旧信写着“上学期每次在图书馆二楼”，新信写着“换回老地方”。如果系统只留意“老”的邻近几个字，很难把它和很前面的“图书馆二楼”联系起来。
 
-可以把这个难题想成用荧光笔做阅读。处理“老地方”这几个字时，让旧信中某些位置的信息占较大分量，其他位置占较小分量。这叫**[注意力](../../appendix/glossary.md#term-attention)（[attention](../../appendix/glossary.md#term-attention)）**。比方的局限是，人涂了哪一句能直接展示；模型算出来的分量来自数值运算，单凭它们无法证明模型作出某种回答的全部理由。
+可以把这个难题想成用荧光笔做阅读。处理“老地方”这几个字时，让旧信中某些位置的信息占较大分量，其他位置占较小分量。这叫**[注意力](../../appendix/glossary.md#term-attention)（[attention](../../appendix/glossary.md#term-attention)）**。比方的局限是，人涂了哪一句能直接展示；[模型](../../appendix/glossary.md#term-model)算出来的分量来自数值运算，单凭它们无法证明[模型](../../appendix/glossary.md#term-model)作出某种回答的全部理由。
 
-2017 年，Vaswani 等人提出 **[Transformer](../../appendix/glossary.md#term-transformer)**，一种借助[注意力](../../appendix/glossary.md#term-attention)把不同位置的信息联系起来的计算结构。原论文展示的是机器翻译。后来，许多根据已有文字估计后续文字的生成式[语言模型](../../appendix/glossary.md#term-language-model)沿用了这条技术路线。换回我们的例子，有了更合适的办法联系信中不同位置的文字，“老地方”仍然可能指错地方。如果没有把旧信交给它，再擅长联系文字的模型也看不见那封旧信。[论文：Attention Is All You Need](https://arxiv.org/abs/1706.03762)
+2017 年，Vaswani 等人提出 **[Transformer](../../appendix/glossary.md#term-transformer)**，一种借助[注意力](../../appendix/glossary.md#term-attention)把不同位置的信息联系起来的计算结构。原论文展示的是机器翻译。后来，许多根据已有文字估计后续文字的生成式[语言模型](../../appendix/glossary.md#term-language-model)沿用了这条技术路线。换回我们的例子，有了更合适的办法联系信中不同位置的文字，“老地方”仍然可能指错地方。如果没有把旧信交给它，再擅长联系文字的[模型](../../appendix/glossary.md#term-model)也看不见那封旧信。[论文：Attention Is All You Need](https://arxiv.org/abs/1706.03762)
 
 ```mermaid
 flowchart TD
@@ -47,7 +47,7 @@ flowchart TD
 
 2022 年 11 月 30 日，ChatGPT 以对话产品的形式开放试用。最容易被忽略的一点就在这儿：打开网页就能用，是人接触技术的方式发生了变化。那一天并非[语言模型](../../appendix/glossary.md#term-language-model)、对话系统或[注意力](../../appendix/glossary.md#term-attention)的发明日。[产品发布说明：Introducing ChatGPT](https://openai.com/index/chatgpt/)
 
-草稿写着“好的，星期五在图书馆二楼见”。它可能恰好正确。若旧信还写了“二楼周五封闭维修”，则这封语气自然的回信恰好漏了最重要的条件。让模型起草、要求它列出依据、再核对原文，是三次不同的操作。文风流畅只能帮你判断第一项。
+草稿写着“好的，星期五在图书馆二楼见”。它可能恰好正确。若旧信还写了“二楼周五封闭维修”，则这封语气自然的回信恰好漏了最重要的条件。让[模型](../../appendix/glossary.md#term-model)起草、要求它列出依据、再核对原文，是三次不同的操作。文风流畅只能帮你判断第一项。
 
 ## 动手试试：三次改动，各自改变了什么
 
@@ -59,7 +59,7 @@ flowchart TD
 | 保留两句旧信，改问“下周五” | 闭馆消息的时间范围还适用吗？哪些信息仍需核实？ |
 | 旧信全部还原，拿走邮件账户的发送权限 | 草稿仍可写完。真正寄给对方，需要什么额外证据？ |
 
-第三次改动引出近年的另一条路线。能观察环境、选择行动来实现目标的系统，称为**[智能体](../../appendix/glossary.md#term-agent)（[agent](../../appendix/glossary.md#term-agent)）**。在这个邮件助手的例子里，行动可以是调用工具。它可以先查日历，发现地点有冲突，再起草询问，由你确认后调用邮件工具。需要多个步骤的问题，也推动了让某些模型在回答前投入更多计算、检查中间结果的研究。多算几步有时能改善推理，仍然代替不了缺失的旧信、用户的授权或一次真实的发送结果。[参考：ReAct 的任务与实验](https://arxiv.org/abs/2210.03629) · [研究介绍：Learning to reason with LLMs](https://openai.com/index/learning-to-reason-with-llms/)
+第三次改动引出近年的另一条路线。能观察环境、选择行动来实现目标的系统，称为**[智能体](../../appendix/glossary.md#term-agent)（[agent](../../appendix/glossary.md#term-agent)）**。在这个邮件助手的例子里，行动可以是调用工具。它可以先查日历，发现地点有冲突，再起草询问，由你确认后调用邮件工具。需要多个步骤的问题，也推动了让某些[模型](../../appendix/glossary.md#term-model)在回答前投入更多计算、检查中间结果的研究。多算几步有时能改善需要多步判断的回答，仍然代替不了缺失的旧信、用户的授权或一次真实的发送结果。[参考：ReAct 的任务与实验](https://arxiv.org/abs/2210.03629) · [研究介绍：Learning to reason with LLMs](https://openai.com/index/learning-to-reason-with-llms/)
 
 ## 常见误区
 
@@ -85,7 +85,7 @@ flowchart TD
 
 <details><summary>② 为什么不能说“2017 年论文做出了今天的聊天助手”？</summary>
 
-它提出网络结构，并用翻译实验检验效果。适合对话的训练、产品界面、外部资料和工具还要各自设计和检验。
+它提出网络结构，并用翻译实验检验效果。适合对话的[训练](../../appendix/glossary.md#term-training)、产品界面、外部资料和工具还要各自设计和检验。
 </details>
 
 <details><summary>③ 助手给出了完美的回信草稿。还差哪两项，才适合告诉老师信已经寄出？</summary>
@@ -95,4 +95,4 @@ flowchart TD
 
 **本章词语**　[语言模型](../../appendix/glossary.md#term-language-model) · [专家系统](../../appendix/glossary.md#term-expert-system) · [注意力](../../appendix/glossary.md#term-attention) · [Transformer](../../appendix/glossary.md#term-transformer) · [智能体](../../appendix/glossary.md#term-agent)
 
-[← 上一章　一封邮件，四个常被混用的词](01-01-learning.md)　｜　[查阅术语](../../appendix/glossary.md)　｜　[回到目录](../../README.md)
+[← 上一章　一封邮件，四个常被混用的词](01-01-learning.md)　｜　[下一章　必会 60 词速查 →](01-03-sixty-terms.md)　｜　[查阅术语](../../appendix/glossary.md)　｜　[回到目录](../../README.md)

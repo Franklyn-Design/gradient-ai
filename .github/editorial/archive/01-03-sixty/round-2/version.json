@@ -1,0 +1,11 @@
+{
+  "files": {
+    "README.md": "e32b8f51fbd91799495e6c45826a02f63ce9938383939714f2caea6d3813ee8e",
+    "appendix/glossary.md": "cce94696fa748fb0fcceed2962053c300d11d42daf0305c1ef98b931907e564e",
+    "docs/00-guide/00-03-self-check.md": "dcc3f6072437778951c34cec85bfb1305c0d97c871d6abe955296cac1a867f2a",
+    "docs/01-basics/01-01-learning.md": "1fd5481f042005b2dc269763acd4282a4ae5d3e7b253c0518367f04690f4923a",
+    "docs/01-basics/01-02-history.md": "e5f37ad3dd76e4aa8e7ed824759b860bc32e1ee9cdd58e475ef13ddc32c7d232",
+    "docs/01-basics/01-03-sixty-terms.md": "c2c0fae9ea6d4cd3a54b411f40540b4957334fef157a77b17238fe0288e51914"
+  },
+  "version": "43ff3ddd72fdc5bb44b6f2355b8f5a7ca41c19c17b625f464df74f9bdf4e84df"
+}
