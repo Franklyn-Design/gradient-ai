@@ -1,0 +1,15 @@
+{
+  "files": {
+    "README.md": "138742cf4c0ee168902b70ce7bedcfc31af42f8ea6e8cea6a3d4b3460510ae29",
+    "appendix/glossary.md": "09c121b2f261a9d3e6bd466d5c2b593a46ddf336d4a9d5a97d078f455df87662",
+    "code/03-05-python/count_cards.py": "b6aa1026546eb97ee7e57db322fbadbabaacddf4ab0eb1608a606717b86ecc42",
+    "code/03-06-autograd/estimate.py": "970170ed705839b7f1eaaab60873a21051ed2fcbc5fce60cb689a1c20e9472a5",
+    "docs/03-toolbox/03-01-vectors.md": "9a25bccca39894b0c13a0db42254632e0cef2eb09fa36d5b198b47b849ec2fb1",
+    "docs/03-toolbox/03-02-matrix-multiplication.md": "1b6e3e2e630582f677e89c8c515bf6277eb9e98296f418b28108b43fcbcd5796",
+    "docs/03-toolbox/03-03-derivatives.md": "cfe085e163494326978971bcdcf2b88baf9aaf9a9ced91c9d791166290481f6d",
+    "docs/03-toolbox/03-05-python.md": "35ee64037485dda626d6b24ee40a9abcf2932f2c59dd2bf7f9bfee9259d29626",
+    "docs/03-toolbox/03-06-autograd.md": "02de034eae6af65d7d71dac996ac7bc103f69b2b44282d7f563a5007ae910a46",
+    "docs/03-toolbox/03-07-gpu.md": "d8759757d2d464607bc9c07a4b4858a75fd5b21a58578aebcbf438f7f33e97f2"
+  },
+  "version": "034f2c3b69694072d183586bf7b4e9d6c56d700604502ad368f9e093bc5110fb"
+}

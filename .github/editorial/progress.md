@@ -1,8 +1,10 @@
 # 出版进度
 
-第一、二部已齐，第三部已完成 03-06。下一篇 [03-07 为什么 AI 离不开 GPU](plans/03-07/outline.md) 已存[食堂计时完整待审稿](plans/03-07/draft.md)，需配词条和分部通读。本章完成后需通读第三部再进入第四部。术语随章补齐。00-01 的阅读路线已体现在首页，00-03 入门自测已上线，00-02 路线图随主线扩展。
+第一至三部已齐。下一篇进入第四部，[04-01 神经元与神经网络](plans/04-01/outline.md) 已存[教学估价单完整待审稿](plans/04-01/draft.md)，接续时建第四部目录并双审。术语随章补齐。00-01 的阅读路线已体现在首页，00-03 入门自测已上线，00-02 路线图随主线扩展。
 
 ## 已出版篇目
+
+- [03-07 一千个帮厨，为什么有时比一个厨师慢？](archive/03-07-gpu/)
 
 - [03-06 让电脑沿着坡度改一次报价](archive/03-06-autograd/)
 
@@ -140,3 +142,6 @@
 | [PyTorch 计算框架](../../appendix/glossary.md#term-pytorch) | `term-pytorch` | PyTorch | 03-06 | Python |
 | [张量](../../appendix/glossary.md#term-tensor) | `term-tensor` | Tensor | 03-06 | 向量 |
 | [自动求导](../../appendix/glossary.md#term-automatic-differentiation) | `term-automatic-differentiation` | Automatic Differentiation | 03-06 | 导数 |
+| [中央处理器](../../appendix/glossary.md#term-cpu) | `term-cpu` | Central Processing Unit | 03-07 | 无 |
+| [显存](../../appendix/glossary.md#term-video-memory) | `term-video-memory` | Video Memory | 03-07 | 图形处理器 |
+| [内存带宽](../../appendix/glossary.md#term-memory-bandwidth) | `term-memory-bandwidth` | Memory Bandwidth | 03-07 | 显存 |

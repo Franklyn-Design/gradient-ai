@@ -42,7 +42,7 @@ python3.12 -m venv .venv
 .venv/bin/python estimate.py
 ```
 
-**macOS（使用受支持的 Apple 芯片与 [Python](../../appendix/glossary.md#term-python) 3.12）** 沿用 Linux 的四行，只把第三行换成 `.venv/bin/python -m pip install torch`。若你的系统或[解释器](../../appendix/glossary.md#term-interpreter)版本不在这些组合里，先打开安装选择页确认受支持的组合。安装包较大，下载没结束时不要先运行脚本。以下数值已在 Linux、[Python](../../appendix/glossary.md#term-python) 3.12.14、[NumPy](../../appendix/glossary.md#term-numpy) 2.3.5 和 [PyTorch](../../appendix/glossary.md#term-pytorch) 2.15.0 的 CPU 版本验证。[PyTorch 安装选择页](https://pytorch.org/get-started/locally/) · [Python 独立环境说明](https://docs.python.org/zh-cn/3/library/venv.html)
+**macOS（使用受支持的 Apple 芯片与 [Python](../../appendix/glossary.md#term-python) 3.12）** 沿用 Linux 的四行，只把第三行换成 `.venv/bin/python -m pip install torch`。若你的系统或[解释器](../../appendix/glossary.md#term-interpreter)版本不在这些组合里，先打开安装选择页确认受支持的组合。安装包较大，下载没结束时不要先运行脚本。以下数值已在 Linux、[Python](../../appendix/glossary.md#term-python) 3.12.14、[NumPy](../../appendix/glossary.md#term-numpy) 2.3.5 和 [PyTorch](../../appendix/glossary.md#term-pytorch) 2.15.0 的 [CPU](../../appendix/glossary.md#term-cpu) 版本验证，计算由电脑的通用处理器完成。[PyTorch 安装选择页](https://pytorch.org/get-started/locally/) · [Python 独立环境说明](https://docs.python.org/zh-cn/3/library/venv.html)
 
 ## 第二步　先让两笔报价对上账
 
@@ -93,4 +93,4 @@ python3.12 -m venv .venv
 
 **本章词语**　[NumPy](../../appendix/glossary.md#term-numpy) · [PyTorch](../../appendix/glossary.md#term-pytorch) · [张量](../../appendix/glossary.md#term-tensor) · [自动求导](../../appendix/glossary.md#term-automatic-differentiation)
 
-[← 第二十章　把抽签记录交给电脑，能数对几张？](03-05-python.md)　｜　[按词查找](../../appendix/glossary.md)　｜　[回到目录](../../README.md)
+[← 第二十章　把抽签记录交给电脑，能数对几张？](03-05-python.md)　｜　[按词查找](../../appendix/glossary.md)　｜　[回到目录](../../README.md)　｜　[第二十二章　一千个帮厨，为什么有时比一个厨师慢？ →](03-07-gpu.md)

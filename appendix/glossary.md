@@ -157,6 +157,21 @@
 <a id="letter-c"></a>
 ## C
 
+<a id="term-cpu"></a>
+### CPU
+
+| 项目 | 内容 |
+|---|---|
+| 全称 | Central Processing Unit |
+| 中文 | 中央处理器 |
+| 读音 | /ˌsiː piː ˈjuː/，近似“西·皮·优”。 |
+| 别名 | 中央处理器 |
+| 一句话 | 执行程序指令并处理通用计算和控制任务的处理器。 |
+| 小白类比 | 师傅能接单、判断怎样安排任务，也能亲自处理几碗面。 |
+| 难度 | ⭐⭐☆☆☆ |
+| 首次讲解 | [第二十二章　中央处理器](../docs/03-toolbox/03-07-gpu.md#work) |
+| 相关词 | [图形处理器](#term-gpu) |
+
 <a id="term-conditional-probability"></a>
 ### Conditional Probability
 
@@ -702,6 +717,21 @@
 
 <a id="letter-m"></a>
 ## M
+
+<a id="term-memory-bandwidth"></a>
+### Memory Bandwidth
+
+| 项目 | 内容 |
+|---|---|
+| 全称 | Memory Bandwidth |
+| 中文 | 内存带宽 |
+| 读音 | /ˈmɛməri ˈbændwɪdθ/，近似“梅默里·班德威思”。 |
+| 别名 | 内存带宽 |
+| 一句话 | 单位时间内能在处理器与对应存储器之间传送的数据量，实际值受访问方式等因素影响。 |
+| 小白类比 | 工作台放得下许多碗，但每秒能拿给帮厨几碗还有另一个上限。 |
+| 难度 | ⭐⭐☆☆☆ |
+| 首次讲解 | [第二十二章　内存带宽](../docs/03-toolbox/03-07-gpu.md#space) |
+| 相关词 | [显存](#term-video-memory) |
 
 <a id="term-matrix-multiplication"></a>
 ### Matrix Multiplication
@@ -1385,6 +1415,21 @@
 <a id="letter-v"></a>
 ## V
 
+<a id="term-video-memory"></a>
+### Video Memory
+
+| 项目 | 内容 |
+|---|---|
+| 全称 | Video Memory |
+| 中文 | 显存 |
+| 读音 | /ˈvɪdioʊ ˈmɛməri/，近似“维迪欧·梅默里”。 |
+| 别名 | 显存 |
+| 一句话 | 供[图形处理器](#term-gpu)存取数据的存储空间。在独立设备上通常有专用存储器。 |
+| 小白类比 | 备餐大厅的工作台能同时摊开多少份原料和半成品。 |
+| 难度 | ⭐⭐☆☆☆ |
+| 首次讲解 | [第二十二章　显存](../docs/03-toolbox/03-07-gpu.md#space) |
+| 相关词 | [图形处理器](#term-gpu)、[内存带宽](#term-memory-bandwidth) |
+
 <a id="term-vector"></a>
 ### Vector
 
@@ -1463,6 +1508,7 @@
 - **基础**　[人工智能](#term-ai)　[专家系统](#term-expert-system)　[机器学习](#term-machine-learning)　[深度学习](#term-deep-learning)　[数据集](#term-dataset)　[样本](#term-example)　[特征](#term-feature)　[标签](#term-label)　[训练](#term-training)　[推理](#term-inference)　[训练集](#term-training-set)　[验证集](#term-validation-set)　[测试集](#term-test-set)　[数据泄漏](#term-data-leakage)
 - **[模型](#term-model)**　[模型](#term-model)　[参数](#term-parameter)　[超参数](#term-hyperparameter)　[神经网络](#term-neural-network)　[损失函数](#term-loss-function)　[梯度](#term-gradient)　[梯度下降](#term-gradient-descent)　[学习率](#term-learning-rate)　[批次](#term-batch)　[训练轮次](#term-epoch)　[欠拟合](#term-underfitting)　[过拟合](#term-overfitting)　[泛化](#term-generalization)
 - **编程工具**　[NumPy 数值计算库](#term-numpy)　[PyTorch 计算框架](#term-pytorch)　[张量](#term-tensor)　[自动求导](#term-automatic-differentiation)　[Python 编程语言](#term-python)　[解释器](#term-interpreter)　[循环](#term-loop)
+- **计算硬件**　[中央处理器](#term-cpu)　[显存](#term-video-memory)　[内存带宽](#term-memory-bandwidth)
 - **数学工具**　[概率](#term-probability)　[概率分布](#term-probability-distribution)　[条件概率](#term-conditional-probability)　[导数](#term-derivative)　[偏导数](#term-partial-derivative)　[矩阵](#term-matrix)　[矩阵乘法](#term-matrix-multiplication)　[向量](#term-vector)　[欧氏距离](#term-euclidean-distance)
 - **分类结果**　[准确率](#term-accuracy)　[精确率](#term-precision)　[召回率](#term-recall)
 - **学习方式**　[监督学习](#term-supervised-learning)　[无监督学习](#term-unsupervised-learning)　[自监督学习](#term-self-supervised-learning)　[强化学习](#term-reinforcement-learning)

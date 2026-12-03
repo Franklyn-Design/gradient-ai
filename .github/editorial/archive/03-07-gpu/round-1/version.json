@@ -1,0 +1,9 @@
+{
+  "files": {
+    "README.md": "138742cf4c0ee168902b70ce7bedcfc31af42f8ea6e8cea6a3d4b3460510ae29",
+    "appendix/glossary.md": "09c121b2f261a9d3e6bd466d5c2b593a46ddf336d4a9d5a97d078f455df87662",
+    "docs/03-toolbox/03-06-autograd.md": "3cd6947951832e7c51350bac1d72b29ba6e78cb5deb2ac6a7964f6a470d4f446",
+    "docs/03-toolbox/03-07-gpu.md": "6d0e60edd2ed7ecaa30bd540edaccbc2a4b2e06bf2a5f225b4ad9d03a2a03936"
+  },
+  "version": "f0fa796f9579c05b88395facfebc8b766c70301bacbdb0c2b0a68533a2c255e6"
+}
