@@ -4,6 +4,8 @@
 
 ## 已出版篇目
 
+- [邮件例子与中文用词修订](archive/mail-language/)
+
 - [十道生活自测及第 1–26 章的网页练习](archive/reader-practice/)
 
 - [04-04 同样四张备货单，为什么有人越练越偏？](archive/04-04-training-controls/)

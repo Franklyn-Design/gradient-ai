@@ -1,0 +1,12 @@
+{
+  "files": {
+    "appendix/glossary.md": "f5a1a56fcecc6c778d6dbd6ffee7b6987c4de2ea4d1f5c25f70bc00079fc1186",
+    "assets/practice/chapters.js": "3036dc25dcaab5031756a832e8b10047ffdf3c89badcf333e740dc1a1480062d",
+    "docs/01-basics/01-01-learning.md": "5a5acd5e2ae44b4663604b4dc270ac38d6e7676efab85cbfffa3bfe02148aed1",
+    "docs/01-basics/01-02-history.md": "397193b0ce376561f50dc8c903b672d8c477868837c9c9322732bd431d47d109",
+    "docs/01-basics/01-03-sixty-terms.md": "09d04501e54da534b9a9fc7dc8de209caebb279b305370d1cdefb6d4430c4aad",
+    "docs/01-basics/01-04-product-claims.md": "e389ae9f7f69f27108cbdacccf670ac549e179d6ca13ca54890a89665e25c028",
+    "docs/02-learning/02-08-classification-metrics.md": "ff93298fd690110bf0b6ad67be7670876bec23ff34704b4383e5c82c047f954e"
+  },
+  "version": "300c89a1e94247cec1848bcf7ac1ffb301b4007098200a0642c3eb4eeb2336d5"
+}

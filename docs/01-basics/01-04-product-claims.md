@@ -48,7 +48,7 @@
 |---|---|---|
 | [function calling](../../appendix/glossary.md#term-tool-calling) | [函数调用](../../appendix/glossary.md#term-tool-calling)是[模型](../../appendix/glossary.md#term-model)把要使用的功能和输入整理出来，交给你的程序。可以把这一步想成填好一张申请单。 | 请求的是发邮件还是写草稿？收件人和正文正确吗？ |
 | application executes the function（流程概意） | 应用程序按授权和规则决定是否执行。真正发信要由它联系邮件服务。 | 程序有没有发送权限？用户核准的是不是这一版？ |
-| tool result（工具返回结果） | 服务可能接受，也可能因为地址无效或临时故障而拒绝。 | 看对应这次调用的返回结果；服务接受发送也不能证明对方已读。 |
+| tool result（工具返回结果） | 服务可能接受，也可能因为收件人邮箱无效或服务暂时出故障而拒绝发送。 | 看对应这次调用的返回结果；服务接受发送也不能证明对方已读。 |
 
 **把整段话翻成人话。** 这个功能能让助手把“我想做什么”写成程序接得住的请求。若读书会只授权生成草稿，说明页上再醒目的“支持”，也不能让一封草稿自行寄走。[自定义函数调用的官方流程](https://developers.openai.com/api/docs/guides/function-calling)
 
