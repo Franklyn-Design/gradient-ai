@@ -173,6 +173,24 @@ article .chapter-lab h3 { margin: 0; font-size: 1.3rem; }
 #article table, #article .lab-meter { font-size: .95em; }
 #article pre { font-size: .9em; }
 #article button { font-size: 1em; }
+.chapter-turns { display: flex; flex-wrap: wrap; gap: .25rem .5rem; }
+.chapter-turns a {
+  display: inline-flex; align-items: center; justify-content: center;
+  min-height: 44px; min-width: 44px; padding-inline: .5rem; border-radius: .4rem;
+  font: 600 .96rem/1.4 var(--sans); color: var(--purple); white-space: nowrap; background: var(--soft);
+}
+.chapter-turns a:hover { background: #ede5fb; }
+.chapter-end {
+  margin-top: 2rem; padding-top: .6rem; border-top: 1px solid var(--line);
+  display: grid; grid-template-columns: minmax(max-content, 1fr) auto minmax(max-content, 1fr);
+}
+.chapter-end [rel="prev"] { grid-column: 1; justify-self: start; }
+.chapter-references { grid-column: 2; display: flex; gap: inherit; }
+.chapter-end [rel="next"] { grid-column: 3; justify-self: end; }
+@media (max-width: 400px) {
+  .chapter-end { column-gap: .25rem; }
+  .chapter-turns a { padding-inline: .28rem; font-size: .875rem; }
+}
 
 .book-opening { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: .4rem 1.2rem; margin: 0 0 1.15rem; }
 .book-opening a { font-weight: 600; }
@@ -205,6 +223,12 @@ html:lang(en) article { line-height: 1.7; }
 }
 .term-fields dt { color: var(--muted); font: 600 .87em/1.6 var(--sans); }
 .term-fields dd { margin: 0; line-height: 1.65; }
+html:lang(zh) .term-fields > div {
+  grid-template-columns: 2.8em minmax(0, 1fr);
+  column-gap: .8em;
+}
+.term-label-pair { display: block; white-space: nowrap; }
+.term-label-pair::first-letter { margin-inline-end: 1em; }
 .term-sound {
   display: inline-grid; place-items: center; vertical-align: middle;
   width: 44px; height: 44px; margin-inline-start: .35em;

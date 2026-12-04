@@ -1,4 +1,5 @@
 import terms from "./assets/pronunciation/terms.js";
+import {formatChinesePronunciation} from "./assets/pronunciation/pinyin.js";
 
 let currentClip;
 let requestNumber = 0;
@@ -36,6 +37,12 @@ async function pronounce(slug) {
 export function mountGlossary(article) {
   article.classList.add("glossary");
   const english = document.documentElement.lang === "en";
+  if (!english) {
+    const index = article.querySelector('a[href="#letter-a"]')?.closest("p");
+    const guide = document.createElement("p");
+    guide.textContent = "近似读法里的空格分隔拼音音节，声调按普通话标注。听英语发音，请点词条旁的小喇叭。";
+    index?.before(guide);
+  }
   const status = document.createElement("span");
   status.className = "pronunciation-status";
   status.setAttribute("role", "status");
@@ -52,8 +59,24 @@ export function mountGlossary(article) {
         const pair = document.createElement("div");
         const label = document.createElement("dt");
         const value = document.createElement("dd");
-        label.append(...row.cells[0].childNodes);
+        const field = row.cells[0].textContent.trim();
+        if (!english && /^(?:\p{Script=Han}{2}){1,2}$/u.test(field)) {
+          for (const pair of field.match(/\p{Script=Han}{2}/gu)) {
+            const line = document.createElement("span");
+            line.className = "term-label-pair";
+            line.textContent = pair;
+            label.append(line);
+          }
+        } else {
+          label.append(...row.cells[0].childNodes);
+        }
         value.append(...row.cells[1].childNodes);
+        if (!english && field === "读音") {
+          const nodes = document.createTreeWalker(value, NodeFilter.SHOW_TEXT);
+          while (nodes.nextNode()) {
+            nodes.currentNode.textContent = formatChinesePronunciation(nodes.currentNode.textContent);
+          }
+        }
         pair.append(label, value);
         fields.append(pair);
       }

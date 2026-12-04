@@ -201,9 +201,44 @@ function scrollToAnchor() {
   target.scrollIntoView();
 }
 
+function mountChapterNavigation(article, previous, next) {
+  const heading = article.querySelector("h1");
+  const oldTop = heading?.nextElementSibling;
+  const oldBottom = article.querySelector(":scope > p:last-of-type");
+  // The manuscript keeps its own navigation for readers on GitHub.
+  for (const row of [oldTop, oldBottom]) {
+    if (row?.matches("p") && row.querySelector(':scope > a[href="./#contents"]')) row.remove();
+  }
+
+  function chapterLink(label, chapter, relation) {
+    const anchor = link(label, chapter.path);
+    anchor.rel = relation;
+    anchor.title = chapter.number + " · " + chapter.title;
+    anchor.setAttribute("aria-label", label + " · " + anchor.title);
+    return anchor;
+  }
+  const bottom = element("nav", "", "chapter-turns chapter-end");
+  bottom.setAttribute("aria-label", localized("章末导航", "Chapter ending"));
+  if (previous) {
+    const back = chapterLink(localized("← 上一章", "← Previous"), previous, "prev");
+    const top = element("nav", "", "chapter-turns");
+    top.setAttribute("aria-label", localized("章首导航", "Chapter opening"));
+    top.append(back);
+    bottom.append(back.cloneNode(true));
+    heading?.after(top);
+  }
+  const references = element("span", "", "chapter-references");
+  references.append(link(localized("目录", "Contents"), "README.md"),
+    link(localized("术语词典", "Glossary"), "appendix/glossary.md"));
+  bottom.append(references);
+  if (next) bottom.append(chapterLink(localized("下一章 →", "Next →"), next, "next"));
+  article.append(bottom);
+}
+
 async function renderChapter(article, requested, parts) {
-  const found=parts.some(part=>part.rows.some(row=>row.path===requested));
-  if (!readable(requested) || !(found || requested.startsWith("appendix/") || requested.startsWith("docs/00-guide/") || requested.startsWith("code/"))){
+  const chapters = parts.flatMap(part => part.rows);
+  const index = chapters.findIndex(chapter => chapter.path === requested);
+  if (!readable(requested) || !(index >= 0 || requested.startsWith("appendix/") || requested.startsWith("docs/00-guide/") || requested.startsWith("code/"))){
     throw Error(localized("这一页不在本书目录中。","This page is outside the book."));
   }
   const md=await fetchText(bookRoot+requested);
@@ -230,6 +265,7 @@ async function renderChapter(article, requested, parts) {
   if (!article.isConnected) return;
   await practice?.mountPractice(article, requested);
   if (!article.isConnected) return;
+  if (index >= 0) mountChapterNavigation(article, chapters[index - 1], chapters[index + 1]);
   scrollToAnchor();
   await diagrams(article).catch(()=>{});
   if (article.isConnected) scrollToAnchor();
