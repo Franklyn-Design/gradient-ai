@@ -34,7 +34,7 @@ def check_reader(browser, base, locale, width):
           return a.currentTime;
         }""")
 
-        page.locator("#start").click()
+        page.locator('header a[href="?read=appendix/glossary.md"]').click()
         expect(page.locator(".term-sound").first).to_be_visible()
         page.go_back()
         expect(page.locator("#start")).to_be_visible()
@@ -58,6 +58,30 @@ def check_reader(browser, base, locale, width):
                 const a = document.querySelector('audio');
                 return a.currentSrc.endsWith('gymnopedie-' + n + '.mp3') && !a.paused && a.currentTime > 0;
             }""", arg=track)
+    finally:
+        page.close()
+
+
+def check_chapter(browser, base, locale):
+    page = browser.new_page(viewport={"width": 390, "height": 800})
+    try:
+        page.goto(f"{base}/{locale}/")
+        page.locator("#start").click()
+        expect(page.locator("#article h1")).to_contain_text("Chapter 1" if locale == "en" else "第 1 章")
+        panel = page.locator(".chapter-lab")
+        choices = panel.locator(".lab-options button")
+        expect(choices).to_have_count(3)
+        opening = panel.locator("p").first.inner_text()
+        choices.first.click()
+        first_menu = choices.all_text_contents()
+        panel.locator("button").last.click()
+        expect(panel.locator("p").first).to_have_text(opening)
+        choices.nth(2).click()
+        assert choices.all_text_contents() != first_menu
+        for step in range(5):
+            choices.nth(step % 3).click()
+        expect(choices).to_have_count(0)
+        assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
     finally:
         page.close()
 
@@ -98,7 +122,7 @@ def check_glossary(browser, base, root):
         page.locator("header .brand").click()
         expect(page.locator("#start")).to_be_visible()
         expect(page.locator(".term-sound")).to_have_count(0)
-        page.locator("#start").click()
+        page.locator('header a[href="?read=appendix/glossary.md"]').click()
         expect(page.locator(".term-sound")).to_have_count(count)
         page.go_back()
         page.go_back()
@@ -117,6 +141,7 @@ if __name__ == "__main__":
                 browser = playwright.chromium.launch(executable_path=which("chromium"),
                     args=["--autoplay-policy=user-gesture-required"])
                 for locale, width in (("zh-cn", 390), ("en", 1280)):
+                    check_chapter(browser, f"http://127.0.0.1:{server.server_port}", locale)
                     check_reader(browser, f"http://127.0.0.1:{server.server_port}", locale, width)
                     print(f"Continuous playback verified: {locale}, {width}px")
                 check_glossary(browser, f"http://127.0.0.1:{server.server_port}", root)
