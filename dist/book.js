@@ -6,7 +6,7 @@ const repository = "Franklyn-Design/gradient-ai";
 const gitRoot = "https://github.com/" + repository;
 const readingPath = () => new URLSearchParams(location.search).get("read");
 const $ = (id) => document.getElementById(id);
-const route = (path, hash = "") => path === "README.md" ? "./#contents" : "?read=" + encodeURIComponent(path) + hash;
+const route = (path, hash = "") => path === "README.md" ? "./" : "?read=" + encodeURIComponent(path) + hash;
 const readable = (p) => /^(?:docs|appendix|code)\/[\w./-]+$/.test(p) && !p.includes("..");
 const plain = (s) => s.replace(/\[([^\]]+)\]\([^)]+\)/g, "$1").replace(/[*_`]/g, "");
 function element(tag, text, className) {
@@ -261,9 +261,11 @@ async function renderChapter(article, requested, parts) {
     const {mountGlossary} = await import("./glossary.js");
     if (article.isConnected) mountGlossary(article);
   }
-  const practice = await import("./practice.js").catch(() => null);
-  if (!article.isConnected) return;
-  await practice?.mountPractice(article, requested);
+  if (index >= 0) {
+    const practice = await import("./practice.js").catch(() => null);
+    if (!article.isConnected) return;
+    await practice?.mountPractice(article, requested);
+  }
   if (!article.isConnected) return;
   if (index >= 0) mountChapterNavigation(article, chapters[index - 1], chapters[index + 1]);
   scrollToAnchor();
@@ -272,11 +274,12 @@ async function renderChapter(article, requested, parts) {
 }
 
 function showReadError() {
-  $("notice").replaceChildren(document.createTextNode(localized("暂时无法打开这一页。","This page could not be opened. ")),link(localized("回到目录","Return to contents"),"README.md"));
+  $("notice").replaceChildren(document.createTextNode(localized("暂时无法打开这一页。","This page could not be opened. ")),link(localized("返回首页","Return home"),"README.md"));
 }
 
 function prepareEdition(saved) {
   const parts = contents(saved);
+  if (!parts.length) return parts;
   const extent = (englishEdition ? /^\*\*Edition length\*\* +(.+)$/m : /^\*\*本版篇幅\*\*[　 ]+(.+)$/m).exec(saved);
   const method = (englishEdition ? /^Word counts include.*$/m : /^篇幅按目录.*$/m).exec(saved);
   if (extent && method) {
@@ -322,8 +325,12 @@ async function main() {
   async function navigate(focus = false) {
     const ticket = ++sequence;
     const path = location.pathname;
+    let requested = readingPath();
+    if (requested && requested !== "appendix/glossary.md") {
+      history.replaceState(null, "", path);
+      requested = null;
+    }
     routeKey = path + location.search;
-    const requested = readingPath();
     try {
       const edition = await editionAt(path);
       if (ticket !== sequence) return;
@@ -343,7 +350,7 @@ async function main() {
       $("contents").hidden = !home;
       $("reader").hidden = home;
       const music = $("reading-music");
-      if (home) $("parts").before(music);
+      if (home) $("contents").prepend(music);
       else document.querySelector(".reader-tools").prepend(music);
       syncMusic();
       syncSize();
@@ -357,7 +364,7 @@ async function main() {
         window.scrollTo(0, 0);
       }
       if (home) { scrollToAnchor(); return; }
-      sidebar(edition.parts, requested);
+      if (edition.parts.length) sidebar(edition.parts, requested);
       await renderChapter(article, requested, edition.parts);
     } catch {
       if (ticket === sequence) showReadError();
