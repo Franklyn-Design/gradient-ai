@@ -8,7 +8,7 @@ Concept and book direction by Franklyn · Editorial and website lead: OpenAI Cod
 
 [Preface · Four questions about a lease](docs/opening/preface.md)
 
-**Edition length** · 11 chapters · 25,081 words
+**Edition length** · 15 chapters · 34,539 words
 
 ## Part I · Finish the sentence
 
@@ -37,3 +37,12 @@ Start by completing a sentence, then change the way the next piece is picked. By
 | [Chapter 9 · What does a model learn by finishing other people's sentences?](docs/03-assistants/03-01-pretraining.md) | How does learning to continue text shape an answer? | 2,111 |
 | [Chapter 10 · Teaching it to answer like an assistant](docs/03-assistants/03-02-instructions.md) | Why can the same weights behave differently in two apps? | 1,975 |
 | [Chapter 11 · Who gives the marks, and why does it agree with you?](docs/03-assistants/03-03-feedback.md) | What happens when people choose which reply they prefer? | 2,169 |
+
+## Part IV · What it reads and what it learns
+
+| Chapter | Question | Words |
+|---|---|---:|
+| [Chapter 12 · Does it remember you? A conversation as a workbench](docs/04-information/04-01-context.md) | What can the assistant still see in a conversation? | 2,294 |
+| [Chapter 13 · Look it up first: retrieval, web search, and citations](docs/04-information/04-02-retrieval.md) | Does the source actually support the claim? | 2,166 |
+| [Chapter 14 · What does it take for a model to learn something?](docs/04-information/04-03-memory.md) | What can explain a preference carrying into the next chat? | 2,479 |
+| [Chapter 15 · When the assistant starts doing things](docs/04-information/04-04-tools.md) | What did the tool do, and what still needs your approval? | 2,519 |

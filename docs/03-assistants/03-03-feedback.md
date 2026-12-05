@@ -76,4 +76,4 @@
 
 答对一句话，还没交代那句话到底从哪里来。第四部要把东西摆到桌上，一样一样找：哪些是在[训练](../../appendix/glossary.md#term-training)里学到的，哪些是这次对话才读到的，哪些是应用从文件、网页或另一本记录里取回来的？
 
-[目录](../../README.md) · [词典](../../appendix/glossary.md) · [← 上一篇](03-02-instructions.md)
+[目录](../../README.md) · [词典](../../appendix/glossary.md) · [← 上一篇](03-02-instructions.md) · [下一章 →](../04-information/04-01-context.md)

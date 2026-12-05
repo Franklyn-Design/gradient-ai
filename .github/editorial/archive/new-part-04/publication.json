@@ -1,0 +1,29 @@
+{
+  "files": {
+    "README.md": "a9aa3aa2cffc82c1f86457ad9404ef458f54f58a4173c64dea28135fa6794c0a",
+    "appendix/glossary.md": "1aedcb0e9edf0f14008fc5046a97802f27e26b92b1ce4e4b25a64aede9f8587b",
+    "assets/reading-labs/part-four.js": "ea8689977def59708273c9a0b37deccf5f349196790e5cac386a8e4f4d7b46f3",
+    "docs/01-continuations/01-02-sampling.md": "167cb1f1be7ebc513f5dedbe38082e7cca5f01a2234388b79e576c6446e76ee2",
+    "docs/01-continuations/01-04-hallucinations.md": "3d1b98400368d9267cefb86abfafe8ae5cda4e3058cfdc5dfb40a7d1c234f8bc",
+    "docs/02-learning-from-errors/02-03-layers.md": "41b9c66275fe8d015e06bff24ded628e41a79118be93831f4a53470e4dd5dcc5",
+    "docs/03-assistants/03-01-pretraining.md": "c25f8bc83a865d1871691da393f6bca9fe70b15c800bdcc0bc80f13c77e95531",
+    "docs/03-assistants/03-03-feedback.md": "54ff991479335ac8953a71df61ea0450702d052558b3b97aaadad592a8643725",
+    "docs/04-information/04-01-context.md": "336240aefeca35853233d3fe24bec88278d68f88305454a461c2fdcce856716e",
+    "docs/04-information/04-02-retrieval.md": "aec544b1c5403c0f54de3473dcb1dce6e6b94ac35a967082723bf91d1971833d",
+    "docs/04-information/04-03-memory.md": "e8109155270abcb022f22e5e1e7cb12f0e332cf1e8f1c409765969e6bdecb4c6",
+    "docs/04-information/04-04-tools.md": "ef19d1e32bbdbf85bc6dda9012ea71637ba5c75ce5e54ebf7f7d8363e7bbe9b1",
+    "docs/opening/preface.md": "2f8f8e5950e3f0660b854d390d3aa57a1497c66a6cfa02c35a6a6518fbe90a17",
+    "en/README.md": "5b366ccb364121a6d2ae5c962d42c24d52871213232cdfea217f30fd73d8036a",
+    "en/appendix/glossary.md": "fed87431bfc8c8b1bdabda52fc9e601a7dc5e45234efed901c13bf6252ec2f4a",
+    "en/assets/reading-labs/part-four.js": "c2e07274c594a650657fc66b9fdb06c4400ddc1359f130b9b2848108f77f49d3",
+    "en/docs/01-continuations/01-04-hallucinations.md": "0c60c9184df0e5743a0e1fb85c7bf982b1ed265ab5100c181bf798ceecc0ab30",
+    "en/docs/02-learning-from-errors/02-04-attention.md": "77c64f8f6a6edde2c4cb942191cb8dcb605ffc2d38e1882462d396b706b4bfc7",
+    "en/docs/03-assistants/03-03-feedback.md": "6a50484093e355579dc50913baf4f9ab0579a6c26ca2d8381a970da7299e4231",
+    "en/docs/04-information/04-01-context.md": "0ad8433b94e7dc7362b8764489bdabd56a32da996a6cc0d0f408c21a80ecc8fd",
+    "en/docs/04-information/04-02-retrieval.md": "f7f6d299d070337dd248d34ffc2ec28845bdf9f78c30a32e9647b55bf758d59f",
+    "en/docs/04-information/04-03-memory.md": "2600674cef7e6b11021f5ef413a8868b07235d6680f83b8331fe424b04ab76f5",
+    "en/docs/04-information/04-04-tools.md": "6636418485d15decd085c03fe36290a6f2653a745beeae4b221cc259a3460103",
+    "en/docs/opening/preface.md": "5e918c21d1bde6151cfc7e9973035ac026ef10c554c56b57638f337085777ef4"
+  },
+  "version": "054ef7b7ccf106b426bd65ab17432db0562dff8b4bf12a8606fd84d7ead0d411"
+}

@@ -27,3 +27,10 @@ Franklyn 发起与全书策划 · OpenAI Codex 编译审校与网站统筹 · An
 9. [第 9 章　读过网页的续写机，会怎样回答你？](../docs/03-assistants/03-01-pretraining.md)
 10. [第 10 章　教它像助手一样说话：示范与系统提示词](../docs/03-assistants/03-02-instructions.md)
 11. [第 11 章　人来打分：它为什么会拒绝，又为什么爱顺着你？](../docs/03-assistants/03-03-feedback.md)
+
+## 第四部　读到的，和学会的
+
+12. [第 12 章　它记得你吗？对话是一张工作台](../docs/04-information/04-01-context.md)
+13. [第 13 章　先查再答：检索、联网和引用](../docs/04-information/04-02-retrieval.md)
+14. [第 14 章　什么才算真的“学会”：微调、记忆功能，和三个存放信息的地方](../docs/04-information/04-03-memory.md)
+15. [第 15 章　它开始动手了：工具调用与智能体](../docs/04-information/04-04-tools.md)

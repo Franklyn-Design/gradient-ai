@@ -27,3 +27,10 @@ Concept and book direction by Franklyn · Editorial and website lead: OpenAI Cod
 9. [Chapter 9 · What does a model learn by finishing other people's sentences?](../en/docs/03-assistants/03-01-pretraining.md)
 10. [Chapter 10 · Teaching it to answer like an assistant](../en/docs/03-assistants/03-02-instructions.md)
 11. [Chapter 11 · Who gives the marks, and why does it agree with you?](../en/docs/03-assistants/03-03-feedback.md)
+
+## Part IV · What it reads and what it learns
+
+12. [Chapter 12 · Does it remember you? A conversation as a workbench](../en/docs/04-information/04-01-context.md)
+13. [Chapter 13 · Look it up first: retrieval, web search, and citations](../en/docs/04-information/04-02-retrieval.md)
+14. [Chapter 14 · What does it take for a model to learn something?](../en/docs/04-information/04-03-memory.md)
+15. [Chapter 15 · When the assistant starts doing things](../en/docs/04-information/04-04-tools.md)
