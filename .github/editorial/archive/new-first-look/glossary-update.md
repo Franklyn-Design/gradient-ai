@@ -1,0 +1,1 @@
+Reuse the established Language Model and Probability Distribution anchors. Add Generation in both languages, with a plain-language definition, example, pronunciation and links to decoding and language models. Restore the first-explanation link only for the three entries now taught by the new book. The release includes a recorded pronunciation button for Generation.
