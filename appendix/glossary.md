@@ -108,6 +108,7 @@
 | 一句话 | 观察环境，为实现目标选择并执行行动的系统。在邮件助手里，查日历或调用发送工具都可以是它选择的行动。 |
 | 小白类比 | 像帮读书会安排场地的值班员，先查空档，发现冲突就换一天再查。 |
 | 难度 | ⭐⭐☆☆☆ |
+| 首次讲解 | [第十五章](../docs/04-information/04-04-tools.md#agent) |
 | 相关词 | [注意力](#term-attention) |
 
 
@@ -346,7 +347,7 @@
 | 中文 | 切块 |
 | 读音 | /ˈtʃʌŋkɪŋ/，近似“昌金”。 |
 | 别名 | 切块、文档分块 |
-| 一句话 | 把长资料拆成适合存取和引用的小段，要兼顾上下文是否完整。 |
+| 一句话 | 把长资料拆成适合存取和[引用](#term-citation)的小段，要兼顾[上下文](#term-context)是否完整。 |
 | 小白类比 | 像给手册贴索引卡时，把退款条件和条件的例外尽量留在同张卡上。 |
 | 难度 | ⭐⭐☆☆☆ |
 | 相关词 | [数据集](#term-dataset) |
@@ -364,8 +365,39 @@
 | 一句话 | 一次处理文字的容量范围，通常用[词元](#term-token)计量；输入输出如何共享额度要看具体系统。 |
 | 小白类比 | 像这次能摊在桌上的材料有上限，还得考虑答题要用的空间。 |
 | 难度 | ⭐⭐☆☆☆ |
+| 首次讲解 | [第十二章](../docs/04-information/04-01-context.md#context-window) |
 | 相关词 | [词元](#term-token) |
 
+
+<a id="term-context"></a>
+### Context
+
+| 项目 | 内容 |
+|---|---|
+| 全称 | Context |
+| 中文 | 上下文 |
+| 读音 | /ˈkɑntɛkst/，近似“康泰克斯特”。 |
+| 别名 | 无别名 |
+| 一句话 | 一句话周围有助于理解它的内容。谈到一次回答时，指[模型](#term-model)此刻能够依据的信息，包括当前请求、先前对话和这次提供的材料。 |
+| 小白类比 | 问“刚才的地址是哪儿？”时，如果前面那封含地址的邮件也放在桌上，就可以翻看它。 |
+| 难度 | ⭐☆☆☆☆ |
+| 首次讲解 | [第十二章](../docs/04-information/04-01-context.md#context) |
+| 相关词 | [上下文窗口](#term-context-window)、[提示词](#term-prompt) |
+
+<a id="term-citation"></a>
+### Citation
+
+| 项目 | 内容 |
+|---|---|
+| 全称 | Citation |
+| 中文 | 引用 |
+| 读音 | /saɪˈteɪʃən/，近似“赛泰申”。 |
+| 别名 | 来源引用 |
+| 一句话 | 在答复中援引材料，或用链接、书名和页码标明说法的出处。打开材料、找到原句，才能判断它是否支持这项说法。 |
+| 小白类比 | 答复写“押金一个月（合同第 3 条）”。翻到第 3 条，既要看有没有这个金额，也要看它适用于哪种租期。 |
+| 难度 | ⭐☆☆☆☆ |
+| 首次讲解 | [第十三章](../docs/04-information/04-02-retrieval.md#citation) |
+| 相关词 | [检索](#term-retrieval)、[检索增强生成](#term-rag) |
 
 <a id="letter-d"></a>
 ## D
@@ -775,6 +807,21 @@
 | 相关词 | [参数](#term-parameter) |
 
 
+<a id="term-host-program"></a>
+### Host Program
+
+| 项目 | 内容 |
+|---|---|
+| 全称 | Host Program |
+| 中文 | 宿主程序 |
+| 读音 | /hoʊst ˈproʊɡræm/，近似“霍斯特·普罗格拉姆”。 |
+| 别名 | 宿主应用 |
+| 一句话 | 把[模型](#term-model)接入产品并管理外部工具的软件。它检查请求、权限和输入，决定能否执行某个操作，并把结果传回去。 |
+| 小白类比 | 助手写下要计算的算式。应用核对格式后把它交给计算器，再把得到的数字送回助手。 |
+| 难度 | ⭐⭐☆☆☆ |
+| 首次讲解 | [第十五章](../docs/04-information/04-04-tools.md#tool-calling) |
+| 相关词 | [工具调用](#term-tool-calling)、[智能体](#term-agent) |
+
 <a id="letter-i"></a>
 ## I
 
@@ -801,7 +848,7 @@
 | 中文 | 推理 |
 | 读音 | /ˈɪnfərəns/，近似“因弗伦斯”。 |
 | 别名 | 推理 |
-| 一句话 | 在[模型](#term-model)的使用阶段，用已学到的计算为输入产生结果；这个词也用于逻辑推断，含义要看上下文。 |
+| 一句话 | 在[模型](#term-model)的使用阶段，用已学到的计算为输入产生结果；这个词也用于逻辑推断，含义要看[上下文](#term-context)。 |
 | 小白类比 | 像用练好的办法处理今天的来信。 |
 | 难度 | ⭐☆☆☆☆ |
 | 首次讲解 | [第八章](../docs/02-learning-from-errors/02-04-attention.md#inference) |
@@ -840,6 +887,21 @@
 | 难度 | ⭐⭐⭐☆☆ |
 | 相关词 | [查询向量](#term-query-vector) |
 
+
+<a id="term-knowledge-cutoff"></a>
+### Knowledge Cutoff
+
+| 项目 | 内容 |
+|---|---|
+| 全称 | Knowledge Cutoff |
+| 中文 | 知识截止 |
+| 读音 | /ˈnɑlɪdʒ ˈkʌtɔf/，近似“诺利奇·卡特奥夫”。 |
+| 别名 | 知识截止日期 |
+| 一句话 | 对一个[模型](#term-model)所用[训练](#term-training)资料覆盖到哪个时期的说明。即使是更早的事，资料也可能有遗漏。 |
+| 小白类比 | 去年编好的指南可能没写今年搬迁的车站。要回答新地址，可以另查一份近期的公告。 |
+| 难度 | ⭐⭐☆☆☆ |
+| 首次讲解 | [第十三章](../docs/04-information/04-02-retrieval.md#knowledge-cutoff) |
+| 相关词 | [预训练](#term-pretraining)、[检索](#term-retrieval) |
 
 <a id="letter-l"></a>
 ## L
@@ -1146,6 +1208,21 @@
 | 相关词 | [模型](#term-model) |
 
 
+<a id="term-memory-feature"></a>
+### Memory Feature
+
+| 项目 | 内容 |
+|---|---|
+| 全称 | Memory Feature |
+| 中文 | 记忆功能 |
+| 读音 | /ˈmɛməri ˈfitʃɚ/，近似“梅默里·菲彻”。 |
+| 别名 | 产品记忆 |
+| 一句话 | 产品保存或选取与使用者有关的信息，供以后对话取用的功能。哪些内容会保存、什么时候调出，取决于产品和设置。 |
+| 小白类比 | 换了一场对话，助手仍按你偏好的公制单位写菜谱。服务可能为这次请求附上了先前保存的一条偏好。 |
+| 难度 | ⭐⭐☆☆☆ |
+| 首次讲解 | [第十四章](../docs/04-information/04-03-memory.md#memory-feature) |
+| 相关词 | [上下文](#term-context)、[微调](#term-fine-tuning) |
+
 <a id="letter-n"></a>
 ## N
 
@@ -1392,6 +1469,21 @@
 | 相关词 | [语言模型](#term-language-model) |
 
 
+<a id="term-prompt-injection"></a>
+### Prompt Injection
+
+| 项目 | 内容 |
+|---|---|
+| 全称 | Prompt Injection |
+| 中文 | 提示词注入 |
+| 读音 | /prɑmpt ɪnˈdʒɛkʃən/，近似“普朗普特·因杰克申”。 |
+| 别名 | 提示注入 |
+| 一句话 | 不受信任的文字试图左右[模型](#term-model)执行的任务。这样的文字也可能来自被读取的文档或网页，使助手把资料里的内容错当成应当遵循的指令。 |
+| 小白类比 | 审阅租约时，附件中的文字可能想改变审阅要求。应用应把附件当作待分析的材料，并由程序检查任何外部操作的权限。 |
+| 难度 | ⭐⭐⭐☆☆ |
+| 首次讲解 | [第十五章](../docs/04-information/04-04-tools.md#prompt-injection) |
+| 相关词 | [系统提示词](#term-system-prompt)、[宿主程序](#term-host-program) |
+
 <a id="letter-q"></a>
 ## Q
 
@@ -1526,6 +1618,7 @@
 | 一句话 | 先找与问题相关的资料，再把资料连同问题交给生成[模型](#term-model)作答。 |
 | 小白类比 | 像开卷查馆规，先翻到退款那一页，再照着条文回信。 |
 | 难度 | ⭐⭐☆☆☆ |
+| 首次讲解 | [第十三章](../docs/04-information/04-02-retrieval.md#rag) |
 | 相关词 | [语言模型](#term-language-model) |
 
 
@@ -1556,6 +1649,7 @@
 | 一句话 | 从资料集合中找出可能与当前问题有关的条目。 |
 | 小白类比 | 像在档案架上抽出几份候选馆规，再逐份读。 |
 | 难度 | ⭐⭐☆☆☆ |
+| 首次讲解 | [第十三章](../docs/04-information/04-02-retrieval.md#retrieval) |
 | 相关词 | [数据集](#term-dataset) |
 
 
@@ -1829,9 +1923,10 @@
 | 中文 | 工具调用 |
 | 读音 | /tuːl ˈkɔːlɪŋ/，近似“图尔 科林”。 |
 | 别名 | 工具调用、函数调用、Function calling |
-| 一句话 | [模型](#term-model)给出要使用的外部功能和所需输入；宿主程序验证并执行后才取得实际结果。 |
+| 一句话 | [模型](#term-model)给出要使用的外部功能和所需输入；[宿主程序](#term-host-program)验证并执行后才取得实际结果。 |
 | 小白类比 | 像先填好查场地的表单，还得有人把表送到日历窗口办理。 |
 | 难度 | ⭐⭐☆☆☆ |
+| 首次讲解 | [第十五章](../docs/04-information/04-04-tools.md#tool-calling) |
 | 相关词 | [应用程序编程接口](#term-api) |
 
 
@@ -2054,8 +2149,8 @@
 - **数学工具**　[概率](#term-probability)　[概率分布](#term-probability-distribution)　[条件概率](#term-conditional-probability)　[导数](#term-derivative)　[偏导数](#term-partial-derivative)　[矩阵](#term-matrix)　[矩阵乘法](#term-matrix-multiplication)　[向量](#term-vector)　[欧氏距离](#term-euclidean-distance)
 - **分类结果**　[准确率](#term-accuracy)　[精确率](#term-precision)　[召回率](#term-recall)
 - **学习方式**　[监督学习](#term-supervised-learning)　[无监督学习](#term-unsupervised-learning)　[自监督学习](#term-self-supervised-learning)　[强化学习](#term-reinforcement-learning)
-- **语言**　[大模型](#term-large-model)　[语言模型](#term-language-model)　[词元](#term-token)　[词表](#term-vocabulary)　[字节对编码](#term-byte-pair-encoding)　[分词器](#term-tokenizer)　[嵌入](#term-embedding)　[注意力](#term-attention)　[Transformer 架构](#term-transformer)　[上下文窗口](#term-context-window)　[预训练](#term-pretraining)　[基础模型](#term-base-model)　[规模定律](#term-scaling-laws)　[涌现](#term-emergence)　[微调](#term-fine-tuning)　[指令微调](#term-instruction-tuning)　[解码](#term-decoding)　[文本生成](#term-generation)　[采样](#term-sampling)　[温度](#term-temperature)
-- **应用**　[提示词](#term-prompt)　[系统提示词](#term-system-prompt)　[应用程序编程接口](#term-api)　[检索增强生成](#term-rag)　[切块](#term-chunking)　[检索](#term-retrieval)　[向量数据库](#term-vector-database)　[重排](#term-reranking)　[幻觉](#term-hallucination)　[工具调用](#term-tool-calling)　[智能体](#term-agent)　[工作流](#term-workflow)　[评测集](#term-evaluation-set)
+- **语言**　[大模型](#term-large-model)　[语言模型](#term-language-model)　[词元](#term-token)　[词表](#term-vocabulary)　[字节对编码](#term-byte-pair-encoding)　[分词器](#term-tokenizer)　[嵌入](#term-embedding)　[注意力](#term-attention)　[Transformer 架构](#term-transformer)　[上下文窗口](#term-context-window)　[上下文](#term-context)　[记忆功能](#term-memory-feature)　[预训练](#term-pretraining)　[知识截止](#term-knowledge-cutoff)　[基础模型](#term-base-model)　[规模定律](#term-scaling-laws)　[涌现](#term-emergence)　[微调](#term-fine-tuning)　[指令微调](#term-instruction-tuning)　[解码](#term-decoding)　[文本生成](#term-generation)　[采样](#term-sampling)　[温度](#term-temperature)
+- **应用**　[提示词](#term-prompt)　[系统提示词](#term-system-prompt)　[提示词注入](#term-prompt-injection)　[应用程序编程接口](#term-api)　[检索增强生成](#term-rag)　[切块](#term-chunking)　[检索](#term-retrieval)　[引用](#term-citation)　[向量数据库](#term-vector-database)　[重排](#term-reranking)　[幻觉](#term-hallucination)　[工具调用](#term-tool-calling)　[宿主程序](#term-host-program)　[智能体](#term-agent)　[工作流](#term-workflow)　[评测集](#term-evaluation-set)
 - **行业用语**　[模型卡](#term-model-card)　[大语言模型](#term-llm)　[参数量](#term-parameter-count)　[开放权重](#term-open-weights)　[开源人工智能](#term-open-source-ai)　[多模态](#term-multimodal)　[混合专家模型](#term-moe)　[量化](#term-quantization)　[图形处理器](#term-gpu)　[延迟](#term-latency)　[吞吐量](#term-throughput)　[基准测试](#term-benchmark)　[部署](#term-deployment)　[对齐](#term-alignment)　[奖励模型](#term-reward-model)　[基于人类反馈的强化学习](#term-rlhf)　[谄媚](#term-sycophancy)
 
 ## 延伸阅读
