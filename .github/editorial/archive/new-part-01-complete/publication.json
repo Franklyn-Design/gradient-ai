@@ -1,0 +1,24 @@
+{
+  "files": {
+    "README.md": "68731cf1da04af8f1ee0d279672cf7c2c8bbfb4b60c7c974defdac65021fd657",
+    "appendix/glossary.md": "505e255e73c7cd304da82b3939fbf497065fee2d4c17873dc41e151c5024d74c",
+    "assets/experiments/LICENSE": "832dd9e00a68dd83b3c3fb9f5588dad7dcf337a0db50f7d9483f310cd292e92e",
+    "assets/experiments/NOTICE.txt": "61588cc03c1213b67d8c03d9e3d000c298570558524f3520e6f64b082d4bd690",
+    "assets/experiments/sampling-labels.json": "ff0b8e94a3da4a315a0342b41f9ec41090c2f12626d5e5625e577e13b08ca5e0",
+    "docs/01-continuations/01-01-next-piece.md": "118fba2e86c84fba6fb6201abb44033c3ea0006009f9c8dadd3521ada1a56b9b",
+    "docs/01-continuations/01-02-sampling.md": "db3677c79afaec10873dca1da769d22ab9bd0868e74324148fc63a13f70da97d",
+    "docs/01-continuations/01-03-tokens.md": "6fea6eeb0c60fef0f02bbf419cc5207ee0d779f55812ead4846955c71976717d",
+    "docs/01-continuations/01-04-hallucinations.md": "9a65b59586289d6cfebf0cb4b802a7204d268fbc90900aee3c869bca1333fb46",
+    "docs/01-continuations/sampling.f32": "1b9c8ba6bbfa6719c78deb310f9286e91371b4c9b2bb4a0602933675349897d2",
+    "docs/opening/preface.md": "fe4f965792cda57ff09208df3980c264dba5e143a2084fc066cc867dbd32a796",
+    "en/README.md": "f2b04364d88b47e44704e6acb7b9cb00d6c45df6be141766522c909b982d5d03",
+    "en/appendix/glossary.md": "73c45659f0f38b998d3f403d3039b4dccf5d80157a95c74b898aa72042fc8a11",
+    "en/docs/01-continuations/01-01-next-piece.md": "4ebc620b9ddbdc2773626071210dbf5129a2a0f9c6fd019ae2b75382d503cd3d",
+    "en/docs/01-continuations/01-02-sampling.md": "4b771b1256f11300f487a2114ae0ea2c9ed2f18fcb6ea3a3f95cf1a0169ba100",
+    "en/docs/01-continuations/01-03-tokens.md": "65062cfef2b0dec74a9c9b15aa3724a30c577562fa547ac9a90cbebcc9955909",
+    "en/docs/01-continuations/01-04-hallucinations.md": "2b79546a699e44afea1c0dab20225c262fc2a63053d0d553eab079c859d0829e",
+    "en/docs/01-continuations/sampling.f32": "437111f4d0bc3e71b404b5513c9e8206bb86ed529d05d1fdd80cee52f3685d03",
+    "en/docs/opening/preface.md": "69307a5946494d80e8f3502f0ac96a46a6470fb413d25c0538aba74aadf1cadd"
+  },
+  "version": "8e1a8de50074d831091ccffdd260a858673caf22e4e397f0eedc0f354233cda4"
+}
