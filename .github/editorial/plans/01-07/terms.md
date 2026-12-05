@@ -1,1 +1,0 @@
-已讲：AI term-ai、模型 term-model、语言模型 term-language-model、开放权重 term-open-weights、模型卡 term-model-card。组织和产品为一般用语，以读书会和读者使用的聊天窗口就地说明。“开源 AI”需区分具体开放的对象和定义；若作为本章正式术语，以 term-open-source-ai 新增完整双语词条、读音、别名、前置与边界。企业名和产品名按引用日期保留原拼写。

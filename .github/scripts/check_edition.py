@@ -28,7 +28,8 @@ def validate(base, head, describe):
     def read(path):
         return git("show", prefix + str(path))
 
-    files = {name: sha(read(name)) for name in public}
+    deleted = set(git("diff", "--diff-filter=D", "--no-renames", "--name-only", "-z", *revision).decode().split("\0"))
+    files = {name: None if name in deleted else sha(read(name)) for name in public}
     version = sha(json.dumps(files, ensure_ascii=False, sort_keys=True).encode())
     if describe:
         print(json.dumps({"files": files, "version": version}, ensure_ascii=False, indent=2))

@@ -26,7 +26,9 @@ def refresh(text):
 
     text = CHAPTER.sub(add_count, text)
     if not counts:
-        raise ValueError("目录中没有正文章节")
+        if any(Path("docs").glob("[0-9][0-9]-*/*.md")):
+            raise ValueError("目录中没有正文章节")
+        return text
     parts = len(re.findall(r"^## 第[^　 ]+部[　 ]", text, re.M))
     words = sum(counts) / 10000
     text, matches = re.subn(r"^\*\*本版篇幅\*\*.*$",

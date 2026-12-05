@@ -1,0 +1,6 @@
+{
+  "agent": "/root/reset_reader",
+  "decision": "pass",
+  "version": "1d78b15662105eedfd6d68c230c236ff610ac277ed6fc862b6776e47d6cc821d",
+  "report": "Reader verdict — PASS\nReviewed edition 1d78b15662105eedfd6d68c230c236ff610ac277ed6fc862b6776e47d6cc821d, independently obtained with python3 .github/scripts/check_edition.py --describe.\n\nI could open the correct glossary and switch languages from all four staged repository landing pages. Each glossary links back to its own language’s homepage. I checked all 686 local links on these six pages, including the alphabet index, topic navigation and related terms. Every local destination and referenced anchor resolved.\n\nBoth staged editions retain all 118 published term anchors in their original order. I compared every glossary table row to HEAD. Only the 118 chapter-reference rows per language were removed. The staged tree contains none of the 37 former chapter and guide files per language or their tables of contents. Unpublished glossary anchors from both previous draft glossaries are present in the retained editorial draft for each language. I reviewed the repository edition; live deployment was outside the review.\n"
+}

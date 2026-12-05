@@ -1,1 +1,0 @@
-已讲：过拟合 term-overfitting、训练集 term-training-set、测试集 term-test-set、泛化 term-generalization、模型 term-model。新增欠拟合（Underfitting，term-underfitting）、验证集（Validation Set，term-validation-set），须配读音、别名、关联词及明确首次讲解锚点。术语先由三叠卡的不同用途解释。

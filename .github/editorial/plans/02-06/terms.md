@@ -1,1 +1,0 @@
-新增或按词典核验：监督学习（Supervised Learning，term-supervised-learning）、无监督学习（Unsupervised Learning，term-unsupervised-learning）、自监督学习（Self-Supervised Learning，term-self-supervised-learning）、强化学习（Reinforcement Learning，term-reinforcement-learning）。已讲：样本 term-example、标签 term-label、训练 term-training、预训练 term-pretraining。奖励信号先用白话说明，再按实际正文决定是否独立建词条。说明自监督从资料生成训练目标，在有些分类中归入广义无监督的方法。
