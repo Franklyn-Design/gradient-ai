@@ -16,9 +16,9 @@ class QuietFiles(SimpleHTTPRequestHandler):
 def check_reader(browser, base, locale, width):
     page = browser.new_page(viewport={"width": width, "height": 800})
     try:
-        first = "01-01-learning.md"
-        second = "01-02-history.md"
-        page.goto(f"{base}/{locale}/?read=docs/01-basics/{first}")
+        page.goto(f"{base}/{locale}/?read=docs/01-basics/01-01-learning.md")
+        expect(page).to_have_url(f"{base}/{locale}/")
+        expect(page.locator("#start")).to_be_visible()
         audio = page.locator("#music-audio")
         toggle = page.locator("#music-toggle")
         expect(toggle).to_be_visible()
@@ -34,27 +34,19 @@ def check_reader(browser, base, locale, width):
           return a.currentTime;
         }""")
 
-        def expect_chapter(file):
-            expect(page.locator("#article h1")).to_be_visible()
-            expect(page.locator('#shelf .current')).to_have_attribute("href", f"?read=docs%2F01-basics%2F{file}")
-            assert file in page.locator("#edition-switch").get_attribute("href")
-
-        page.locator(f'#article a[href*="{second}"]').last.click()
-        expect_chapter(second)
+        page.locator("#start").click()
+        expect(page.locator(".term-sound").first).to_be_visible()
         page.go_back()
-        expect_chapter(first)
+        expect(page.locator("#start")).to_be_visible()
         page.go_forward()
-        expect_chapter(second)
+        expect(page.locator(".term-sound").first).to_be_visible()
         assert audio.evaluate("a => a === originalPlayer && !a.paused && interruptions.length === 0")
         assert audio.evaluate("a => a.currentTime") > start
 
         toggle.click()
         paused_at = audio.evaluate("a => a.currentTime")
-        shelf = page.locator("#shelf")
-        if not shelf.evaluate("s => s.open"):
-            shelf.locator(":scope > summary").click()
-        page.locator(f'#shelf a[href*="{first}"]').click()
-        expect_chapter(first)
+        page.locator("header .brand").click()
+        expect(page.locator("#hero")).to_be_visible()
         assert audio.evaluate("a => a === originalPlayer && a.paused")
         assert audio.evaluate("a => a.currentTime") == paused_at
         toggle.click()
@@ -103,12 +95,11 @@ def check_glossary(browser, base, root):
         page.locator("#edition-switch").click()
         expect(page.get_by_role("button", name="Hear Prompt")).to_be_visible()
         expect(page.locator("#reading-size")).to_have_value("26")
-        page.locator('header a[href="./#contents"]').click()
-        expect(page.locator(".part").first).to_be_visible()
+        page.locator("header .brand").click()
+        expect(page.locator("#start")).to_be_visible()
         expect(page.locator(".term-sound")).to_have_count(0)
         page.locator("#start").click()
-        expect(page.locator("#article h1")).to_be_visible()
-        expect(page.locator(".term-sound")).to_have_count(0)
+        expect(page.locator(".term-sound")).to_have_count(count)
         page.go_back()
         page.go_back()
         expect(page.get_by_role("button", name="Hear Prompt")).to_be_visible()
