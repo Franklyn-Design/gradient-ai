@@ -1,5 +1,8 @@
 // Mandarin memory aids for the Chinese glossary, keyed by the original pronunciation hint.
 const hints = {
+  "拜特·佩尔·因科丁": "bài tè · pèi ěr · yīn kē dīng",
+  "萨姆普灵": "sà mǔ pǔ líng",
+  "沃凯比尤莱里": "wò kǎi bǐ yóu lái lǐ",
   "阿克蒂韦申·芬克申": "ā kè dì wéi shēn · fēn kè shēn",
   "阿蒂菲舍尔·纽朗": "ā dì fēi shè ěr · niǔ lǎng",
   "奥特马蒂克·迪弗伦希埃申": "ào tè mǎ dì kè · dí fú lún xī āi shēn",
@@ -114,7 +117,7 @@ const hints = {
 
 // These letter names also occur alongside the full pronunciation in mixed entries.
 const letterNames = {
-  A: "ēi", C: "xī", D: "dī", E: "yī", G: "jī", I: "ài", L: "ài ěr",
+  A: "ēi", B: "bī", C: "xī", D: "dī", E: "yī", G: "jī", I: "ài", L: "ài ěr",
   M: "ài mǔ", N: "ēn", O: "ōu", P: "pī", R: "ā ěr", S: "ài sī", T: "tī", U: "yōu"
 };
 

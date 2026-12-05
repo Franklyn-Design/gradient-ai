@@ -201,6 +201,21 @@ Browse by initial letter, or search for an English or Chinese name. Capital lett
 | Related terms | [Evaluation Set](#term-evaluation-set) |
 
 
+<a id="term-byte-pair-encoding"></a>
+### Byte-Pair Encoding
+
+| Field | Details |
+|---|---|
+| Full name | Byte-Pair Encoding |
+| Chinese term | 字节对编码 |
+| Pronunciation | /baɪt pɛr ɪnˈkoʊdɪŋ/ (byte pair in-KOH-ding). Say the initials B, P, E separately. |
+| Also called | BPE, Byte Pair Encoding |
+| In plain language | A way to build a [vocabulary](#term-vocabulary). Starting with small pieces, it repeatedly merges a pair of neighboring pieces that occurs most often in its text and records the order of the merges. |
+| An everyday example | Suppose “s” followed by “h” is the most common pair on a set of word cards. Tape each such pair together as “sh”, then count which pieces occur side by side most often now. |
+| Difficulty | ⭐⭐⭐☆☆ |
+| First explained | [Chapter 3](../docs/01-continuations/01-03-tokens.md#byte-pair-encoding) |
+| Related terms | [Token](#term-token) · [Vocabulary](#term-vocabulary) |
+
 <a id="letter-c"></a>
 ## C
 
@@ -700,6 +715,7 @@ Browse by initial letter, or search for an English or Chinese name. Capital lett
 | In plain language | Plausible-sounding content in an answer that conflicts with the facts or supplied material, or lacks evidence. |
 | An everyday example | A reply confidently gives the number of days allowed for a refund, but no clause in the policy supports that number. |
 | Difficulty | ⭐⭐☆☆☆ |
+| First explained | [Chapter 4](../docs/01-continuations/01-04-hallucinations.md#hallucination) |
 | Related terms | [Language Model](#term-language-model) |
 
 
@@ -1452,6 +1468,21 @@ Browse by initial letter, or search for an English or Chinese name. Capital lett
 <a id="letter-s"></a>
 ## S
 
+<a id="term-sampling"></a>
+### Sampling
+
+| Field | Details |
+|---|---|
+| Full name | Sampling |
+| Chinese term | 采样 |
+| Pronunciation | /ˈsæmplɪŋ/ (SAM-pling). |
+| Also called | Sampling |
+| In plain language | Draw the next item at random according to the current [probability distribution](#term-probability-distribution). A candidate with a larger share is more likely to be drawn. |
+| An everyday example | Put three slips marked “pen” and one marked “book” into a bag. On a blind draw, “pen” has three chances in four. |
+| Difficulty | ⭐⭐☆☆☆ |
+| First explained | [Chapter 2](../docs/01-continuations/01-02-sampling.md#sampling) |
+| Related terms | [Probability Distribution](#term-probability-distribution) · [Temperature](#term-temperature) |
+
 <a id="term-softmax"></a>
 ### Softmax
 
@@ -1550,9 +1581,10 @@ Browse by initial letter, or search for an English or Chinese name. Capital lett
 | Chinese term | 温度 |
 | Pronunciation | /ˈtemprətʃɚ/ (approximately “TEM-pruh-chur”). |
 | Also called | Temperature |
-| In plain language | A setting that controls how concentrated the [probability](#term-probability) is among candidates during sampling. Raising it usually gives low-[probability](#term-probability) candidates more of a chance. |
+| In plain language | A setting that controls how concentrated the [probability](#term-probability) is among candidates during [sampling](#term-sampling). Raising it usually gives low-[probability](#term-probability) candidates more of a chance. |
 | An everyday example | Imagine changing a raffle so that the few favorites and the long shots have more similar chances of being drawn. |
 | Difficulty | ⭐⭐☆☆☆ |
+| First explained | [Chapter 2](../docs/01-continuations/01-02-sampling.md#temperature) |
 | Related terms | [Decoding](#term-decoding) |
 
 
@@ -1598,6 +1630,7 @@ Browse by initial letter, or search for an English or Chinese name. Capital lett
 | In plain language | A discrete unit that a [model](#term-model) uses to process text. It can be a word, part of a word, a symbol, or another fragment. |
 | An everyday example | Imagine cutting a Chinese letter into slips. The cuts don’t have to put exactly one Chinese character on each slip. |
 | Difficulty | ⭐⭐☆☆☆ |
+| First explained | [Chapter 3](../docs/01-continuations/01-03-tokens.md#tokens-and-vocabulary) |
 | Related terms | [Language Model](#term-language-model) |
 
 
@@ -1613,6 +1646,7 @@ Browse by initial letter, or search for an English or Chinese name. Capital lett
 | In plain language | A tool that encodes text as [token](#term-token) IDs using a particular set of rules. It can usually decode the IDs back to text as well. |
 | An everyday example | A fixed cutting die divides paper into pieces that are then numbered. Changing the die changes the cuts. |
 | Difficulty | ⭐⭐☆☆☆ |
+| First explained | [Chapter 3](../docs/01-continuations/01-03-tokens.md#tokenizer) |
 | Related terms | [Token](#term-token) |
 
 
@@ -1782,6 +1816,21 @@ Browse by initial letter, or search for an English or Chinese name. Capital lett
 | Related terms | [Embedding](#term-embedding) |
 
 
+<a id="term-vocabulary"></a>
+### Vocabulary
+
+| Field | Details |
+|---|---|
+| Full name | Vocabulary |
+| Chinese term | 词表 |
+| Pronunciation | /voʊˈkæbjəˌleri/ (voh-KAB-yuh-lair-ee). |
+| Also called | Vocabulary |
+| In plain language | A list that pairs each [token](#term-token) with its own numeric ID. Within that list, a given ID always refers to the same entry. |
+| An everyday example | Suppose a booklet assigns 17 to “day” and 42 to “light”. With that book, you can turn the sequence 17, 42 back into “daylight”. |
+| Difficulty | ⭐⭐☆☆☆ |
+| First explained | [Chapter 3](../docs/01-continuations/01-03-tokens.md#tokens-and-vocabulary) |
+| Related terms | [Token](#term-token) · [Tokenizer](#term-tokenizer) |
+
 <a id="letter-w"></a>
 ## W
 
@@ -1832,7 +1881,7 @@ Find a familiar Chinese name under the topic that fits your question.
 - **Mathematical tools** [Probability (概率)](#term-probability) · [Probability Distribution (概率分布)](#term-probability-distribution) · [Conditional Probability (条件概率)](#term-conditional-probability) · [Derivative (导数)](#term-derivative) · [Partial Derivative (偏导数)](#term-partial-derivative) · [Matrix (矩阵)](#term-matrix) · [Matrix Multiplication (矩阵乘法)](#term-matrix-multiplication) · [Vector (向量)](#term-vector) · [Euclidean Distance (欧氏距离)](#term-euclidean-distance)
 - **Classification results** [Accuracy (准确率)](#term-accuracy) · [Precision (精确率)](#term-precision) · [Recall (召回率)](#term-recall)
 - **Ways to learn** [Supervised Learning (监督学习)](#term-supervised-learning) · [Unsupervised Learning (无监督学习)](#term-unsupervised-learning) · [Self-Supervised Learning (自监督学习)](#term-self-supervised-learning) · [Reinforcement Learning (强化学习)](#term-reinforcement-learning)
-- **Language** [Large Model (大模型)](#term-large-model) · [Language Model (语言模型)](#term-language-model) · [Token (词元)](#term-token) · [Tokenizer (分词器)](#term-tokenizer) · [Embedding (嵌入)](#term-embedding) · [Attention (注意力)](#term-attention) · [Transformer (Transformer 架构)](#term-transformer) · [Context Window (上下文窗口)](#term-context-window) · [Pretraining (预训练)](#term-pretraining) · [Fine-tuning (微调)](#term-fine-tuning) · [Decoding (解码)](#term-decoding) · [Temperature (温度)](#term-temperature)
+- **Language** [Large Model (大模型)](#term-large-model) · [Language Model (语言模型)](#term-language-model) · [Token (词元)](#term-token) · [Vocabulary (词表)](#term-vocabulary) · [Byte-Pair Encoding (字节对编码)](#term-byte-pair-encoding) · [Tokenizer (分词器)](#term-tokenizer) · [Embedding (嵌入)](#term-embedding) · [Attention (注意力)](#term-attention) · [Transformer (Transformer 架构)](#term-transformer) · [Context Window (上下文窗口)](#term-context-window) · [Pretraining (预训练)](#term-pretraining) · [Fine-tuning (微调)](#term-fine-tuning) · [Decoding (解码)](#term-decoding) · [Generation (文本生成)](#term-generation) · [Sampling (采样)](#term-sampling) · [Temperature (温度)](#term-temperature)
 - **Applications** [Prompt (提示词)](#term-prompt) · [API (应用程序编程接口)](#term-api) · [RAG (检索增强生成)](#term-rag) · [Chunking (切块)](#term-chunking) · [Retrieval (检索)](#term-retrieval) · [Vector Database (向量数据库)](#term-vector-database) · [Reranking (重排)](#term-reranking) · [Hallucination (幻觉)](#term-hallucination) · [Tool Calling (工具调用)](#term-tool-calling) · [Agent (智能体)](#term-agent) · [Workflow (工作流)](#term-workflow) · [Evaluation Set (评测集)](#term-evaluation-set)
 - **Industry terms** [Model Card (模型卡)](#term-model-card) · [LLM (大语言模型)](#term-llm) · [Parameter Count (参数量)](#term-parameter-count) · [Open Weights (开放权重)](#term-open-weights) · [Open Source AI (开源人工智能)](#term-open-source-ai) · [Multimodal (多模态)](#term-multimodal) · [MoE (混合专家模型)](#term-moe) · [Quantization (量化)](#term-quantization) · [GPU (图形处理器)](#term-gpu) · [Latency (延迟)](#term-latency) · [Throughput (吞吐量)](#term-throughput) · [Benchmark (基准测试)](#term-benchmark) · [Deployment (部署)](#term-deployment) · [Alignment (对齐)](#term-alignment)
 

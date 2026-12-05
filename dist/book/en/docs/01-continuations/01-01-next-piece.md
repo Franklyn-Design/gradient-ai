@@ -20,13 +20,13 @@ Let's give those same openings to a small [model](../../appendix/glossary.md#ter
 
 Measured on 5 December 2026 with Qwen2.5-0.5B (base [model](../../appendix/glossary.md#term-model), INT8 ONNX export, no chat template). Each percentage covers a single next [token](../../appendix/glossary.md#term-token), rounded to two decimals. ␠ marks a space.
 
-The [model](../../appendix/glossary.md#term-model) gave “be” over 95% here. A familiar quotation made one continuation stand out. Now look at dinner. If you wrote “a sandwich,” the [model](../../appendix/glossary.md#term-model) hasn't even reached *sandwich* yet. Its first choice is just “ a,” including the space before the letter. In the meeting [example](../../appendix/glossary.md#term-example), the most likely next piece is a space all by itself. You've probably never answered the question “What time?” with a space. The [model](../../appendix/glossary.md#term-model) is answering a smaller question than you were.
+The [model](../../appendix/glossary.md#term-model) gave “be” over 95% here. A familiar quotation made one continuation stand out. Now look at dinner. If you wrote “a sandwich,” the [model](../../appendix/glossary.md#term-model) hasn't even reached *sandwich* yet. Its first choice is just “ a,” including the space before the letter. In the meeting sentence, the most likely next piece is a space all by itself. You've probably never answered the question “What time?” with a space. The [model](../../appendix/glossary.md#term-model) is answering a smaller question than you were.
 
 The Chinese edition repeats the experiment with a familiar line by Li Bai. A reader who knows the poem can supply the character for *frost*. The [model](../../appendix/glossary.md#term-model)’s top three next pieces for that [prompt](../../appendix/glossary.md#term-prompt) were all different from that character. A strong prediction can line up with a correct answer, as it did for Shakespeare, but predictions do not settle what the poet wrote. Telling the [model](../../appendix/glossary.md#term-model) to recite the poem or giving it the title would be a different experiment.
 
 How can a machine take part at all? The program inside a chat assistant that learns patterns in text and uses them to score possible continuations is a **[language model](../../appendix/glossary.md#term-language-model)**. A product can also look things up. The table alone tells us nothing about whether the product searched a web page.
 
-Think of the complete list of possible next pieces, each with its share of the total. Together they get 100%. The name for that arrangement is a **[probability distribution](../../appendix/glossary.md#term-probability-distribution)**. In the dinner [example](../../appendix/glossary.md#term-example) the three leaders each get about eleven percent. Most of the total is still spread among pieces you can’t see in the table. In the quotation, almost all of it goes to one. Those are different shapes a distribution can have.
+Think of the complete list of possible next pieces, each with its share of the total. Together they get 100%. The name for that arrangement is a **[probability distribution](../../appendix/glossary.md#term-probability-distribution)**. In the dinner sentence the three leaders each get about eleven percent. Most of the total is still spread among pieces you can’t see in the table. In the quotation, almost all of it goes to one. Those are different shapes a distribution can have.
 
 We’ll sometimes say “word” to keep the description readable. The actual unit, a **[token](../../appendix/glossary.md#term-token)**, can be a word, part of a word, punctuation or even a space. And a high percentage is about which piece of text comes next. If you ask when your landlord must return a deposit, the date still needs checking against the lease.
 
@@ -34,7 +34,7 @@ We’ll sometimes say “word” to keep the description readable. The actual un
 
 Completing a quotation is one thing. Ask a chat assistant what to look for in a rental agreement and it may give you several well-organized paragraphs. How does a program that only scores the next piece get from a blank to a page?
 
-Slow it down. On paper, suppose you continue “I'm hungry and I'd like to eat” with “noodles.” This is a made-up [example](../../appendix/glossary.md#term-example) so that we can pick our own route. Write the word down at the end of the opening. That small movement of your pen is the important part. The next question is now “What fits after *I'd like to eat noodles*?”
+Slow it down. On paper, suppose you continue “I'm hungry and I'd like to eat” with “noodles.” This is a made-up continuation so that we can pick our own route. Write the word down at the end of the opening. That small movement of your pen is the important part. The next question is now “What fits after *I'd like to eat noodles*?”
 
 You could write “with,” then “ginger.” Or you could put a period after “noodles” and start asking where to buy them. Now go back to the original opening and try “hot pot.” You might find yourself talking about broth or asking a friend to join you. Both routes might eventually contain the word “with.” The histories leading up to that word will still be different.
 
@@ -83,3 +83,5 @@ The useful thing to take away is something you can test with the buttons: every 
 - [Verifying several proposed pieces at once](https://proceedings.mlr.press/v202/leviathan23a.html)
 - [How position affects use of long inputs](https://aclanthology.org/2024.tacl-1.9/)
 - [Planning in Poems (Claude 3.5 Haiku)](https://transformer-circuits.pub/2025/attribution-graphs/biology.html)
+
+[Contents](../../README.md) · [Glossary](../../appendix/glossary.md) · [← Previous](../opening/preface.md) · [Next →](01-02-sampling.md)

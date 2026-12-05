@@ -67,6 +67,8 @@ def check_chapter(browser, base, locale):
     try:
         page.goto(f"{base}/{locale}/")
         page.locator("#start").click()
+        expect(page.locator("#article h1")).to_contain_text("Preface" if locale == "en" else "前言")
+        page.locator(".chapter-end [rel=next]").click()
         expect(page.locator("#article h1")).to_contain_text("Chapter 1" if locale == "en" else "第 1 章")
         panel = page.locator(".chapter-lab")
         choices = panel.locator(".lab-options button")
