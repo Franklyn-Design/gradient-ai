@@ -8,4 +8,3 @@
 - **承接**：从"续写练习题"到"回答问题"，中间缺了一步训练，就是下一章。
 - **本章术语**：预训练、基础模型、规模定律、涌现（标注"有争议"）
 - **待查证**：基础模型演示应使用公开可下载的开源基础模型生成，注明模型和日期。来源：Kaplan et al. 2020, *Scaling Laws for Neural Language Models*；Hoffmann et al. 2022, *Training Compute-Optimal Large Language Models*；涌现的正方 Wei et al. 2022, *Emergent Abilities of Large Language Models*，反方 Schaeffer et al. 2023, *Are Emergent Abilities of Large Language Models a Mirage?*；背诵原文 Carlini et al. 2021, *Extracting Training Data from Large Language Models*。偏见实验的结果因产品而异，要写成"可能看到的几种结果"。
-

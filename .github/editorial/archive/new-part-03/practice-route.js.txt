@@ -1,0 +1,7 @@
+  if (path.startsWith("docs/03-assistants/")) {
+    if (path === "docs/03-assistants/03-02-instructions.md") {
+      const {mountChatFormat} = await import("./book/assets/reading-labs/part-three.js");
+      if (article.isConnected) mountChatFormat(article, en);
+    }
+    return;
+  }

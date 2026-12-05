@@ -8,4 +8,3 @@
 - **承接**：到这里，模型已经训练完毕，参数固定。第四部要回答：它怎么处理你上传的文件、昨天的新闻，以及"记住你"这件事？
 - **本章术语**：人类反馈强化学习、奖励模型、谄媚、对齐
 - **待查证**：各家后期训练的具体方法不公开，只描述已公开的一般做法。来源：Ouyang et al. 2022；Bai et al. 2022, *Constitutional AI: Harmlessness from AI Feedback*；Sharma et al. 2023, *Towards Understanding Sycophancy in Language Models*。实验结果因产品而异。
-
