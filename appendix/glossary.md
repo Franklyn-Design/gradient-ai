@@ -506,6 +506,21 @@
 | 相关词 | [推理](#term-inference) |
 
 
+<a id="term-diffusion-model"></a>
+### Diffusion Model
+
+| 项目 | 内容 |
+|---|---|
+| 全称 | Diffusion Model |
+| 中文 | 扩散模型 |
+| 读音 | /dɪˈfjuʒən ˈmɑdəl/，近似“迪菲尤任·莫德尔”。 |
+| 别名 | 无别名 |
+| 一句话 | 一类学习逆转加噪过程的[模型](#term-model)。在本章的画图例子里，从随机噪声开始，在文字描述的引导下逐步去噪，形成图像。 |
+| 小白类比 | 在同一幅画的生成过程中，早期画面可能只见大片色块，后来的步骤才显出窗框、猫耳和毛色。 |
+| 难度 | ⭐⭐⭐☆☆ |
+| 首次讲解 | [第十七章](../docs/05-media/05-02-image-generation.md#diffusion-model) |
+| 相关词 | [图像生成](#term-image-generation)、[随机种子](#term-random-seed) |
+
 <a id="letter-e"></a>
 ## E
 
@@ -870,6 +885,21 @@
 | 首次讲解 | [第十章](../docs/03-assistants/03-02-instructions.md#instruction-tuning) |
 | 相关词 | [微调](#term-fine-tuning)、[基础模型](#term-base-model) |
 
+<a id="term-image-generation"></a>
+### Image Generation
+
+| 项目 | 内容 |
+|---|---|
+| 全称 | Image Generation |
+| 中文 | 图像生成 |
+| 读音 | /ˈɪmɪdʒ ˌdʒɛnəˈreɪʃən/，近似“伊米奇·杰讷雷申”。 |
+| 别名 | 图像合成 |
+| 一句话 | 用[模型](#term-model)产生图像的过程，可以用文字、参考图等条件引导画面。 |
+| 小白类比 | 给出“窗台上一只橘猫”，系统画出的两张图可能都满足描述，一张让猫趴着，一张让它坐着。 |
+| 难度 | ⭐⭐☆☆☆ |
+| 首次讲解 | [第十七章](../docs/05-media/05-02-image-generation.md#image-generation) |
+| 相关词 | [扩散模型](#term-diffusion-model)、[随机种子](#term-random-seed) |
+
 <a id="letter-k"></a>
 ## K
 
@@ -1205,6 +1235,7 @@
 | 一句话 | 涉及多种信息形式，例如同时处理文字和图片；具体输入和输出种类要看系统。 |
 | 小白类比 | 像值班员既读邮件，又看附件里的场地平面图。 |
 | 难度 | ⭐⭐☆☆☆ |
+| 首次讲解 | [第十六章](../docs/05-media/05-01-multimodal.md#multimodal) |
 | 相关词 | [模型](#term-model) |
 
 
@@ -1683,6 +1714,21 @@
 | 首次讲解 | [第十一章](../docs/03-assistants/03-03-feedback.md#rlhf) |
 | 相关词 | [强化学习](#term-reinforcement-learning)、[奖励模型](#term-reward-model) |
 
+<a id="term-random-seed"></a>
+### Random Seed
+
+| 项目 | 内容 |
+|---|---|
+| 全称 | Random Seed |
+| 中文 | 随机种子 |
+| 读音 | /ˈrændəm sid/，近似“兰德姆·西德”。 |
+| 别名 | 无别名 |
+| 一句话 | 用来初始化伪随机数生成器的值。固定它有助于重现同一串数字，重现整幅画还要固定[模型](#term-model)、设置和计算条件。 |
+| 小白类比 | 在同一演示里把起始编号从 7 换成 8，最初的噪点就换了一种排列，最后的猫也可能换个姿势。 |
+| 难度 | ⭐⭐☆☆☆ |
+| 首次讲解 | [第十七章](../docs/05-media/05-02-image-generation.md#random-seed) |
+| 相关词 | [扩散模型](#term-diffusion-model)、[采样](#term-sampling) |
+
 <a id="letter-s"></a>
 ## S
 
@@ -1818,6 +1864,21 @@
 | 难度 | ⭐⭐⭐☆☆ |
 | 首次讲解 | [第十一章](../docs/03-assistants/03-03-feedback.md#sycophancy) |
 | 相关词 | [对齐](#term-alignment)、[幻觉](#term-hallucination) |
+
+<a id="term-speech-recognition"></a>
+### Speech Recognition
+
+| 项目 | 内容 |
+|---|---|
+| 全称 | Speech Recognition |
+| 中文 | 语音识别 |
+| 读音 | /spitʃ ˌrɛkəɡˈnɪʃən/，近似“斯皮奇·雷克格尼申”。 |
+| 别名 | 自动语音识别、ASR、Automatic Speech Recognition |
+| 一句话 | 根据声音信号推断说了哪些话，并把它们转成文字。专名、相似发音或背景噪声都可能影响转写。 |
+| 小白类比 | 录音里说的是同事“夏青”，稿子却写成“夏清”。两个名字读音一样，核对名单才能选对字。 |
+| 难度 | ⭐⭐☆☆☆ |
+| 首次讲解 | [第十六章](../docs/05-media/05-01-multimodal.md#speech-recognition) |
+| 相关词 | [多模态](#term-multimodal)、[幻觉](#term-hallucination) |
 
 <a id="letter-t"></a>
 ## T
@@ -2151,7 +2212,7 @@
 - **学习方式**　[监督学习](#term-supervised-learning)　[无监督学习](#term-unsupervised-learning)　[自监督学习](#term-self-supervised-learning)　[强化学习](#term-reinforcement-learning)
 - **语言**　[大模型](#term-large-model)　[语言模型](#term-language-model)　[词元](#term-token)　[词表](#term-vocabulary)　[字节对编码](#term-byte-pair-encoding)　[分词器](#term-tokenizer)　[嵌入](#term-embedding)　[注意力](#term-attention)　[Transformer 架构](#term-transformer)　[上下文窗口](#term-context-window)　[上下文](#term-context)　[记忆功能](#term-memory-feature)　[预训练](#term-pretraining)　[知识截止](#term-knowledge-cutoff)　[基础模型](#term-base-model)　[规模定律](#term-scaling-laws)　[涌现](#term-emergence)　[微调](#term-fine-tuning)　[指令微调](#term-instruction-tuning)　[解码](#term-decoding)　[文本生成](#term-generation)　[采样](#term-sampling)　[温度](#term-temperature)
 - **应用**　[提示词](#term-prompt)　[系统提示词](#term-system-prompt)　[提示词注入](#term-prompt-injection)　[应用程序编程接口](#term-api)　[检索增强生成](#term-rag)　[切块](#term-chunking)　[检索](#term-retrieval)　[引用](#term-citation)　[向量数据库](#term-vector-database)　[重排](#term-reranking)　[幻觉](#term-hallucination)　[工具调用](#term-tool-calling)　[宿主程序](#term-host-program)　[智能体](#term-agent)　[工作流](#term-workflow)　[评测集](#term-evaluation-set)
-- **行业用语**　[模型卡](#term-model-card)　[大语言模型](#term-llm)　[参数量](#term-parameter-count)　[开放权重](#term-open-weights)　[开源人工智能](#term-open-source-ai)　[多模态](#term-multimodal)　[混合专家模型](#term-moe)　[量化](#term-quantization)　[图形处理器](#term-gpu)　[延迟](#term-latency)　[吞吐量](#term-throughput)　[基准测试](#term-benchmark)　[部署](#term-deployment)　[对齐](#term-alignment)　[奖励模型](#term-reward-model)　[基于人类反馈的强化学习](#term-rlhf)　[谄媚](#term-sycophancy)
+- **行业用语**　[模型卡](#term-model-card)　[大语言模型](#term-llm)　[参数量](#term-parameter-count)　[开放权重](#term-open-weights)　[开源人工智能](#term-open-source-ai)　[多模态](#term-multimodal)　[图像生成](#term-image-generation)　[扩散模型](#term-diffusion-model)　[随机种子](#term-random-seed)　[语音识别](#term-speech-recognition)　[混合专家模型](#term-moe)　[量化](#term-quantization)　[图形处理器](#term-gpu)　[延迟](#term-latency)　[吞吐量](#term-throughput)　[基准测试](#term-benchmark)　[部署](#term-deployment)　[对齐](#term-alignment)　[奖励模型](#term-reward-model)　[基于人类反馈的强化学习](#term-rlhf)　[谄媚](#term-sycophancy)
 
 ## 延伸阅读
 

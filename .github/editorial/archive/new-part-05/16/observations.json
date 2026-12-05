@@ -1,0 +1,41 @@
+[
+  {
+    "image": "dots.png",
+    "question": "How many black circles are there? Answer with a number only.",
+    "reference": "9",
+    "new_token_ids": [
+      216,
+      39,
+      49279
+    ],
+    "answer": " 7"
+  },
+  {
+    "image": "label-12.png",
+    "question": "Read the four digits. Answer with the digits only.",
+    "reference": "5728",
+    "new_token_ids": [
+      216,
+      37,
+      39,
+      34,
+      40,
+      49279
+    ],
+    "answer": " 5728"
+  },
+  {
+    "image": "label-72.png",
+    "question": "Read the four digits. Answer with the digits only.",
+    "reference": "5728",
+    "new_token_ids": [
+      216,
+      37,
+      39,
+      34,
+      40,
+      49279
+    ],
+    "answer": " 5728"
+  }
+]

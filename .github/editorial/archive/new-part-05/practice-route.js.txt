@@ -1,0 +1,7 @@
+  if (path.startsWith("docs/05-media/")) {
+    if (path === "docs/05-media/05-02-image-generation.md") {
+      const {mountDenoising} = await import("./book/assets/reading-labs/part-five.js");
+      if (article.isConnected) mountDenoising(article, en);
+    }
+    return;
+  }
