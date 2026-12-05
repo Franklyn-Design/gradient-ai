@@ -12,6 +12,7 @@ export default {
   "bias": "Bias",
   "batch": "Batch",
   "benchmark": "Benchmark",
+  "byte-pair-encoding": "Byte-Pair Encoding",
   "cross-attention": "Cross-Attention",
   "cross-correlation": "Cross-correlation",
   "cnn": "Convolutional Neural Network",
@@ -94,6 +95,7 @@ export default {
   "rag": "RAG",
   "reranking": "Reranking",
   "retrieval": "Retrieval",
+  "sampling": "Sampling",
   "softmax": "Softmax",
   "self-attention": "Self-Attention",
   "standardization": "Standardization",
@@ -116,6 +118,7 @@ export default {
   "vector": "Vector",
   "validation-set": "Validation Set",
   "vector-database": "Vector Database",
+  "vocabulary": "Vocabulary",
   "weight": "Weight",
   "workflow": "Workflow"
 };

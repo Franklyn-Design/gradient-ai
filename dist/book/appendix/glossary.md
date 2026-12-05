@@ -201,6 +201,21 @@
 | 相关词 | [评测集](#term-evaluation-set) |
 
 
+<a id="term-byte-pair-encoding"></a>
+### Byte-Pair Encoding
+
+| 项目 | 内容 |
+|---|---|
+| 全称 | Byte-Pair Encoding |
+| 中文 | 字节对编码 |
+| 读音 | /baɪt pɛr ɪnˈkoʊdɪŋ/，近似“拜特·佩尔·因科丁”。缩写逐字母读 B-P-E。 |
+| 别名 | BPE、Byte Pair Encoding |
+| 一句话 | 构建[词表](#term-vocabulary)的一种办法。它从小片段开始，反复把材料中当前出现次数最多的一对相邻片段合并成一项，记下每次合并的顺序。 |
+| 小白类比 | 假设纸条上“合”后面跟着“同”的次数最多。先把每一对这样的纸条粘成“合同”，再用粘好的纸条重新数哪一对最常挨着。 |
+| 难度 | ⭐⭐⭐☆☆ |
+| 首次讲解 | [第三章](../docs/01-continuations/01-03-tokens.md#byte-pair-encoding) |
+| 相关词 | [词元](#term-token)、[词表](#term-vocabulary) |
+
 <a id="letter-c"></a>
 ## C
 
@@ -700,6 +715,7 @@
 | 一句话 | 在回答中生成听来可信却与事实或给定材料不符、或缺乏依据的内容。 |
 | 小白类比 | 像回信里郑重写了一个退款天数，却找不到任何支持这个天数的条款。 |
 | 难度 | ⭐⭐☆☆☆ |
+| 首次讲解 | [第四章](../docs/01-continuations/01-04-hallucinations.md#hallucination) |
 | 相关词 | [语言模型](#term-language-model) |
 
 
@@ -1452,6 +1468,21 @@
 <a id="letter-s"></a>
 ## S
 
+<a id="term-sampling"></a>
+### Sampling
+
+| 项目 | 内容 |
+|---|---|
+| 全称 | Sampling |
+| 中文 | 采样 |
+| 读音 | /ˈsæmplɪŋ/，近似“萨姆普灵”。 |
+| 别名 | 采样 |
+| 一句话 | 按当前的[概率分布](#term-probability-distribution)随机选出下一项。机会大的候选更容易被选中。 |
+| 小白类比 | 袋里放三张写着“笔”的纸签和一张写着“书”的纸签。闭眼抽一张，抽到“笔”的机会是四分之三。 |
+| 难度 | ⭐⭐☆☆☆ |
+| 首次讲解 | [第二章](../docs/01-continuations/01-02-sampling.md#sampling) |
+| 相关词 | [概率分布](#term-probability-distribution)、[温度](#term-temperature) |
+
 <a id="term-softmax"></a>
 ### Softmax
 
@@ -1550,9 +1581,10 @@
 | 中文 | 温度 |
 | 读音 | /ˈtemprətʃɚ/，近似“滕普勒彻”。 |
 | 别名 | 温度 |
-| 一句话 | 采样时用来调节候选[概率](#term-probability)集中程度的数值，通常越高，低[概率](#term-probability)候选获得的机会越多。 |
+| 一句话 | [采样](#term-sampling)前用来调节候选[概率](#term-probability)集中程度的数值，通常越高，低[概率](#term-probability)候选获得的机会越多。 |
 | 小白类比 | 像把抽签盒里极受欢迎的几张签和冷门签的机会拉近一些。 |
 | 难度 | ⭐⭐☆☆☆ |
+| 首次讲解 | [第二章](../docs/01-continuations/01-02-sampling.md#temperature) |
 | 相关词 | [解码](#term-decoding) |
 
 
@@ -1598,6 +1630,7 @@
 | 一句话 | [模型](#term-model)处理文字时使用的离散单位，可能是词、词的一部分、符号或其他片段。 |
 | 小白类比 | 像把一封信拆成若干小纸片，一张未必恰好写一个汉字。 |
 | 难度 | ⭐⭐☆☆☆ |
+| 首次讲解 | [第三章](../docs/01-continuations/01-03-tokens.md#tokens-and-vocabulary) |
 | 相关词 | [语言模型](#term-language-model) |
 
 
@@ -1613,6 +1646,7 @@
 | 一句话 | 按约定把文字编码成[词元](#term-token)编号，也通常能把编号解回文字的工具。 |
 | 小白类比 | 像按一套固定刀模切纸并给纸片编号；换刀模，切法会变。 |
 | 难度 | ⭐⭐☆☆☆ |
+| 首次讲解 | [第三章](../docs/01-continuations/01-03-tokens.md#tokenizer) |
 | 相关词 | [词元](#term-token) |
 
 
@@ -1782,6 +1816,21 @@
 | 相关词 | [嵌入](#term-embedding) |
 
 
+<a id="term-vocabulary"></a>
+### Vocabulary
+
+| 项目 | 内容 |
+|---|---|
+| 全称 | Vocabulary |
+| 中文 | 词表 |
+| 读音 | /voʊˈkæbjəˌleri/，近似“沃凯比尤莱里”。 |
+| 别名 | 词表 |
+| 一句话 | 一份把[词元](#term-token)和数字编号一一对应的清单。用同一套清单，一个编号始终指向同一项。 |
+| 小白类比 | 假设一本小册子里 17 号代表“合同”，42 号代表“到期”。只要拿的是同一本册子，读到 17、42 就能拼回“合同到期”。 |
+| 难度 | ⭐⭐☆☆☆ |
+| 首次讲解 | [第三章](../docs/01-continuations/01-03-tokens.md#tokens-and-vocabulary) |
+| 相关词 | [词元](#term-token)、[分词器](#term-tokenizer) |
+
 <a id="letter-w"></a>
 ## W
 
@@ -1832,7 +1881,7 @@
 - **数学工具**　[概率](#term-probability)　[概率分布](#term-probability-distribution)　[条件概率](#term-conditional-probability)　[导数](#term-derivative)　[偏导数](#term-partial-derivative)　[矩阵](#term-matrix)　[矩阵乘法](#term-matrix-multiplication)　[向量](#term-vector)　[欧氏距离](#term-euclidean-distance)
 - **分类结果**　[准确率](#term-accuracy)　[精确率](#term-precision)　[召回率](#term-recall)
 - **学习方式**　[监督学习](#term-supervised-learning)　[无监督学习](#term-unsupervised-learning)　[自监督学习](#term-self-supervised-learning)　[强化学习](#term-reinforcement-learning)
-- **语言**　[大模型](#term-large-model)　[语言模型](#term-language-model)　[词元](#term-token)　[分词器](#term-tokenizer)　[嵌入](#term-embedding)　[注意力](#term-attention)　[Transformer 架构](#term-transformer)　[上下文窗口](#term-context-window)　[预训练](#term-pretraining)　[微调](#term-fine-tuning)　[解码](#term-decoding)　[温度](#term-temperature)
+- **语言**　[大模型](#term-large-model)　[语言模型](#term-language-model)　[词元](#term-token)　[词表](#term-vocabulary)　[字节对编码](#term-byte-pair-encoding)　[分词器](#term-tokenizer)　[嵌入](#term-embedding)　[注意力](#term-attention)　[Transformer 架构](#term-transformer)　[上下文窗口](#term-context-window)　[预训练](#term-pretraining)　[微调](#term-fine-tuning)　[解码](#term-decoding)　[文本生成](#term-generation)　[采样](#term-sampling)　[温度](#term-temperature)
 - **应用**　[提示词](#term-prompt)　[应用程序编程接口](#term-api)　[检索增强生成](#term-rag)　[切块](#term-chunking)　[检索](#term-retrieval)　[向量数据库](#term-vector-database)　[重排](#term-reranking)　[幻觉](#term-hallucination)　[工具调用](#term-tool-calling)　[智能体](#term-agent)　[工作流](#term-workflow)　[评测集](#term-evaluation-set)
 - **行业用语**　[模型卡](#term-model-card)　[大语言模型](#term-llm)　[参数量](#term-parameter-count)　[开放权重](#term-open-weights)　[开源人工智能](#term-open-source-ai)　[多模态](#term-multimodal)　[混合专家模型](#term-moe)　[量化](#term-quantization)　[图形处理器](#term-gpu)　[延迟](#term-latency)　[吞吐量](#term-throughput)　[基准测试](#term-benchmark)　[部署](#term-deployment)　[对齐](#term-alignment)
 

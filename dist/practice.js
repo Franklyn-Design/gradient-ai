@@ -147,6 +147,18 @@ export async function mountPractice(article, path) {
     const {mountContinuations} = await import("./continuations.js");
     return mountContinuations(article, en);
   }
+  if (path === "docs/01-continuations/01-02-sampling.md") {
+    const {mountSampling} = await import("./sampling.js");
+    return mountSampling(article, en);
+  }
+  if (path === "docs/01-continuations/01-03-tokens.md") {
+    const {mountTokens} = await import("./token-lab.js");
+    return mountTokens(article, en);
+  }
+  if (path === "docs/01-continuations/01-04-hallucinations.md") {
+    const {mountCitations} = await import("./citation-lab.js");
+    return mountCitations(article, en);
+  }
   if (path === "docs/00-guide/00-03-self-check.md") return mountQuiz(article, en);
   const id = path.match(/^docs\/[^/]+\/(\d\d-\d\d)-/)?.[1];
   if (!id) return;

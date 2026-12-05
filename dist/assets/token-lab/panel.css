@@ -1,0 +1,9 @@
+.token-lab label, .token-lab output { display: block; font-weight: 650; margin: .8em 0 .4em; }
+.token-lab textarea { box-sizing: border-box; display: block; width: 100%; margin-bottom: .7em; padding: .7em; border: 1px solid #9486a6; border-radius: .35em; font: inherit; color: #272130; background: white; resize: vertical; }
+.token-lab textarea:focus-visible { outline: 3px solid var(--purple); outline-offset: 2px; }
+#article .token-lab ol { display: flex; flex-wrap: wrap; gap: .3em; margin: .4em 0 1em; padding: 0; list-style: none; }
+#article .token-lab li { display: flex; flex-direction: column; align-items: flex-start; max-width: 100%; box-sizing: border-box; margin: 0; padding: .25em .5em; border-radius: .3em; border: 1px solid #c3b4d7; color: #282035; background: #ede6fa; }
+#article .token-lab li:nth-child(3n+2) { background: #dff1ea; border-color: #abccc0; }
+#article .token-lab li:nth-child(3n) { background: #faebdc; border-color: #d9c0a6; }
+#article .token-lab li code { font-size: 1em; color: inherit; background: none; overflow-wrap: anywhere; padding: 0; }
+.token-lab li small { font: .72em/1.4 monospace; color: #494153; }

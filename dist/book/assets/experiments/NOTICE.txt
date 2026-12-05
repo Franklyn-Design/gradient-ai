@@ -1,0 +1,2 @@
+sampling-labels.json contains display labels derived from the Qwen2.5-0.5B tokenizer, distributed under the Apache License, Version 2.0. Labels are individually decoded from token IDs and padded to the score vector length.
+Source snapshot: https://huggingface.co/onnx-community/Qwen2.5-0.5B/tree/bae5ceaee026f0d0592858b2bd27645a06f19c42

@@ -139,3 +139,5 @@
 - [提前猜测、成批核验的加速方法](https://proceedings.mlr.press/v202/leviathan23a.html)
 - [长文本中信息位置如何影响表现](https://aclanthology.org/2024.tacl-1.9/)
 - [押韵实验与干预结果（Claude 3.5 Haiku）](https://transformer-circuits.pub/2025/attribution-graphs/biology.html)
+
+[目录](../../README.md) · [词典](../../appendix/glossary.md) · [← 上一篇](../opening/preface.md) · [下一章 →](01-02-sampling.md)

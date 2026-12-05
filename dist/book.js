@@ -2,6 +2,7 @@
 let englishEdition = document.documentElement.lang === "en";
 const localized = (chinese, english) => englishEdition ? english : chinese;
 let bookRoot = localized("../book/", "../book/en/");
+const prefacePath = "docs/opening/preface.md";
 const repository = "Franklyn-Design/gradient-ai";
 const gitRoot = "https://github.com/" + repository;
 const readingPath = () => new URLSearchParams(location.search).get("read");
@@ -85,6 +86,7 @@ function sidebar(parts, requested) {
     if (path === requested) { a.classList.add("current"); a.setAttribute("aria-current", "page"); }
     return a;
   }
+  root.append(readingLink(localized("前言","Preface"), prefacePath));
   for (const part of parts) {
     const group = element("details");
     group.open = part.guide?.path === requested || part.rows.some(row => row.path === requested);
@@ -206,7 +208,7 @@ function mountChapterNavigation(article, previous, next) {
   const oldBottom = article.querySelector(":scope > p:last-of-type");
   // The manuscript keeps its own navigation for readers on GitHub.
   for (const row of [oldTop, oldBottom]) {
-    if (row?.matches("p") && row.querySelector(':scope > a[href="./#contents"]')) row.remove();
+    if (row?.matches("p") && row.querySelector(':scope > a[href="./"]')) row.remove();
   }
 
   function chapterLink(label, chapter, relation) {
@@ -235,7 +237,9 @@ function mountChapterNavigation(article, previous, next) {
 }
 
 async function renderChapter(article, requested, parts) {
-  const chapters = parts.flatMap(part => part.rows);
+  const preface = {path: prefacePath, number: localized("前言", "Preface"),
+    title: localized("一份租房合同引出的四个疑问", "Four questions about a lease")};
+  const chapters = [preface, ...parts.flatMap(part => part.rows)];
   const index = chapters.findIndex(chapter => chapter.path === requested);
   if (!readable(requested) || !(index >= 0 || requested.startsWith("appendix/") || requested.startsWith("docs/00-guide/") || requested.startsWith("code/"))){
     throw Error(localized("这一页不在本书目录中。","This page is outside the book."));
@@ -260,7 +264,7 @@ async function renderChapter(article, requested, parts) {
     const {mountGlossary} = await import("./glossary.js");
     if (article.isConnected) mountGlossary(article);
   }
-  if (index >= 0) {
+  if (index > 0) {
     const practice = await import("./practice.js").catch(() => null);
     if (!article.isConnected) return;
     await practice?.mountPractice(article, requested);
@@ -330,7 +334,7 @@ async function main() {
       bookRoot = edition.root;
       document.title = edition.title;
       if (!edition.parts) edition.parts = prepareEdition(edition.saved);
-      if (requested && requested !== "appendix/glossary.md" &&
+      if (requested && requested !== prefacePath && requested !== "appendix/glossary.md" &&
           !edition.parts.some(part => part.rows.some(row => row.path === requested))) {
         history.replaceState(null, "", path);
         requested = null;
