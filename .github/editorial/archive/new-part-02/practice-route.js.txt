@@ -1,0 +1,6 @@
+  const learning = /^docs\/02-learning-from-errors\/02-(0[1-4])-/.exec(path);
+  if (learning) {
+    const {mountPartTwo} = await import("./book/assets/reading-labs/part-two.js");
+    if (article.isConnected) return mountPartTwo(article, Number(learning[1]) + 4, en);
+    return;
+  }

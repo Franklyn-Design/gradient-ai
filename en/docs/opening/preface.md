@@ -23,7 +23,7 @@ A few reading notes. Percentages and everyday arithmetic will take you through t
 
 When a technical term matters, you’ll first meet a question that gives it a job to do. The [glossary](../../appendix/glossary.md) is there if you want a pronunciation, a translation or another way to picture it. You can also stay with the story and keep reading.
 
-If time is short, choose the question closest to the one on your desk. All four chapters of Part I are available.
+If time is short, choose the question closest to the one on your desk.
 
 | What would you like to find out? | Start here |
 |---|---|
@@ -31,6 +31,7 @@ If time is short, choose the question closest to the one on your desk. All four 
 | Why did the answer change when I asked again? | [Chapter 2 · Asking twice](../01-continuations/01-02-sampling.md) |
 | How can a system write well and still miscount letters? | [Chapter 3 · What a model sees](../01-continuations/01-03-tokens.md) |
 | I use an assistant at work. How do I check a source it gives me? | [Chapter 4 · Checking a confident answer](../01-continuations/01-04-hallucinations.md) |
+| How can a few adjustable numbers help classify a review? | [Chapter 5 · Learn to judge a review without writing every rule](../02-learning-from-errors/02-01-learning.md) |
 
 For now, set the lease aside. To understand why an assistant can give an answer, vary it and get it wrong, we’ll start with something much shorter than ten pages: three unfinished lines.
 
