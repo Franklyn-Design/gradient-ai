@@ -1,1 +1,0 @@
-已讲：机器学习 term-machine-learning、训练 term-training、推理 term-inference、样本 term-example、模型 term-model、泛化 term-generalization。以“用旧例挑规则、拿规则估新例”“少猜或多猜多少万元”处理本章入门段。若提到特征 term-feature 与标签 term-label，仅一句解释，详细表格留给 02-02。

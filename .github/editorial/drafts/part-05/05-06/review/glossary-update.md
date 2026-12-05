@@ -1,1 +1,0 @@
-本次补充 DPO、Reward Model、RLHF，同一组三个锚点分别使用本语正文说明，足量词条原文在 ../zh/glossary.md 和 ../en/glossary.md。DPO 词条依赖已讲的 Alignment，Reward Model 联系本章的 RLHF，RLHF 可回顾第十三章的 Reinforcement Learning。最终读者词典依名字母归组，保留第 3 章已有的 Alignment 词条。书稿、索引与网页入口的合版位置见 ../integration.md。

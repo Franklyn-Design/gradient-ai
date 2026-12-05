@@ -1,1 +1,0 @@
-新增概率（Probability，term-probability）、概率分布（Probability Distribution，term-probability-distribution）；有必要时增加条件概率（Conditional Probability）。已讲：词元 term-token、语言模型 term-language-model、解码 term-decoding。掷骰为理想化的独立重复试验，取等可能数字必须说明来源。
