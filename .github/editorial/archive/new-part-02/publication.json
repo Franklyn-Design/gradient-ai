@@ -1,0 +1,23 @@
+{
+  "files": {
+    "README.md": "e893344ba23304ff805064a4e8b3abb3e9cb52b0c06a5886a4f17df224c198e0",
+    "appendix/glossary.md": "d65fc64d4b4de53a215e3a9d1944a6a242249c175b2e17ea8a7950076eb3b19a",
+    "assets/reading-labs/part-two.js": "2dfe95801f466bf695e3b3cd0f7b711d1a8cd4422404d2e3aa95f5798aec7d4a",
+    "docs/01-continuations/01-04-hallucinations.md": "6f29a5df8068b836edae262f163bb4e6b1ad36ce9db580cad9000dfbfe9af956",
+    "docs/02-learning-from-errors/02-01-learning.md": "4f6d9b9e457978efc0b6ef90776660e8cc1fdf4dcbf3916a72416fd1d6230e94",
+    "docs/02-learning-from-errors/02-02-gradient.md": "3419adc9c7e4fc94b4009b2b7d142e90cdbcfd0a37f82b20da08c030fa4f3d70",
+    "docs/02-learning-from-errors/02-03-layers.md": "4b3591c661b2a61f721a4f0b242717db7e7a8a994e8e2397f7a20e638b608135",
+    "docs/02-learning-from-errors/02-04-attention.md": "a8d3af6e582425fd4f58ed8de189fa0a4038a0b979a4237efee743b7dbf575d8",
+    "docs/opening/preface.md": "6b941533279bf80a4eb65033e85953a6d698ba5cf83cd671df4d4c46189bb27b",
+    "en/README.md": "b1899ab6a832c9df95692cd85b1efdfc054d0fbce27c59af352cf9105dcc2054",
+    "en/appendix/glossary.md": "2ecbe6bb5e90cedd39a617c376894b2ac6b75ff1d017057158afccb339ddd521",
+    "en/assets/reading-labs/part-two.js": "70fafe1f08a9836c8ba954fca18a54f23a043d459d89b713fb27d6d505235632",
+    "en/docs/01-continuations/01-04-hallucinations.md": "cbcd6856705957b64e8db5545db902abae463121f6233a68191a513480ef5e52",
+    "en/docs/02-learning-from-errors/02-01-learning.md": "fed43ce8ebf6725e8b3731a8600fef2c3b9e03d163675962b0180edb1791efe6",
+    "en/docs/02-learning-from-errors/02-02-gradient.md": "c5cee9c9b204fa7b9e4c1d12d093400c67f46ea8b99488e550ff585cf75aec74",
+    "en/docs/02-learning-from-errors/02-03-layers.md": "a3b7e717a5cba96b22cbec158367422559af9c009be5305baa1b931fef5384e9",
+    "en/docs/02-learning-from-errors/02-04-attention.md": "a42b5c3366b10847f82ed2aaa9b7f9fd76e6e54821b41cb6f60b9b533836bbd4",
+    "en/docs/opening/preface.md": "ee24c90f0be95167727e9e2a5e2284bf568f42bc848544469aa146e4da780b98"
+  },
+  "version": "f500b65f316f87848ff692a6a043b9a7662f941daad7fb8af76d0d0ed55e76d0"
+}
