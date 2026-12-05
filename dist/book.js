@@ -85,7 +85,6 @@ function sidebar(parts, requested) {
     if (path === requested) { a.classList.add("current"); a.setAttribute("aria-current", "page"); }
     return a;
   }
-  root.append(readingLink(localized("前言","Preface"), "docs/00-guide/00-00-preface.md"));
   for (const part of parts) {
     const group = element("details");
     group.open = part.guide?.path === requested || part.rows.some(row => row.path === requested);
@@ -94,7 +93,7 @@ function sidebar(parts, requested) {
     part.rows.forEach(row => group.append(readingLink(row.number+"　"+row.title,row.path)));
     root.append(group);
   }
-  root.append(readingLink(localized("入门自测","Opening quiz"),"docs/00-guide/00-03-self-check.md"),readingLink(localized("术语词典","Glossary"),"appendix/glossary.md"));
+  root.append(readingLink(localized("术语词典","Glossary"),"appendix/glossary.md"));
 }
 function rewriteLinks(article,path,ref) {
   for(const a of article.querySelectorAll("a[href]")) {
@@ -280,15 +279,7 @@ function showReadError() {
 function prepareEdition(saved) {
   const parts = contents(saved);
   if (!parts.length) return parts;
-  const extent = (englishEdition ? /^\*\*Edition length\*\* +(.+)$/m : /^\*\*本版篇幅\*\*[　 ]+(.+)$/m).exec(saved);
-  const method = (englishEdition ? /^Word counts include.*$/m : /^篇幅按目录.*$/m).exec(saved);
-  if (extent && method) {
-    $("book-extent").textContent = extent[1];
-    $("extent-method").textContent = method[0];
-    $("extent-note").hidden = false;
-  }
   showCatalog(parts);
-  $("filter").addEventListener("input",e=>showCatalog(parts,e.target.value));
   $("shelf").open = matchMedia("(min-width:651px)").matches;
   return parts;
 }
@@ -326,11 +317,6 @@ async function main() {
     const ticket = ++sequence;
     const path = location.pathname;
     let requested = readingPath();
-    if (requested && requested !== "appendix/glossary.md") {
-      history.replaceState(null, "", path);
-      requested = null;
-    }
-    routeKey = path + location.search;
     try {
       const edition = await editionAt(path);
       if (ticket !== sequence) return;
@@ -344,6 +330,12 @@ async function main() {
       bookRoot = edition.root;
       document.title = edition.title;
       if (!edition.parts) edition.parts = prepareEdition(edition.saved);
+      if (requested && requested !== "appendix/glossary.md" &&
+          !edition.parts.some(part => part.rows.some(row => row.path === requested))) {
+        history.replaceState(null, "", path);
+        requested = null;
+      }
+      routeKey = path + location.search;
       updateLanguageLink();
       const home = !requested || requested === "README.md";
       $("hero").hidden = !home;

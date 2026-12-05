@@ -39,6 +39,7 @@ export default {
   "fine-tuning": "Fine-tuning",
   "gpu": "GPU",
   "generalization": "Generalization",
+  "generation": "Generation",
   "gradient": "Gradient",
   "gradient-descent": "Gradient Descent",
   "hidden-state": "Hidden State",

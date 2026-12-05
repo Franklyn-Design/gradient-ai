@@ -1,7 +1,15 @@
 /  /en/  302
-/book/docs/*                /zh-cn/  302
+/book/docs/00-guide/*                /zh-cn/  302
+/book/docs/01-basics/*                /zh-cn/  302
+/book/docs/02-learning/*                /zh-cn/  302
+/book/docs/03-toolbox/*                /zh-cn/  302
+/book/docs/04-deep-learning/*                /zh-cn/  302
 /book/code/*                /zh-cn/  302
 /book/assets/practice/*     /zh-cn/  302
-/book/en/docs/*             /en/     302
+/book/en/docs/00-guide/*             /en/     302
+/book/en/docs/01-basics/*             /en/     302
+/book/en/docs/02-learning/*             /en/     302
+/book/en/docs/03-toolbox/*             /en/     302
+/book/en/docs/04-deep-learning/*             /en/     302
 /book/en/code/*             /en/     302
 /book/en/assets/practice/*  /en/     302
