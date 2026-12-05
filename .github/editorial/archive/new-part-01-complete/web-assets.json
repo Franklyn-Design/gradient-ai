@@ -1,0 +1,21 @@
+{
+  "dist/assets/pronunciation/byte-pair-encoding.mp3": "43b7bc2d59fbefb3a88ffc309d9e45471779270c368027f699fd61f5df73a228",
+  "dist/assets/pronunciation/pinyin.js": "c696e4ee6421f5888f4f57fad824986403237900c5216815d2c7ee0949f6c10b",
+  "dist/assets/pronunciation/sampling.mp3": "8bdc961932cd5f25c7b5eff5cb9061a709c39437139077a3a70e6fc8df7f1978",
+  "dist/assets/pronunciation/terms.js": "b4e40bf23c09f70e7acff06e0cade87906e442aa974841aeab7cba465e298950",
+  "dist/assets/pronunciation/vocabulary.mp3": "5ef01e5786c115054209cd6180956e21a22f62c759d7b91624bf588683902126",
+  "dist/assets/token-lab/LICENSE": "832dd9e00a68dd83b3c3fb9f5588dad7dcf337a0db50f7d9483f310cd292e92e",
+  "dist/assets/token-lab/panel.css": "a54c1d18a20850aac6237646570e84208c086c1ca8356a5b27ca922a4bbf15e6",
+  "dist/assets/token-lab/qwen25-bpe.bin": "292ae9658585ff277c011cfa42d06e006589ce2c58bdac2d840def59c4772323",
+  "dist/book.css": "07636c17e9b70087bcf0a3574391bb2927a36f64643ff5a7d5b86ccc4e9a5f5f",
+  "dist/book.js": "dd3f3648f3c98eaf7e5c45e44de38de3cdff1d3c0c0422194d3df0c31a0a77aa",
+  "dist/citation-lab.js": "c6ce57f6b85e06e4758467292abef9f6c16571362943a88e40273fdf735a4a13",
+  "dist/continuations.js": "f22840be74d938a56a17049f2c022781b7bdad563ac91fd3f36360b3988047aa",
+  "dist/en/index.html": "ff62e15e99fdadbf69153042fd9243123dd6c6d3229c3c86f48fbe4d06ef5396",
+  "dist/glossary.js": "3c3cbf994fa5fccd8804f85a5a906cf697e0d1b2b592c4d468caf12980a43c7d",
+  "dist/music.js": "93151891749d5f10c2fd2c67100068f3d0a43ae1a8a855fb6cc5c4eb1d11e2a0",
+  "dist/practice.js": "4ab1739121f135d801d82dcaf16178ddabad0487eb20e6772ae751a8058fbdeb",
+  "dist/sampling.js": "65444eb545e7a6711d3631d913a08574d8c7ba9bdee0ab20289347c61c11db02",
+  "dist/token-lab.js": "2ac8a80065c76f0a55bbd5e8c4676536cec59c6a12c0f7445fd667a972580d0d",
+  "dist/zh-cn/index.html": "d3a9f1b05ab3edeb48c754b99f35bcfd93f2246bc2f56e1a7bdde365d96025b0"
+}
