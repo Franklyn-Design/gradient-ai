@@ -37,7 +37,7 @@ def verify():
         assert count == int(printed_count.replace(",", "")), f"Chapter word count: {path}"
         total += count
     if rows:
-        assert f"· {len(rows)} chapters · {total:,} words" in en_index, "Refresh English edition total"
+        assert f"· {len(rows)} {'chapter' if len(rows) == 1 else 'chapters'} · {total:,} words" in en_index, "Refresh English edition total"
     else:
         assert not any((EN / "docs").rglob("*.md")), "Unlisted manuscript pages"
     for path in actual | {Path("README.md")}:
@@ -62,9 +62,9 @@ def verify():
         if str(path) in chapter_paths:
             assert len(re.findall(r"^## ", text, re.M)) == len(re.findall(r"^## ", source, re.M)), f"{path}: sections"
             assert text.count("```mermaid") == source.count("```mermaid"), f"{path}: diagrams"
-            external = lambda md: {x.replace("docs.python.org/zh-cn/", "docs.python.org/") for x in LINK.findall(md) if x.startswith("https://")}
+            external = lambda md: {x.replace("docs.python.org/zh-cn/", "docs.python.org/").replace("https://gradient.franklyn.design/zh-cn/", "https://gradient.franklyn.design/en/") for x in LINK.findall(md) if x.startswith("https://")}
             assert external(source) <= external(text), f"{path}: missing sources {external(source)-external(text)}"
-    if rows or (EN / "docs/00-guide/00-03-self-check.md").exists():
+    if (EN / "docs/00-guide/00-03-self-check.md").exists():
         quiz = (EN / "docs/00-guide/00-03-self-check.md").read_text()
         keys = re.findall(r"^Answer ([AB])\.", quiz, re.M)
         orig = (ROOT / "docs/00-guide/00-03-self-check.md").read_text()

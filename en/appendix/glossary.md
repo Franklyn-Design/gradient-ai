@@ -611,6 +611,21 @@ Browse by initial letter, or search for an English or Chinese name. Capital lett
 | Related terms | [Test Set](#term-test-set) |
 
 
+<a id="term-generation"></a>
+### Generation
+
+| Field | Details |
+|---|---|
+| Full name | Text Generation |
+| Chinese term | 文本生成 |
+| Pronunciation | /ˌdʒenəˈreɪʃən/ (jen-uh-RAY-shun) |
+| Also called | Text generation |
+| In plain language | Producing text by repeatedly choosing a next piece, adding it to the passage, and using that longer passage for the next choice. |
+| An everyday example | Add “broth” to a menu description and the next words can describe the broth. Choose “noodles” instead and you might name a topping. |
+| Difficulty | ⭐☆☆☆☆ |
+| First explained | [Chapter 1](../docs/01-continuations/01-01-next-piece.md) |
+| Related terms | [Language Model](#term-language-model) · [Decoding](#term-decoding) |
+
 <a id="term-gradient"></a>
 ### Gradient
 
@@ -842,6 +857,7 @@ Browse by initial letter, or search for an English or Chinese name. Capital lett
 | In plain language | A model of how likely different text sequences are. A common way to generate text is to start from the existing text and choose the next piece, one step at a time. |
 | An everyday example | After “Thank you for your letter,” a writer has several possible continuations. The earlier text helps the writer choose one and keep going. |
 | Difficulty | ⭐⭐☆☆☆ |
+| First explained | [Chapter 1](../docs/01-continuations/01-01-next-piece.md) |
 | Related terms | [Large Model](#term-large-model) |
 
 
@@ -1161,6 +1177,7 @@ Browse by initial letter, or search for an English or Chinese name. Capital lett
 | In plain language | A rule describing how chance is allocated among possible outcomes. For a finite list of outcomes that are mutually exclusive and cover all possibilities, a table whose entries sum to 1 will do. |
 | An everyday example | Of ten equally likely slips, five say “pen,” three say “book,” and two say “water.” |
 | Difficulty | ⭐⭐☆☆☆ |
+| First explained | [Chapter 1](../docs/01-continuations/01-01-next-piece.md) |
 | Related terms | [Probability](#term-probability) |
 
 <a id="term-probability"></a>

@@ -22,7 +22,8 @@ def check(root):
         if anchor.startswith("term-") and not re.fullmatch(r'term-[a-z0-9]+(?:-[a-z0-9]+)*', anchor):
             errors.append(f"无效术语锚点 {anchor}")
     entries = TERM.split(content)
-    required = [key for key in FIELDS if key != "首次讲解" or (root / "docs").exists()]
+    # A carried-over entry receives a chapter backlink when the new edition explains it.
+    required = [key for key in FIELDS if key != "首次讲解"]
     for anchor, block in zip(entries[1::2], entries[2::2]):
         title = re.search(r'^### (.+)$', block, re.M)
         fields = dict(re.findall(r'^\|\s*([^|]+?)\s*\|\s*([^|]*?)\s*\|\s*$', block, re.M))

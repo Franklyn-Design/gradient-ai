@@ -1,0 +1,13 @@
+{
+  "files": {
+    "README.md": "d26610b20bbef2938c7418437bad152027dbc29e69ed48c52652158750cc1cf7",
+    "appendix/glossary.md": "b61926048cd82e29aff4b269cef1f64c7cb292d51c94e8cc24b3ffe5b05bb9e1",
+    "docs/01-continuations/01-01-next-piece.md": "931fd7ff009d520320af0753a1e327a68226fe41fc79962586f6da09c12c4970",
+    "docs/01-continuations/continuations.json": "25b4fa8fad4b4fee5d8987ff78f3d9d53c694161042a36550a36a978d3da5bb3",
+    "en/README.md": "99c412b89bcf496531b1eb515009b33e1b22967caf739b237b296fa091fd4734",
+    "en/appendix/glossary.md": "0bd1942f34e3f1cb4fb50fc92bac3817b816e6307d431f5ab3f6c06268d8d961",
+    "en/docs/01-continuations/01-01-next-piece.md": "e1f00c95e4bb0c54eae37c144c122b101a7409a1d47216f56fc4ad3e6966e8e8",
+    "en/docs/01-continuations/continuations.json": "79ed0b5c7ac1eaa6453fab241cc7c374f3cfc34bfd7836c8008698423168e009"
+  },
+  "version": "fa01235fc958824a918ec6419cc53b5fe0c7718b63b899abd3c214955ca2b59f"
+}
