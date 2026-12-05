@@ -31,10 +31,11 @@ Browse by initial letter, or search for an English or Chinese name. Capital lett
 | Full name | Artificial Neuron |
 | Chinese term | 人工神经元 |
 | Pronunciation | /ˌɑːrtəˈfɪʃəl ˈnʊrɑːn/ (approximately “ar-tih-FISH-uhl NOOR-on”). |
-| Also called | Artificial Neuron |
+| Also called | Neuron |
 | In plain language | A computing unit that typically multiplies each input by its [weight](#term-weight), adds the products and a [bias](#term-bias), then applies a rule to produce its output. |
 | An everyday example | Work out how much floor space exceeds the allowance, replace any negative result with zero, and pass the result to the next box. |
 | Difficulty | ⭐⭐☆☆☆ |
+| First explained | [Chapter 7](../docs/02-learning-from-errors/02-03-layers.md#artificial-neuron) |
 | Related terms | [Weight](#term-weight) · [Bias](#term-bias) |
 
 <a id="term-automatic-differentiation"></a>
@@ -137,6 +138,7 @@ Browse by initial letter, or search for an English or Chinese name. Capital lett
 | In plain language | A way to process one position by giving information from other positions different weights according to its relevance, then combining it. |
 | An everyday example | When a letter says “the usual spot,” the earlier words “second floor of the library” get extra weight in figuring out where to go. |
 | Difficulty | ⭐⭐☆☆☆ |
+| First explained | [Chapter 8](../docs/02-learning-from-errors/02-04-attention.md#attention) |
 | Related terms | [Transformer](#term-transformer) |
 
 
@@ -155,6 +157,7 @@ Browse by initial letter, or search for an English or Chinese name. Capital lett
 | In plain language | Starting at the output, apply the [chain rule](#term-chain-rule) backward through the steps of a calculation to find how a single numerical result changes with each input or [parameter](#term-parameter). Those rates of change are its [derivatives](#term-derivative). |
 | An everyday example | Start where a quote gets scored and trace the pricing rules backward. Each multiplier helps you work out the local effect of a particular pricing knob on the final score. |
 | Difficulty | ⭐⭐☆☆☆ |
+| First explained | [Chapter 6](../docs/02-learning-from-errors/02-02-gradient.md#backpropagation) |
 | Related terms | [Automatic Differentiation](#term-automatic-differentiation) · [Gradient](#term-gradient) |
 
 <a id="term-bias"></a>
@@ -404,8 +407,9 @@ Browse by initial letter, or search for an English or Chinese name. Capital lett
 | Pronunciation | Read letter by letter, D-L. |
 | Also called | Deep Learning |
 | In plain language | A form of [machine learning](#term-machine-learning) that passes information through many layers of computation. The layers learn which clues to emphasize and how to combine them. This structure is a multilayer [neural network](#term-neural-network). |
-| An everyday example | Picture a mail-sorting line. One stage notices local wording and a later stage combines clues to distinguish a store promotion from a friend forwarding a discount. The analogy illustrates how clues are combined. What an actual layer learns can be hard to put into words. |
+| An everyday example | Picture a mail-sorting line. One stage notices local wording and a later stage combines clues to distinguish a store promotion from a friend forwarding a discount. The analogy illustrates how clues are combined. What an actual [layer](#term-layer) learns can be hard to put into words. |
 | Difficulty | ⭐⭐☆☆☆ |
+| First explained | [Chapter 7](../docs/02-learning-from-errors/02-03-layers.md#network-and-depth) |
 | Related terms | [Machine Learning (ML)](#term-machine-learning) |
 
 
@@ -483,6 +487,7 @@ Browse by initial letter, or search for an English or Chinese name. Capital lett
 | In plain language | A representation of a word, sentence, or other object as a set of numbers that can be used to calculate relationships. |
 | An everyday example | Pin letters on a map of topics. Nearby letters may concern related subjects, so you read them to check. |
 | Difficulty | ⭐⭐☆☆☆ |
+| First explained | [Chapter 7](../docs/02-learning-from-errors/02-03-layers.md#vector) |
 | Related terms | [Model](#term-model) |
 
 
@@ -623,6 +628,7 @@ Browse by initial letter, or search for an English or Chinese name. Capital lett
 | In plain language | The ability of a learned approach to work on new examples that played no part in learning it. |
 | An everyday example | Try the sorter again on another day with senders it has never seen. Can it still file the letters correctly? |
 | Difficulty | ⭐⭐☆☆☆ |
+| First explained | [Chapter 5](../docs/02-learning-from-errors/02-01-learning.md#generalization) |
 | Related terms | [Test Set](#term-test-set) |
 
 
@@ -653,6 +659,7 @@ Browse by initial letter, or search for an English or Chinese name. Capital lett
 | In plain language | The collection of rates that tell you how the result of interest changes as you vary each adjustable value a little. In mail-sorting practice, that result might be the number of points lost. |
 | An everyday example | Think of the slopes of the ground under your feet in different directions. They describe the terrain right where you stand. |
 | Difficulty | ⭐⭐☆☆☆ |
+| First explained | [Chapter 6](../docs/02-learning-from-errors/02-02-gradient.md#gradient) |
 | Related terms | [Loss Function](#term-loss-function) |
 
 
@@ -665,9 +672,10 @@ Browse by initial letter, or search for an English or Chinese name. Capital lett
 | Chinese term | 梯度下降 |
 | Pronunciation | /ˈɡreɪdiənt dɪˈsent/ (approximately “GRAY-dee-unt dih-SENT”). |
 | Also called | Gradient Descent |
-| In plain language | A way to update values in small steps, using the local rate of change to move toward lower loss. |
+| In plain language | A way to update values in small steps, using the local rate of change to move toward lower [loss](#term-loss). |
 | An everyday example | Going downhill, you check the terrain again after every step. The route may lead to a low spot without reaching the lowest point on the mountain. |
 | Difficulty | ⭐⭐☆☆☆ |
+| First explained | [Chapter 6](../docs/02-learning-from-errors/02-02-gradient.md#gradient-descent) |
 | Related terms | [Gradient](#term-gradient) |
 
 
@@ -698,9 +706,10 @@ Browse by initial letter, or search for an English or Chinese name. Capital lett
 | Chinese term | 隐藏层 |
 | Pronunciation | /ˈhɪdən ˈleɪər/ (approximately “HID-un LAY-ur”). |
 | Also called | Hidden Layer |
-| In plain language | A layer of computing units between the input and final output that produces intermediate results. |
+| In plain language | A [layer](#term-layer) of computing units between the input and final output that produces intermediate results. |
 | An everyday example | The middle of a price worksheet records two areas. The last column uses them to calculate the price. |
 | Difficulty | ⭐⭐☆☆☆ |
+| First explained | [Chapter 7](../docs/02-learning-from-errors/02-03-layers.md#network-and-depth) |
 | Related terms | [Neural Network](#term-neural-network) |
 
 <a id="term-hallucination"></a>
@@ -763,6 +772,7 @@ Browse by initial letter, or search for an English or Chinese name. Capital lett
 | In plain language | Using a trained [model](#term-model) to produce a result for an input. The word can also refer to logical reasoning, so its meaning depends on context. |
 | An everyday example | Apply the sorting method you practiced to the letters that arrived today. |
 | Difficulty | ⭐☆☆☆☆ |
+| First explained | [Chapter 8](../docs/02-learning-from-errors/02-04-attention.md#inference) |
 | Related terms | [Training](#term-training) |
 
 
@@ -919,6 +929,7 @@ Browse by initial letter, or search for an English or Chinese name. Capital lett
 | In plain language | A setting that controls the size of the steps taken by an update rule. |
 | An everyday example | Decide whether to turn a knob half a turn or just one small mark at a time. |
 | Difficulty | ⭐⭐☆☆☆ |
+| First explained | [Chapter 6](../docs/02-learning-from-errors/02-02-gradient.md#learning-rate) |
 | Related terms | [Gradient Descent](#term-gradient-descent) |
 
 
@@ -934,8 +945,39 @@ Browse by initial letter, or search for an English or Chinese name. Capital lett
 | In plain language | A rule that turns the difference between a prediction and its target into a number that guides learning. |
 | An everyday example | A practice scorecard might deduct more points for missing a payment notice than for missing an ad. |
 | Difficulty | ⭐⭐☆☆☆ |
+| First explained | [Chapter 6](../docs/02-learning-from-errors/02-02-gradient.md#loss-function) |
 | Related terms | [Training](#term-training) |
 
+
+<a id="term-loss"></a>
+### Loss
+
+| Field | Details |
+|---|---|
+| Full name | Loss |
+| Chinese term | 损失 |
+| Pronunciation | /lɔs/ (lawss). |
+| Also called | Loss value |
+| In plain language | The number you get when you apply a [loss function](#term-loss-function) to a prediction and its target. |
+| An everyday example | The target is 5 and you predict 3. If the rule is to square the difference, the score is 4. Predict 4 next time and the score falls to 1. |
+| Difficulty | ⭐⭐☆☆☆ |
+| First explained | [Chapter 6](../docs/02-learning-from-errors/02-02-gradient.md#loss) |
+| Related terms | [Loss Function](#term-loss-function) · [Gradient](#term-gradient) |
+
+<a id="term-layer"></a>
+### Layer
+
+| Field | Details |
+|---|---|
+| Full name | Layer |
+| Chinese term | 网络层 |
+| Pronunciation | /ˈleɪɚ/ (LAY-er). |
+| Also called | Network layer |
+| In plain language | A stage in a [neural network](#term-neural-network) that takes a set of numbers, transforms them and passes the results on. |
+| An everyday example | When reading a review, one stage might score two clues, a word of praise and a word of negation. The next stage can combine those scores. |
+| Difficulty | ⭐⭐☆☆☆ |
+| First explained | [Chapter 7](../docs/02-learning-from-errors/02-03-layers.md#network-and-depth) |
+| Related terms | [Neural Network](#term-neural-network) · [Hidden Layer](#term-hidden-layer) |
 
 <a id="letter-m"></a>
 ## M
@@ -994,6 +1036,7 @@ Browse by initial letter, or search for an English or Chinese name. Capital lett
 | In plain language | Getting a computer to learn patterns from examples or experience so it can judge new situations or improve how it acts. It is one way to achieve [artificial intelligence](#term-ai). |
 | An everyday example | Label old messages “ad” or “ordinary.” The computer looks for clues in them and tries to classify a new message. “Discount” can be a clue to an ad, but using that word alone will lead to mistakes. |
 | Difficulty | ⭐☆☆☆☆ |
+| First explained | [Chapter 5](../docs/02-learning-from-errors/02-01-learning.md#machine-learning) |
 | Related terms | [Artificial Intelligence (AI)](#term-ai) · [Deep Learning (DL)](#term-deep-learning) |
 
 
@@ -1099,6 +1142,7 @@ Browse by initial letter, or search for an English or Chinese name. Capital lett
 | In plain language | Connected layers of adjustable computations that let a system learn relationships between inputs and outputs from examples. |
 | An everyday example | When sorting mail, early steps pick up clues in the wording. Later steps combine those clues to make a decision about the whole letter. |
 | Difficulty | ⭐⭐☆☆☆ |
+| First explained | [Chapter 7](../docs/02-learning-from-errors/02-03-layers.md#network-and-depth) |
 | Related terms | [Deep Learning (DL)](#term-deep-learning) |
 
 
@@ -1250,6 +1294,7 @@ Browse by initial letter, or search for an English or Chinese name. Capital lett
 | In plain language | A numerical value involved in determining how a [model](#term-model) turns inputs into outputs. Learning can adjust these values. |
 | An everyday example | Imagine a knob that controls how strongly certain wording affects a sorting decision. In a real system, a single knob usually has no simple one-to-one correspondence with a word. |
 | Difficulty | ⭐⭐☆☆☆ |
+| First explained | [Chapter 5](../docs/02-learning-from-errors/02-01-learning.md#parameter) |
 | Related terms | [Machine Learning (ML)](#term-machine-learning) |
 
 
@@ -1539,6 +1584,7 @@ Browse by initial letter, or search for an English or Chinese name. Capital lett
 | In plain language | Building learning targets from the material itself. For example, hide part of a text and use the missing part as the answer. |
 | An everyday example | Copy a line from a book, cover part of it, make a guess, and turn back to the original to check. |
 | Difficulty | ⭐⭐☆☆☆ |
+| First explained | [Chapter 8](../docs/02-learning-from-errors/02-04-attention.md#self-supervision) |
 | Related terms | [Pretraining](#term-pretraining) |
 
 <a id="term-supervised-learning"></a>
@@ -1677,6 +1723,7 @@ Browse by initial letter, or search for an English or Chinese name. Capital lett
 | In plain language | Adjusting a [model](#term-model) using data and a learning objective so it better meets the task requirements. |
 | An everyday example | In sorting practice, you keep checking the answers and revising your method. |
 | Difficulty | ⭐☆☆☆☆ |
+| First explained | [Chapter 5](../docs/02-learning-from-errors/02-01-learning.md#training) |
 | Related terms | [Machine Learning (ML)](#term-machine-learning) |
 
 
@@ -1707,6 +1754,7 @@ Browse by initial letter, or search for an English or Chinese name. Capital lett
 | In plain language | An architecture that makes extensive use of [attention](#term-attention) to combine information from different positions in a [neural network](#term-neural-network). It was originally demonstrated in machine translation experiments. |
 | An everyday example | At “there” near the end of a letter, draw on earlier passages in different proportions to work out which place the writer likely means. |
 | Difficulty | ⭐⭐☆☆☆ |
+| First explained | [Chapter 8](../docs/02-learning-from-errors/02-04-attention.md#transformer) |
 | Related terms | [Attention](#term-attention) |
 
 
@@ -1785,6 +1833,7 @@ Browse by initial letter, or search for an English or Chinese name. Capital lett
 | In plain language | In the numerical examples here, a group of numbers written in an agreed coordinate order. The individual entries can be used in calculations. |
 | An everyday example | Copy each person’s card into three numbers using the same column headings. Without the headings, it’s hard to tell what each number stands for. |
 | Difficulty | ⭐⭐☆☆☆ |
+| First explained | [Chapter 7](../docs/02-learning-from-errors/02-03-layers.md#vector) |
 | Related terms | [Feature](#term-feature) |
 
 <a id="term-validation-set"></a>
@@ -1873,11 +1922,11 @@ Browse by initial letter, or search for an English or Chinese name. Capital lett
 Find a familiar Chinese name under the topic that fits your question.
 
 - **Foundations** [AI (人工智能)](#term-ai) · [Expert System (专家系统)](#term-expert-system) · [ML (机器学习)](#term-machine-learning) · [DL (深度学习)](#term-deep-learning) · [Dataset (数据集)](#term-dataset) · [Example (样本)](#term-example) · [Feature (特征)](#term-feature) · [Label (标签)](#term-label) · [Training (训练)](#term-training) · [Inference (推理)](#term-inference) · [Training Set (训练集)](#term-training-set) · [Validation Set (验证集)](#term-validation-set) · [Test Set (测试集)](#term-test-set) · [Data Leakage (数据泄漏)](#term-data-leakage)
-- **[Models](#term-model)** [Model (模型)](#term-model) · [Parameter (参数)](#term-parameter) · [Hyperparameter (超参数)](#term-hyperparameter) · [Neural Network (神经网络)](#term-neural-network) · [Loss Function (损失函数)](#term-loss-function) · [Gradient (梯度)](#term-gradient) · [Gradient Descent (梯度下降)](#term-gradient-descent) · [Learning Rate (学习率)](#term-learning-rate) · [Batch (批次)](#term-batch) · [Epoch (训练轮次)](#term-epoch) · [Underfitting (欠拟合)](#term-underfitting) · [Overfitting (过拟合)](#term-overfitting) · [Generalization (泛化)](#term-generalization)
+- **[Models](#term-model)** [Model (模型)](#term-model) · [Parameter (参数)](#term-parameter) · [Hyperparameter (超参数)](#term-hyperparameter) · [Neural Network (神经网络)](#term-neural-network) · [Loss Function (损失函数)](#term-loss-function) · [Loss (损失)](#term-loss) · [Gradient (梯度)](#term-gradient) · [Gradient Descent (梯度下降)](#term-gradient-descent) · [Learning Rate (学习率)](#term-learning-rate) · [Batch (批次)](#term-batch) · [Epoch (训练轮次)](#term-epoch) · [Underfitting (欠拟合)](#term-underfitting) · [Overfitting (过拟合)](#term-overfitting) · [Generalization (泛化)](#term-generalization)
 - **Programming tools** [NumPy (NumPy 数值计算库)](#term-numpy) · [PyTorch (PyTorch 计算框架)](#term-pytorch) · [Tensor (张量)](#term-tensor) · [Automatic Differentiation (自动求导)](#term-automatic-differentiation) · [Python (Python 编程语言)](#term-python) · [Interpreter (解释器)](#term-interpreter) · [Loop (循环)](#term-loop)
 - **Computing hardware** [CPU (中央处理器)](#term-cpu) · [Video Memory (显存)](#term-video-memory) · [Memory Bandwidth (内存带宽)](#term-memory-bandwidth)
 - **Sequences and lookup** [Decoder (解码器)](#term-decoder) · [Softmax (软最大函数)](#term-softmax) · [RNN (循环神经网络)](#term-rnn) · [Hidden State (隐藏状态)](#term-hidden-state) · [LSTM (长短期记忆网络)](#term-lstm) · [Query Vector (查询向量)](#term-query-vector) · [Key Vector (键向量)](#term-key-vector) · [Value Vector (值向量)](#term-value-vector) · [Self-Attention (自注意力)](#term-self-attention) · [Cross-Attention (交叉注意力)](#term-cross-attention) · [Residual Connection (残差连接)](#term-residual-connection) · [Layer Normalization (层归一化)](#term-layer-normalization)
-- **Network architecture** [Convolution Kernel (卷积核)](#term-convolution-kernel) · [Feature Map (特征图)](#term-feature-map) · [Convolutional Neural Network (卷积神经网络)](#term-cnn) · [Cross-correlation (互相关)](#term-cross-correlation) · [Regularization (正则化)](#term-regularization) · [Normalization (归一化)](#term-normalization) · [Standardization (标准化)](#term-standardization) · [Backpropagation (反向传播)](#term-backpropagation) · [Chain Rule (链式法则)](#term-chain-rule) · [Activation Function (激活函数)](#term-activation-function) · [Rectified Linear Unit (整流线性单元)](#term-relu) · [Artificial Neuron (人工神经元)](#term-artificial-neuron) · [Weight (权重)](#term-weight) · [Bias (偏置)](#term-bias) · [Hidden Layer (隐藏层)](#term-hidden-layer)
+- **Network architecture** [Convolution Kernel (卷积核)](#term-convolution-kernel) · [Feature Map (特征图)](#term-feature-map) · [Convolutional Neural Network (卷积神经网络)](#term-cnn) · [Cross-correlation (互相关)](#term-cross-correlation) · [Regularization (正则化)](#term-regularization) · [Normalization (归一化)](#term-normalization) · [Standardization (标准化)](#term-standardization) · [Backpropagation (反向传播)](#term-backpropagation) · [Chain Rule (链式法则)](#term-chain-rule) · [Activation Function (激活函数)](#term-activation-function) · [Rectified Linear Unit (整流线性单元)](#term-relu) · [Artificial Neuron (人工神经元)](#term-artificial-neuron) · [Weight (权重)](#term-weight) · [Bias (偏置)](#term-bias) · [Hidden Layer (隐藏层)](#term-hidden-layer) · [Layer (网络层)](#term-layer)
 - **Mathematical tools** [Probability (概率)](#term-probability) · [Probability Distribution (概率分布)](#term-probability-distribution) · [Conditional Probability (条件概率)](#term-conditional-probability) · [Derivative (导数)](#term-derivative) · [Partial Derivative (偏导数)](#term-partial-derivative) · [Matrix (矩阵)](#term-matrix) · [Matrix Multiplication (矩阵乘法)](#term-matrix-multiplication) · [Vector (向量)](#term-vector) · [Euclidean Distance (欧氏距离)](#term-euclidean-distance)
 - **Classification results** [Accuracy (准确率)](#term-accuracy) · [Precision (精确率)](#term-precision) · [Recall (召回率)](#term-recall)
 - **Ways to learn** [Supervised Learning (监督学习)](#term-supervised-learning) · [Unsupervised Learning (无监督学习)](#term-unsupervised-learning) · [Self-Supervised Learning (自监督学习)](#term-self-supervised-learning) · [Reinforcement Learning (强化学习)](#term-reinforcement-learning)
