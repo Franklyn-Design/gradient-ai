@@ -34,6 +34,7 @@ If time is short, choose the question closest to the one on your desk.
 | How can a few adjustable numbers help classify a review? | [Chapter 5 · Learn to judge a review without writing every rule](../02-learning-from-errors/02-01-learning.md) |
 | How does learning to continue text shape an answer? | [Chapter 9 · What does a model learn by finishing other people's sentences?](../03-assistants/03-01-pretraining.md) |
 | What can the assistant still see in a conversation? | [Chapter 12 · Does it remember you? A conversation as a workbench](../04-information/04-01-context.md) |
+| What changes when the input is a picture or a recording? | [Chapter 16 · The sentence nobody said: seeing pictures and transcribing speech](../05-media/05-01-multimodal.md) |
 
 For now, set the lease aside. To understand why an assistant can give an answer, vary it and get it wrong, we’ll start with something much shorter than ten pages: three unfinished lines.
 
