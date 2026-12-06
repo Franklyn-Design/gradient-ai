@@ -60,6 +60,8 @@ export default {
   "latency": "Latency",
   "learning-rate": "Learning Rate",
   "loss-function": "Loss Function",
+  "loss": "Loss",
+  "layer": "Layer",
   "memory-bandwidth": "Memory Bandwidth",
   "matrix-multiplication": "Matrix Multiplication",
   "matrix": "Matrix",

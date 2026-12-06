@@ -80,4 +80,4 @@
 
 下一部从几条外卖评论说起。一个人写“等了两小时，面倒是挺好吃”，怎样让一台机器读出这句话里的褒贬？先在一张纸上试着改几次分数，我们再回头看，那些能接出整本书评的[概率](../../appendix/glossary.md#term-probability)，是从哪里来的。
 
-[目录](../../README.md) · [词典](../../appendix/glossary.md) · [← 上一篇](01-03-tokens.md)
+[目录](../../README.md) · [词典](../../appendix/glossary.md) · [← 上一篇](01-03-tokens.md) · [下一章 →](../02-learning-from-errors/02-01-learning.md)

@@ -82,4 +82,4 @@ There's one question we've put off for the whole of Part I. In Chapter 1 the sma
 
 Part II begins with a handful of takeout reviews. Someone writes, “It took two hours, but those noodles were good.” How could a machine learn to pick up the praise and the complaint? We'll start by adjusting a few scores on paper, then work our way back to the probabilities that can carry an entire book review.
 
-[Contents](../../README.md) · [Glossary](../../appendix/glossary.md) · [← Previous](01-03-tokens.md)
+[Contents](../../README.md) · [Glossary](../../appendix/glossary.md) · [← Previous](01-03-tokens.md) · [Next →](../02-learning-from-errors/02-01-learning.md)

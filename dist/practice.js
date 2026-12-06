@@ -159,6 +159,12 @@ export async function mountPractice(article, path) {
     const {mountCitations} = await import("./citation-lab.js");
     return mountCitations(article, en);
   }
+  const learning = /^docs\/02-learning-from-errors\/02-(0[1-4])-/.exec(path);
+  if (learning) {
+    const {mountPartTwo} = await import("./book/assets/reading-labs/part-two.js");
+    if (article.isConnected) return mountPartTwo(article, Number(learning[1]) + 4, en);
+    return;
+  }
   if (path === "docs/00-guide/00-03-self-check.md") return mountQuiz(article, en);
   const id = path.match(/^docs\/[^/]+\/(\d\d-\d\d)-/)?.[1];
   if (!id) return;

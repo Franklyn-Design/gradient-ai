@@ -1,5 +1,7 @@
 // Mandarin memory aids for the Chinese glossary, keyed by the original pronunciation hint.
 const hints = {
+  "洛斯": "luò sī",
+  "莱厄": "lái è",
   "拜特·佩尔·因科丁": "bài tè · pèi ěr · yīn kē dīng",
   "萨姆普灵": "sà mǔ pǔ líng",
   "沃凯比尤莱里": "wò kǎi bǐ yóu lái lǐ",
