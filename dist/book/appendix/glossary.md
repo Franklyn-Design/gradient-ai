@@ -31,10 +31,11 @@
 | 全称 | Artificial Neuron |
 | 中文 | 人工神经元 |
 | 读音 | /ˌɑːrtəˈfɪʃəl ˈnʊrɑːn/，近似“阿蒂菲舍尔·纽朗”。 |
-| 别名 | 人工神经元 |
+| 别名 | 神经元、Neuron |
 | 一句话 | 一种计算单元，常见做法是把各输入乘以各自的[权重](#term-weight)后相加，加上[偏置](#term-bias)，再按选定规则输出。 |
 | 小白类比 | 先量超出的面积，把负数抹成零，把剩下的数交给下一格。 |
 | 难度 | ⭐⭐☆☆☆ |
+| 首次讲解 | [第七章](../docs/02-learning-from-errors/02-03-layers.md#artificial-neuron) |
 | 相关词 | [权重](#term-weight)、[偏置](#term-bias) |
 
 <a id="term-automatic-differentiation"></a>
@@ -137,6 +138,7 @@
 | 一句话 | 处理一处内容时，按当前需要给其他位置的信息分配不同分量，再把它们组合起来。 |
 | 小白类比 | 读到“老地方”，回头在前文找到“图书馆二楼”，让那一处对理解这句话起更大作用。 |
 | 难度 | ⭐⭐☆☆☆ |
+| 首次讲解 | [第八章](../docs/02-learning-from-errors/02-04-attention.md#attention) |
 | 相关词 | [Transformer](#term-transformer) |
 
 
@@ -155,6 +157,7 @@
 | 一句话 | 从输出往回应用[链式法则](#term-chain-rule)，沿计算图求出标量结果相对各个输入或[参数](#term-parameter)的[导数](#term-derivative)。 |
 | 小白类比 | 从打分处倒查每段报价规则，把末端的倍率翻译成各个旋钮的局部影响。 |
 | 难度 | ⭐⭐☆☆☆ |
+| 首次讲解 | [第六章](../docs/02-learning-from-errors/02-02-gradient.md#backpropagation) |
 | 相关词 | [自动求导](#term-automatic-differentiation)、[梯度](#term-gradient) |
 
 <a id="term-bias"></a>
@@ -406,6 +409,7 @@
 | 一句话 | 一种[机器学习](#term-machine-learning)方法，让许多层计算接力处理信息。学习时，各层会逐渐调整自己看重哪些线索，还会学着把线索组合起来。这样的计算结构叫多层[神经网络](#term-neural-network)。 |
 | 小白类比 | 同样要分邮件，可以把它想成几道接力的工序。前一道留意局部措辞，后一道把多处线索合起来，区分商家的促销和朋友转发的折扣消息。这个比方只说明信息逐层组合，实际每层学到的东西未必能用一句人话命名。 |
 | 难度 | ⭐⭐☆☆☆ |
+| 首次讲解 | [第七章](../docs/02-learning-from-errors/02-03-layers.md#network-and-depth) |
 | 相关词 | [机器学习](#term-machine-learning) |
 
 
@@ -483,6 +487,7 @@
 | 一句话 | 把词、句子或其他对象表示成一组可用于计算关系的数。 |
 | 小白类比 | 像给来信在主题地图上标位置，越近有时越相关，仍须核对内容。 |
 | 难度 | ⭐⭐☆☆☆ |
+| 首次讲解 | [第七章](../docs/02-learning-from-errors/02-03-layers.md#vector) |
 | 相关词 | [模型](#term-model) |
 
 
@@ -623,6 +628,7 @@
 | 一句话 | 学到的办法在没有参与学习的新例子上仍然管用的能力。 |
 | 小白类比 | 比如改天再试，换一批从没见过的发件人，仍能把邮件分对。 |
 | 难度 | ⭐⭐☆☆☆ |
+| 首次讲解 | [第五章](../docs/02-learning-from-errors/02-01-learning.md#generalization) |
 | 相关词 | [测试集](#term-test-set) |
 
 
@@ -653,6 +659,7 @@
 | 一句话 | 描述每个可调数值稍微改变时，所关心的结果会往哪里变、变得多快。在分信练习中，关心的结果可以是扣了多少分。 |
 | 小白类比 | 像脚下各个方向的坡度，只描述你此刻所在的地面。 |
 | 难度 | ⭐⭐☆☆☆ |
+| 首次讲解 | [第六章](../docs/02-learning-from-errors/02-02-gradient.md#gradient) |
 | 相关词 | [损失函数](#term-loss-function) |
 
 
@@ -665,9 +672,10 @@
 | 中文 | 梯度下降 |
 | 读音 | /ˈɡreɪdiənt dɪˈsent/，近似“格雷迪恩特 迪森特”。 |
 | 别名 | 梯度下降 |
-| 一句话 | 按局部变化趋势往降低损失的方向小步更新数值。 |
+| 一句话 | 按局部变化趋势往降低[损失](#term-loss)的方向小步更新数值。 |
 | 小白类比 | 像下坡时每走一步就重新看地形，未必走到全山最低处。 |
 | 难度 | ⭐⭐☆☆☆ |
+| 首次讲解 | [第六章](../docs/02-learning-from-errors/02-02-gradient.md#gradient-descent) |
 | 相关词 | [梯度](#term-gradient) |
 
 
@@ -701,6 +709,7 @@
 | 一句话 | 位于输入和最终输出之间、产生中间结果的一层计算单元。 |
 | 小白类比 | 报价纸中间写着两项面积，最后一栏要用它们算出价格。 |
 | 难度 | ⭐⭐☆☆☆ |
+| 首次讲解 | [第七章](../docs/02-learning-from-errors/02-03-layers.md#network-and-depth) |
 | 相关词 | [神经网络](#term-neural-network) |
 
 <a id="term-hallucination"></a>
@@ -763,6 +772,7 @@
 | 一句话 | 在[模型](#term-model)的使用阶段，用已学到的计算为输入产生结果；这个词也用于逻辑推断，含义要看上下文。 |
 | 小白类比 | 像用练好的办法处理今天的来信。 |
 | 难度 | ⭐☆☆☆☆ |
+| 首次讲解 | [第八章](../docs/02-learning-from-errors/02-04-attention.md#inference) |
 | 相关词 | [训练](#term-training) |
 
 
@@ -919,6 +929,7 @@
 | 一句话 | 在更新规则中控制步幅的一项设置。 |
 | 小白类比 | 像拧旋钮时每次转半圈还是只转一小格。 |
 | 难度 | ⭐⭐☆☆☆ |
+| 首次讲解 | [第六章](../docs/02-learning-from-errors/02-02-gradient.md#learning-rate) |
 | 相关词 | [梯度下降](#term-gradient-descent) |
 
 
@@ -934,8 +945,39 @@
 | 一句话 | 把预测与目标之间的差别换成一个用于指导学习的数。 |
 | 小白类比 | 像练习扣分表，漏看缴费通知可以比漏看广告扣得更多。 |
 | 难度 | ⭐⭐☆☆☆ |
+| 首次讲解 | [第六章](../docs/02-learning-from-errors/02-02-gradient.md#loss-function) |
 | 相关词 | [训练](#term-training) |
 
+
+<a id="term-loss"></a>
+### Loss
+
+| 项目 | 内容 |
+|---|---|
+| 全称 | Loss |
+| 中文 | 损失 |
+| 读音 | /lɔs/，近似“洛斯”。 |
+| 别名 | 损失值 |
+| 一句话 | 把预测和目标代进[损失函数](#term-loss-function)后得到的数，用来衡量这次预测偏得有多远。 |
+| 小白类比 | 目标是 5，猜的是 3。若约定用“差值的平方”记分，这次记 4 分；下次猜 4，只记 1 分。 |
+| 难度 | ⭐⭐☆☆☆ |
+| 首次讲解 | [第六章](../docs/02-learning-from-errors/02-02-gradient.md#loss) |
+| 相关词 | [损失函数](#term-loss-function)、[梯度](#term-gradient) |
+
+<a id="term-layer"></a>
+### Layer
+
+| 项目 | 内容 |
+|---|---|
+| 全称 | Layer |
+| 中文 | 网络层 |
+| 读音 | /ˈleɪɚ/，近似“莱厄”。 |
+| 别名 | 神经网络层 |
+| 一句话 | 在[神经网络](#term-neural-network)中，接收一组数、做一步变换并把结果传下去的计算环节，简称“层”。 |
+| 小白类比 | 读一句评论，第一步给“有否定词”和“有夸奖词”两条线索分别打分，下一步再组合这两个分数。 |
+| 难度 | ⭐⭐☆☆☆ |
+| 首次讲解 | [第七章](../docs/02-learning-from-errors/02-03-layers.md#network-and-depth) |
+| 相关词 | [神经网络](#term-neural-network)、[隐藏层](#term-hidden-layer) |
 
 <a id="letter-m"></a>
 ## M
@@ -994,6 +1036,7 @@
 | 一句话 | 让电脑从例子或经验中学出规律，用来判断新情况或改善做法。它是实现[人工智能](#term-ai)的一条途径。 |
 | 小白类比 | 你先把一批邮件标为“广告”或“普通”。电脑从标好的邮件中找线索，再试着给一封新邮件分类。比如，含“优惠”的邮件有时是广告，但只看这一个词也会分错。 |
 | 难度 | ⭐☆☆☆☆ |
+| 首次讲解 | [第五章](../docs/02-learning-from-errors/02-01-learning.md#machine-learning) |
 | 相关词 | [人工智能](#term-ai)、[深度学习](#term-deep-learning) |
 
 
@@ -1099,6 +1142,7 @@
 | 一句话 | 把若干层可调节的计算连接起来，使系统能从例子中学习输入和输出的关系。 |
 | 小白类比 | 分信时，前面几步提取措辞线索，后面的步骤把它们组合成对整封信的判断。 |
 | 难度 | ⭐⭐☆☆☆ |
+| 首次讲解 | [第七章](../docs/02-learning-from-errors/02-03-layers.md#network-and-depth) |
 | 相关词 | [深度学习](#term-deep-learning) |
 
 
@@ -1250,6 +1294,7 @@
 | 一句话 | [模型](#term-model)里决定怎样把输入变成输出的数值，学习过程可以调整其中的数值。 |
 | 小白类比 | 某种措辞对分信决定有多大影响，像旋钮一样可以调；真实系统的一个旋钮通常不能单独对应一个词。 |
 | 难度 | ⭐⭐☆☆☆ |
+| 首次讲解 | [第五章](../docs/02-learning-from-errors/02-01-learning.md#parameter) |
 | 相关词 | [机器学习](#term-machine-learning) |
 
 
@@ -1539,6 +1584,7 @@
 | 一句话 | 从资料自身构造学习目标，例如遮住原文的一部分，用被遮住的内容作为答案。 |
 | 小白类比 | 抄一句书摘，盖住其中一小段，猜好后翻回原文核对。 |
 | 难度 | ⭐⭐☆☆☆ |
+| 首次讲解 | [第八章](../docs/02-learning-from-errors/02-04-attention.md#self-supervision) |
 | 相关词 | [预训练](#term-pretraining) |
 
 <a id="term-supervised-learning"></a>
@@ -1677,6 +1723,7 @@
 | 一句话 | 利用数据和学习目标调整[模型](#term-model)，让它更符合任务要求。 |
 | 小白类比 | 像练习时对照答案不断修正自己的分信办法。 |
 | 难度 | ⭐☆☆☆☆ |
+| 首次讲解 | [第五章](../docs/02-learning-from-errors/02-01-learning.md#training) |
 | 相关词 | [机器学习](#term-machine-learning) |
 
 
@@ -1707,6 +1754,7 @@
 | 一句话 | 一类广泛使用[注意力](#term-attention)来组合不同位置的信息的[神经网络](#term-neural-network)结构，最初在机器翻译实验中展示。 |
 | 小白类比 | 读到信尾的“那里”时，从前面各处取来不同分量的信息，帮助判断它最可能指的地方。 |
 | 难度 | ⭐⭐☆☆☆ |
+| 首次讲解 | [第八章](../docs/02-learning-from-errors/02-04-attention.md#transformer) |
 | 相关词 | [注意力](#term-attention) |
 
 
@@ -1785,6 +1833,7 @@
 | 一句话 | 在本书的数值例子中，按约定的坐标顺序写下的一组数，可逐项参与运算。 |
 | 小白类比 | 把人物卡按同一表头抄成三个数；没有表头就很难认出每个数指什么。 |
 | 难度 | ⭐⭐☆☆☆ |
+| 首次讲解 | [第七章](../docs/02-learning-from-errors/02-03-layers.md#vector) |
 | 相关词 | [特征](#term-feature) |
 
 <a id="term-validation-set"></a>
@@ -1873,11 +1922,11 @@
 按你想问的问题找词：
 
 - **基础**　[人工智能](#term-ai)　[专家系统](#term-expert-system)　[机器学习](#term-machine-learning)　[深度学习](#term-deep-learning)　[数据集](#term-dataset)　[样本](#term-example)　[特征](#term-feature)　[标签](#term-label)　[训练](#term-training)　[推理](#term-inference)　[训练集](#term-training-set)　[验证集](#term-validation-set)　[测试集](#term-test-set)　[数据泄漏](#term-data-leakage)
-- **[模型](#term-model)**　[模型](#term-model)　[参数](#term-parameter)　[超参数](#term-hyperparameter)　[神经网络](#term-neural-network)　[损失函数](#term-loss-function)　[梯度](#term-gradient)　[梯度下降](#term-gradient-descent)　[学习率](#term-learning-rate)　[批次](#term-batch)　[训练轮次](#term-epoch)　[欠拟合](#term-underfitting)　[过拟合](#term-overfitting)　[泛化](#term-generalization)
+- **[模型](#term-model)**　[模型](#term-model)　[参数](#term-parameter)　[超参数](#term-hyperparameter)　[神经网络](#term-neural-network)　[损失函数](#term-loss-function)　[损失](#term-loss)　[梯度](#term-gradient)　[梯度下降](#term-gradient-descent)　[学习率](#term-learning-rate)　[批次](#term-batch)　[训练轮次](#term-epoch)　[欠拟合](#term-underfitting)　[过拟合](#term-overfitting)　[泛化](#term-generalization)
 - **编程工具**　[NumPy 数值计算库](#term-numpy)　[PyTorch 计算框架](#term-pytorch)　[张量](#term-tensor)　[自动求导](#term-automatic-differentiation)　[Python 编程语言](#term-python)　[解释器](#term-interpreter)　[循环](#term-loop)
 - **计算硬件**　[中央处理器](#term-cpu)　[显存](#term-video-memory)　[内存带宽](#term-memory-bandwidth)
 - **序列与查找**　[解码器](#term-decoder)　[软最大函数](#term-softmax)　[循环神经网络](#term-rnn)　[隐藏状态](#term-hidden-state)　[长短期记忆网络](#term-lstm)　[查询向量](#term-query-vector)　[键向量](#term-key-vector)　[值向量](#term-value-vector)　[自注意力](#term-self-attention)　[交叉注意力](#term-cross-attention)　[残差连接](#term-residual-connection)　[层归一化](#term-layer-normalization)
-- **网络结构**　[卷积核](#term-convolution-kernel)　[特征图](#term-feature-map)　[卷积神经网络](#term-cnn)　[互相关](#term-cross-correlation)　[正则化](#term-regularization)　[归一化](#term-normalization)　[标准化](#term-standardization)　[反向传播](#term-backpropagation)　[链式法则](#term-chain-rule)　[激活函数](#term-activation-function)　[整流线性单元](#term-relu)　[人工神经元](#term-artificial-neuron)　[权重](#term-weight)　[偏置](#term-bias)　[隐藏层](#term-hidden-layer)
+- **网络结构**　[卷积核](#term-convolution-kernel)　[特征图](#term-feature-map)　[卷积神经网络](#term-cnn)　[互相关](#term-cross-correlation)　[正则化](#term-regularization)　[归一化](#term-normalization)　[标准化](#term-standardization)　[反向传播](#term-backpropagation)　[链式法则](#term-chain-rule)　[激活函数](#term-activation-function)　[整流线性单元](#term-relu)　[人工神经元](#term-artificial-neuron)　[权重](#term-weight)　[偏置](#term-bias)　[隐藏层](#term-hidden-layer)　[网络层](#term-layer)
 - **数学工具**　[概率](#term-probability)　[概率分布](#term-probability-distribution)　[条件概率](#term-conditional-probability)　[导数](#term-derivative)　[偏导数](#term-partial-derivative)　[矩阵](#term-matrix)　[矩阵乘法](#term-matrix-multiplication)　[向量](#term-vector)　[欧氏距离](#term-euclidean-distance)
 - **分类结果**　[准确率](#term-accuracy)　[精确率](#term-precision)　[召回率](#term-recall)
 - **学习方式**　[监督学习](#term-supervised-learning)　[无监督学习](#term-unsupervised-learning)　[自监督学习](#term-self-supervised-learning)　[强化学习](#term-reinforcement-learning)

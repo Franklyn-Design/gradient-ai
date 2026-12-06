@@ -10,7 +10,7 @@ def read_part(browser, base, language):
     english = language == "en"
     try:
         page.goto(f"{base}/{language}/")
-        expect(page.locator("#parts .rows a")).to_have_count(4)
+        expect(page.locator("#parts .rows a").nth(3)).to_be_attached()
         page.locator("#start").click()
         article = page.locator("#article")
         expect(article.locator("h1")).to_contain_text("Preface" if english else "前言")
@@ -40,7 +40,7 @@ def read_part(browser, base, language):
                     groups.nth(i).locator("button").nth(answer).click()
                     expect(lab.locator("[aria-live]").nth(i)).to_contain_text("Agreed." if english else "判断一致。")
             assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
-        expect(article.locator(".chapter-end [rel=next]")).to_have_count(0)
+        expect(article.locator(".chapter-end [rel=next]")).to_have_count(1)
         page.locator("#edition-switch").click()
         expect(article.locator("h1")).to_contain_text("第 4 章" if english else "Chapter 4")
         article.locator(".chapter-end [rel=prev]").click()

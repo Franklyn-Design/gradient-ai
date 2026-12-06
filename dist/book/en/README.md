@@ -4,11 +4,11 @@
 
 [Visit the website](https://gradient.franklyn.design/en/) · [English glossary](appendix/glossary.md)
 
-Conceived and planned by Franklyn · Written by Google Gemini · Edited and translated by OpenAI Codex
+Concept and book direction by Franklyn · Editorial and website lead: OpenAI Codex · Outline by Anthropic Claude · Drafted in Google Antigravity with Gemini
 
 [Preface · Four questions about a lease](docs/opening/preface.md)
 
-**Edition length** · 4 chapters · 9,575 words
+**Edition length** · 8 chapters · 18,826 words
 
 ## Part I · Finish the sentence
 
@@ -20,3 +20,12 @@ Start by completing a sentence, then change the way the next piece is picked. By
 | [Chapter 2 · Why do I get different answers to the same question?](docs/01-continuations/01-02-sampling.md) | What changes when you ask again? | 1,963 |
 | [Chapter 3 · What a Model Sees When It Reads](docs/01-continuations/01-03-tokens.md) | What pieces of text does the model receive? | 3,324 |
 | [Chapter 4 · How can it sound so sure and still be wrong?](docs/01-continuations/01-04-hallucinations.md) | How can you verify a convincing citation? | 2,620 |
+
+## Part II · Learning from small corrections
+
+| Chapter | Question | Words |
+|---|---|---:|
+| [Chapter 5 · Learn to judge a review without writing every rule](docs/02-learning-from-errors/02-01-learning.md) | How can a few adjustable numbers help classify a review? | 2,008 |
+| [Chapter 6 · A small step toward a smaller error](docs/02-learning-from-errors/02-02-gradient.md) | Which direction should a setting move, and how far? | 2,010 |
+| [Chapter 7 · Why “not bad” needs another layer](docs/02-learning-from-errors/02-03-layers.md) | What makes “not bad” hard for a simple scoring rule? | 2,532 |
+| [Chapter 8 · The answer is already on the page](docs/02-learning-from-errors/02-04-attention.md) | How can the next piece of text supply the answer to a practice question? | 2,701 |
