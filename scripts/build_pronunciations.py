@@ -14,6 +14,7 @@ READINGS = {
     "GPU": "G P U", "LLM": "L L M", "LSTM": "L S T M", "ML": "M L",
     "MoE": "M O E", "RNN": "R N N", "RAG": "rag", "Open Source AI": "open source A I",
     "NumPy": "numb pie", "PyTorch": "pie torch", "Softmax": "soft max",
+    "RLHF": "R L H F",
     "Backpropagation": "back propagation", "Reranking": "ree ranking",
 }
 
