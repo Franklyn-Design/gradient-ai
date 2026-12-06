@@ -8,7 +8,7 @@ Concept and book direction by Franklyn · Editorial and website lead: OpenAI Cod
 
 [Preface · Four questions about a lease](docs/opening/preface.md)
 
-**Edition length** · 15 chapters · 34,539 words
+**Edition length** · 17 chapters · 38,721 words
 
 ## Part I · Finish the sentence
 
@@ -46,3 +46,10 @@ Start by completing a sentence, then change the way the next piece is picked. By
 | [Chapter 13 · Look it up first: retrieval, web search, and citations](docs/04-information/04-02-retrieval.md) | Does the source actually support the claim? | 2,166 |
 | [Chapter 14 · What does it take for a model to learn something?](docs/04-information/04-03-memory.md) | What can explain a preference carrying into the next chat? | 2,479 |
 | [Chapter 15 · When the assistant starts doing things](docs/04-information/04-04-tools.md) | What did the tool do, and what still needs your approval? | 2,519 |
+
+## Part V · Beyond text (optional)
+
+| Chapter | Question | Words |
+|---|---|---:|
+| [Chapter 16 · The sentence nobody said: seeing pictures and transcribing speech](docs/05-media/05-01-multimodal.md) | What changes when the input is a picture or a recording? | 2,184 |
+| [Chapter 17 · How a picture can grow out of noise](docs/05-media/05-02-image-generation.md) | What changes when you start with a different noise pattern? | 1,998 |

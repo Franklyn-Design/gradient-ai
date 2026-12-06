@@ -182,6 +182,13 @@ export async function mountPractice(article, path) {
     }
     return;
   }
+  if (path.startsWith("docs/05-media/")) {
+    if (path === "docs/05-media/05-02-image-generation.md") {
+      const {mountDenoising} = await import("./book/assets/reading-labs/part-five.js");
+      if (article.isConnected) mountDenoising(article, en);
+    }
+    return;
+  }
   if (path === "docs/00-guide/00-03-self-check.md") return mountQuiz(article, en);
   const id = path.match(/^docs\/[^/]+\/(\d\d-\d\d)-/)?.[1];
   if (!id) return;

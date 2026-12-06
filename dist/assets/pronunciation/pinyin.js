@@ -1,5 +1,9 @@
 // Mandarin memory aids for the Chinese glossary, keyed by the original pronunciation hint.
 const hints = {
+  "兰德姆·西德": "lán dé mǔ · xī dé",
+  "迪菲尤任·莫德尔": "dí fēi yóu rèn · mò dé ěr",
+  "伊米奇·杰讷雷申": "yī mǐ qí · jié nè léi shēn",
+  "斯皮奇·雷克格尼申": "sī pí qí · léi kè gé ní shēn",
   "普朗普特·因杰克申": "pǔ lǎng pǔ tè · yīn jié kè shēn",
   "霍斯特·普罗格拉姆": "huò sī tè · pǔ luó gé lā mǔ",
   "梅默里·菲彻": "méi mò lǐ · fēi chè",
