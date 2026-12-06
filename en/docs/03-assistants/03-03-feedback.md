@@ -76,4 +76,4 @@ The lease from the preface now looks like a different puzzle. During ordinary ge
 
 Getting a sentence right leaves open the question of where it came from. Part IV will put the evidence out on the table. Which pieces did the model acquire during training? Which arrived with the present conversation? Which did the application fetch from a file, a website or a record it kept elsewhere?
 
-[Contents](../../README.md) · [Glossary](../../appendix/glossary.md) · [← Previous](03-02-instructions.md)
+[Contents](../../README.md) · [Glossary](../../appendix/glossary.md) · [← Previous](03-02-instructions.md) · [Next →](../04-information/04-01-context.md)
