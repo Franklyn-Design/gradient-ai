@@ -4,11 +4,11 @@
 
 [打开网站](https://gradient.franklyn.design/zh-cn/) · [术语词典](appendix/glossary.md)
 
-Franklyn 发起与策划 · Google Gemini 撰稿 · OpenAI Codex 编译与审校
+Franklyn 发起与全书策划 · OpenAI Codex 编译审校与网站统筹 · Anthropic Claude 全书大纲 · 在 Google Antigravity 中使用 Gemini 撰稿
 
 [前言　一份租房合同引出的四个疑问](docs/opening/preface.md)
 
-**本版篇幅**　1 部 · 4 章 · 正文约 1.6 万字（仅计汉字）
+**本版篇幅**　2 部 · 8 章 · 正文约 3.1 万字（仅计汉字）
 
 ## 第一部　接下半句
 
@@ -20,3 +20,12 @@ Franklyn 发起与策划 · Google Gemini 撰稿 · OpenAI Codex 编译与审校
 | [第 2 章　同一个问题，为什么两次回答不一样？](docs/01-continuations/01-02-sampling.md) | 同一句话问两遍，为什么答案会变？ | 3,139 |
 | [第 3 章　它眼里没有“字”：词元](docs/01-continuations/01-03-tokens.md) | 输入一句话，机器究竟收到哪些片段？ | 5,126 |
 | [第 4 章　说得头头是道，为什么还会错？](docs/01-continuations/01-04-hallucinations.md) | 回答有作者、有书名，怎样核实出处？ | 3,928 |
+
+## 第二部　千万次小小的纠错
+
+| 章节 | 问题 | 字数 |
+|---|---|---:|
+| [第 5 章　不写规则，也能学会判断](docs/02-learning-from-errors/02-01-learning.md) | 几个能调的数字，怎么用来给评论打分？ | 3,007 |
+| [第 6 章　往错得更少的方向挪一小步：梯度](docs/02-learning-from-errors/02-02-gradient.md) | 该向哪边调，又该调多少？ | 2,800 |
+| [第 7 章　一层一层叠起来：为什么“不难吃”难倒了简单模型](docs/02-learning-from-errors/02-03-layers.md) | “不好吃”和“不难吃”为什么会难倒一道加法题？ | 4,922 |
+| [第 8 章　答案就在下一页：让文字自己给自己出题](docs/02-learning-from-errors/02-04-attention.md) | 遮住后半句话，现成的文字怎么就有了答案？ | 4,204 |
