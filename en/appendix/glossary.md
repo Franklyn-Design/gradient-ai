@@ -506,6 +506,21 @@ Browse by initial letter, or search for an English or Chinese name. Capital lett
 | Related terms | [Inference](#term-inference) |
 
 
+<a id="term-diffusion-model"></a>
+### Diffusion Model
+
+| Field | Details |
+|---|---|
+| Full name | Diffusion Model |
+| Chinese term | 扩散模型 |
+| Pronunciation | /dɪˈfjuʒən ˈmɑdəl/ (dih-FYOO-zhun MOD-uhl). |
+| Also called | Diffusion model |
+| In plain language | A [model](#term-model) that learns to reverse a process of adding noise. In the chapter’s image example, it starts with random noise and takes guided denoising steps to form a picture. |
+| An everyday example | In one image sequence, early steps may show broad patches of color. Window frames, ears and fur markings appear as the steps continue. |
+| Difficulty | ⭐⭐⭐☆☆ |
+| First explained | [Chapter 17](../docs/05-media/05-02-image-generation.md#diffusion-model) |
+| Related terms | [Image Generation](#term-image-generation) · [Random Seed](#term-random-seed) |
+
 <a id="letter-e"></a>
 ## E
 
@@ -870,6 +885,21 @@ Browse by initial letter, or search for an English or Chinese name. Capital lett
 | First explained | [Chapter 10](../docs/03-assistants/03-02-instructions.md#instruction-tuning) |
 | Related terms | [Fine-tuning](#term-fine-tuning) · [Base Model](#term-base-model) |
 
+<a id="term-image-generation"></a>
+### Image Generation
+
+| Field | Details |
+|---|---|
+| Full name | Image Generation |
+| Chinese term | 图像生成 |
+| Pronunciation | /ˈɪmɪdʒ ˌdʒɛnəˈreɪʃən/ (IM-ij jen-uh-RAY-shun). |
+| Also called | Image synthesis |
+| In plain language | Producing an image with a [model](#term-model). A description or a reference picture can guide what appears in it. |
+| An everyday example | Two pictures can both fit “a ginger cat on a windowsill”. One may show the cat curled up and the other sitting upright. |
+| Difficulty | ⭐⭐☆☆☆ |
+| First explained | [Chapter 17](../docs/05-media/05-02-image-generation.md#image-generation) |
+| Related terms | [Diffusion Model](#term-diffusion-model) · [Random Seed](#term-random-seed) |
+
 <a id="letter-k"></a>
 ## K
 
@@ -1205,6 +1235,7 @@ Browse by initial letter, or search for an English or Chinese name. Capital lett
 | In plain language | Working with more than one kind of information, such as text and images. The accepted input types and possible output types depend on the system. |
 | An everyday example | A librarian reads an email and also studies the floor plan attached to it. |
 | Difficulty | ⭐⭐☆☆☆ |
+| First explained | [Chapter 16](../docs/05-media/05-01-multimodal.md#multimodal) |
 | Related terms | [Model](#term-model) |
 
 
@@ -1683,6 +1714,21 @@ Browse by initial letter, or search for an English or Chinese name. Capital lett
 | First explained | [Chapter 11](../docs/03-assistants/03-03-feedback.md#rlhf) |
 | Related terms | [Reinforcement Learning](#term-reinforcement-learning) · [Reward Model](#term-reward-model) |
 
+<a id="term-random-seed"></a>
+### Random Seed
+
+| Field | Details |
+|---|---|
+| Full name | Random Seed |
+| Chinese term | 随机种子 |
+| Pronunciation | /ˈrændəm sid/ (RAN-dum seed). |
+| Also called | Random seed |
+| In plain language | A value that initializes a pseudorandom number generator. Holding it fixed helps reproduce the same sequence of numbers. Reproducing the picture also depends on the [model](#term-model), settings and computation. |
+| An everyday example | Change the starting number from 7 to 8 in the same demonstration. The opening noise pattern changes and the cat may end up in a different pose. |
+| Difficulty | ⭐⭐☆☆☆ |
+| First explained | [Chapter 17](../docs/05-media/05-02-image-generation.md#random-seed) |
+| Related terms | [Diffusion Model](#term-diffusion-model) · [Sampling](#term-sampling) |
+
 <a id="letter-s"></a>
 ## S
 
@@ -1818,6 +1864,21 @@ Browse by initial letter, or search for an English or Chinese name. Capital lett
 | Difficulty | ⭐⭐⭐☆☆ |
 | First explained | [Chapter 11](../docs/03-assistants/03-03-feedback.md#sycophancy) |
 | Related terms | [Alignment](#term-alignment) · [Hallucination](#term-hallucination) |
+
+<a id="term-speech-recognition"></a>
+### Speech Recognition
+
+| Field | Details |
+|---|---|
+| Full name | Speech Recognition |
+| Chinese term | 语音识别 |
+| Pronunciation | /spitʃ ˌrɛkəɡˈnɪʃən/ (speech rek-ug-NISH-un). |
+| Also called | Automatic speech recognition (ASR) |
+| In plain language | Inferring which words were spoken from an audio signal and producing a written transcript. Names, similar sounds and background noise can affect the result. |
+| An everyday example | A meeting recording mentions a colleague named “Clare”, but the transcript spells it “Claire”. A participant list can settle the spelling. |
+| Difficulty | ⭐⭐☆☆☆ |
+| First explained | [Chapter 16](../docs/05-media/05-01-multimodal.md#speech-recognition) |
+| Related terms | [Multimodal](#term-multimodal) · [Hallucination](#term-hallucination) |
 
 <a id="letter-t"></a>
 ## T
@@ -2151,7 +2212,7 @@ Find a familiar Chinese name under the topic that fits your question.
 - **Ways to learn** [Supervised Learning (监督学习)](#term-supervised-learning) · [Unsupervised Learning (无监督学习)](#term-unsupervised-learning) · [Self-Supervised Learning (自监督学习)](#term-self-supervised-learning) · [Reinforcement Learning (强化学习)](#term-reinforcement-learning)
 - **Language** [Large Model (大模型)](#term-large-model) · [Language Model (语言模型)](#term-language-model) · [Token (词元)](#term-token) · [Vocabulary (词表)](#term-vocabulary) · [Byte-Pair Encoding (字节对编码)](#term-byte-pair-encoding) · [Tokenizer (分词器)](#term-tokenizer) · [Embedding (嵌入)](#term-embedding) · [Attention (注意力)](#term-attention) · [Transformer (Transformer 架构)](#term-transformer) · [Context Window (上下文窗口)](#term-context-window) · [Context (上下文)](#term-context) · [Memory Feature (记忆功能)](#term-memory-feature) · [Pretraining (预训练)](#term-pretraining) · [Knowledge Cutoff (知识截止)](#term-knowledge-cutoff) · [Base Model (基础模型)](#term-base-model) · [Scaling Laws (规模定律)](#term-scaling-laws) · [Emergence (涌现)](#term-emergence) · [Fine-tuning (微调)](#term-fine-tuning) · [Instruction Tuning (指令微调)](#term-instruction-tuning) · [Decoding (解码)](#term-decoding) · [Generation (文本生成)](#term-generation) · [Sampling (采样)](#term-sampling) · [Temperature (温度)](#term-temperature)
 - **Applications** [Prompt (提示词)](#term-prompt) · [System Prompt (系统提示词)](#term-system-prompt) · [Prompt Injection (提示词注入)](#term-prompt-injection) · [API (应用程序编程接口)](#term-api) · [RAG (检索增强生成)](#term-rag) · [Chunking (切块)](#term-chunking) · [Retrieval (检索)](#term-retrieval) · [Citation (引用)](#term-citation) · [Vector Database (向量数据库)](#term-vector-database) · [Reranking (重排)](#term-reranking) · [Hallucination (幻觉)](#term-hallucination) · [Tool Calling (工具调用)](#term-tool-calling) · [Host Program (宿主程序)](#term-host-program) · [Agent (智能体)](#term-agent) · [Workflow (工作流)](#term-workflow) · [Evaluation Set (评测集)](#term-evaluation-set)
-- **Industry terms** [Model Card (模型卡)](#term-model-card) · [LLM (大语言模型)](#term-llm) · [Parameter Count (参数量)](#term-parameter-count) · [Open Weights (开放权重)](#term-open-weights) · [Open Source AI (开源人工智能)](#term-open-source-ai) · [Multimodal (多模态)](#term-multimodal) · [MoE (混合专家模型)](#term-moe) · [Quantization (量化)](#term-quantization) · [GPU (图形处理器)](#term-gpu) · [Latency (延迟)](#term-latency) · [Throughput (吞吐量)](#term-throughput) · [Benchmark (基准测试)](#term-benchmark) · [Deployment (部署)](#term-deployment) · [Alignment (对齐)](#term-alignment) · [Reward Model (奖励模型)](#term-reward-model) · [RLHF (基于人类反馈的强化学习)](#term-rlhf) · [Sycophancy (谄媚)](#term-sycophancy)
+- **Industry terms** [Model Card (模型卡)](#term-model-card) · [LLM (大语言模型)](#term-llm) · [Parameter Count (参数量)](#term-parameter-count) · [Open Weights (开放权重)](#term-open-weights) · [Open Source AI (开源人工智能)](#term-open-source-ai) · [Multimodal (多模态)](#term-multimodal) · [Image Generation (图像生成)](#term-image-generation) · [Diffusion Model (扩散模型)](#term-diffusion-model) · [Random Seed (随机种子)](#term-random-seed) · [Speech Recognition (语音识别)](#term-speech-recognition) · [MoE (混合专家模型)](#term-moe) · [Quantization (量化)](#term-quantization) · [GPU (图形处理器)](#term-gpu) · [Latency (延迟)](#term-latency) · [Throughput (吞吐量)](#term-throughput) · [Benchmark (基准测试)](#term-benchmark) · [Deployment (部署)](#term-deployment) · [Alignment (对齐)](#term-alignment) · [Reward Model (奖励模型)](#term-reward-model) · [RLHF (基于人类反馈的强化学习)](#term-rlhf) · [Sycophancy (谄媚)](#term-sycophancy)
 
 ## Further reading
 

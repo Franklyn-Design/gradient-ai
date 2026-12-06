@@ -1,0 +1,24 @@
+{
+  "files": {
+    "README.md": "04e0c7965a261ac2ce368662c4b001db955ef5b44aa247d5b69958b0f1d2cf67",
+    "appendix/glossary.md": "19fef62df26ce036b1b9a86b39f75baa1f96fefea5bccdd597ba174042d7905c",
+    "assets/reading-labs/denoising-frames.js": "81ab73bc8e848cede4ffa7a242508986bce682f74ed2ac872e329426dd203efa",
+    "assets/reading-labs/part-five.js": "b9234edb6b196aa9296fc9274ed1fa54ce70a91cd349b8b8707070554e208c6c",
+    "docs/04-information/04-04-tools.md": "6ffc9997a403b2124d5c8776077e428b49be9de6656045dd6e91cf65498a4d1a",
+    "docs/05-media/05-01-multimodal.md": "78b20d08cf3c6eb2f344c3d707411ebe497d2d42b9a7193ba6aa70a2b1eb4239",
+    "docs/05-media/05-02-image-generation.md": "3868c43455b524500b1435763df633f2a89327a552914bbebf6587b5142ddb99",
+    "docs/05-media/denoising-steps.png": "4fbd28406eb0333784773afd7ba9a013953d1cea679c631ffcd127a18357bbfd",
+    "docs/05-media/vision-inputs.png": "457ee2f0ff184af6fca1eaeaf37f1b01beb49b939d18c9d9c8c16f5a63062f64",
+    "docs/opening/preface.md": "80099b451137726e81a7df69081a1109b48b8a0666b9ba623bbc97bba752464f",
+    "en/README.md": "30bbd2d7b26ead569319e278a7d265ca7a08a8218b5e9dc25a7aa5fcbac43363",
+    "en/appendix/glossary.md": "b5f5720c467efc42fefdf5eae6c2996f3a01966d218feb605ed76b3c7ae41f75",
+    "en/assets/reading-labs/part-five.js": "d960634a3338a4fcbf0ed23627b73e7fe46f741448b61dbe76349c1445940abb",
+    "en/docs/04-information/04-04-tools.md": "7e281c4e134e7a72229def093db58dc65a56f46b3380e70a2ed8ab9af070202c",
+    "en/docs/05-media/05-01-multimodal.md": "97dc76490252fbb44548e1d1937e1fd000ce3c9bdb4fd40d925c3c33f7821290",
+    "en/docs/05-media/05-02-image-generation.md": "5f405626ab39b7399dd9023e4d5274d7bf3666043b3ae952a6b6d1ee20f888fa",
+    "en/docs/05-media/denoising-steps.png": "4fbd28406eb0333784773afd7ba9a013953d1cea679c631ffcd127a18357bbfd",
+    "en/docs/05-media/vision-inputs.png": "457ee2f0ff184af6fca1eaeaf37f1b01beb49b939d18c9d9c8c16f5a63062f64",
+    "en/docs/opening/preface.md": "026b48cd5eec6cd562e5747b00261a1a99dc8d3b3e4b7cfe8cfc1d9fbddebc43"
+  },
+  "version": "f8d7363c6cf159414d68c6e9911552fcfbbe8642290987fa1eb4e3e8e03eb1df"
+}

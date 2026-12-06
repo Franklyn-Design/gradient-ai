@@ -97,4 +97,4 @@
 - [OWASP，LLM01:2025 提示词注入风险与防护](https://genai.owasp.org/llmrisk/llm01-prompt-injection/)
 - [Greshake 等，2023 年外部资料影响集成应用的研究](https://arxiv.org/abs/2302.12173)
 
-[目录](../../README.md) · [词典](../../appendix/glossary.md) · [← 上一篇](04-03-memory.md)
+[目录](../../README.md) · [词典](../../appendix/glossary.md) · [← 上一篇](04-03-memory.md) · [下一章 →](../05-media/05-01-multimodal.md)

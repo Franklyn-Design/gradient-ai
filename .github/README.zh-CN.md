@@ -34,3 +34,8 @@ Franklyn 发起与全书策划 · OpenAI Codex 编译审校与网站统筹 · An
 13. [第 13 章　先查再答：检索、联网和引用](../docs/04-information/04-02-retrieval.md)
 14. [第 14 章　什么才算真的“学会”：微调、记忆功能，和三个存放信息的地方](../docs/04-information/04-03-memory.md)
 15. [第 15 章　它开始动手了：工具调用与智能体](../docs/04-information/04-04-tools.md)
+
+## 第五部　不只是文字（选读）
+
+16. [第 16 章　会议里没人说的那句话：看图、听写与多模态](../docs/05-media/05-01-multimodal.md)
+17. [第 17 章　从一片噪点里画出一张图](../docs/05-media/05-02-image-generation.md)
