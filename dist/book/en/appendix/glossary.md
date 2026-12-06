@@ -108,6 +108,7 @@ Browse by initial letter, or search for an English or Chinese name. Capital lett
 | In plain language | A system that observes its environment and chooses and carries out actions to reach a goal. An email assistant might choose to check a calendar or use a tool to send a message. |
 | An everyday example | A librarian booking a room for a book club checks the schedule. If there’s a conflict, she checks another date. |
 | Difficulty | ⭐⭐☆☆☆ |
+| First explained | [Chapter 15](../docs/04-information/04-04-tools.md#agent) |
 | Related terms | [Attention](#term-attention) |
 
 
@@ -346,7 +347,7 @@ Browse by initial letter, or search for an English or Chinese name. Capital lett
 | Chinese term | 切块 (文档分块) |
 | Pronunciation | /ˈtʃʌŋkɪŋ/ (approximately “CHUNK-ing”). |
 | Also called | document chunking |
-| In plain language | Splitting long material into pieces that are easy to store, retrieve, and cite while keeping enough context to understand them. |
+| In plain language | Splitting long material into pieces that are easy to store, retrieve, and cite while keeping enough [context](#term-context) to understand them. |
 | An everyday example | When indexing a handbook on cards, try to fit a refund rule and its exceptions on the same card. |
 | Difficulty | ⭐⭐☆☆☆ |
 | Related terms | [Dataset](#term-dataset) |
@@ -364,8 +365,39 @@ Browse by initial letter, or search for an English or Chinese name. Capital lett
 | In plain language | The amount of text a system can handle at once, usually measured in [tokens](#term-token). How the input and output share that allowance depends on the system. |
 | An everyday example | Only so many pages fit on your desk at once, and you may need space for writing the answer too. |
 | Difficulty | ⭐⭐☆☆☆ |
+| First explained | [Chapter 12](../docs/04-information/04-01-context.md#context-window) |
 | Related terms | [Token](#term-token) |
 
+
+<a id="term-context"></a>
+### Context
+
+| Field | Details |
+|---|---|
+| Full name | Context |
+| Chinese term | 上下文 |
+| Pronunciation | /ˈkɑntɛkst/ (KON-tekst). |
+| Also called | Context |
+| In plain language | Surrounding information that gives words their meaning. For a [model](#term-model) making a prediction, this can include the current request, earlier messages and material supplied for this answer. |
+| An everyday example | When someone asks “What was that address?”, the earlier letter is available for reference if it is still on the desk. |
+| Difficulty | ⭐☆☆☆☆ |
+| First explained | [Chapter 12](../docs/04-information/04-01-context.md#context) |
+| Related terms | [Context Window](#term-context-window) · [Prompt](#term-prompt) |
+
+<a id="term-citation"></a>
+### Citation
+
+| Field | Details |
+|---|---|
+| Full name | Citation |
+| Chinese term | 引用 |
+| Pronunciation | /saɪˈteɪʃən/ (sye-TAY-shun). |
+| Also called | Source citation |
+| In plain language | A reference that points readers to the stated source for a claim, such as a link or a book and page number. Checking the passage shows whether it supports the claim. |
+| An everyday example | The answer says “one month’s deposit (lease, clause 3)”. Open clause 3 to check the amount and which lease terms it applies to. |
+| Difficulty | ⭐☆☆☆☆ |
+| First explained | [Chapter 13](../docs/04-information/04-02-retrieval.md#citation) |
+| Related terms | [Retrieval](#term-retrieval) · [RAG](#term-rag) |
 
 <a id="letter-d"></a>
 ## D
@@ -775,6 +807,21 @@ Browse by initial letter, or search for an English or Chinese name. Capital lett
 | Related terms | [Parameter](#term-parameter) |
 
 
+<a id="term-host-program"></a>
+### Host Program
+
+| Field | Details |
+|---|---|
+| Full name | Host Program |
+| Chinese term | 宿主程序 |
+| Pronunciation | /hoʊst ˈproʊɡræm/ (hohst PROH-gram). |
+| Also called | Host application |
+| In plain language | The application that connects a [model](#term-model) to external tools. It checks the request, permissions and inputs, decides whether an action can run and returns the result. |
+| An everyday example | The assistant supplies an arithmetic expression. The application checks the format, sends it to a calculator and passes the number back. |
+| Difficulty | ⭐⭐☆☆☆ |
+| First explained | [Chapter 15](../docs/04-information/04-04-tools.md#tool-calling) |
+| Related terms | [Tool Calling](#term-tool-calling) · [Agent](#term-agent) |
+
 <a id="letter-i"></a>
 ## I
 
@@ -801,7 +848,7 @@ Browse by initial letter, or search for an English or Chinese name. Capital lett
 | Chinese term | 推理 |
 | Pronunciation | /ˈɪnfərəns/ (approximately “IN-fur-uns”). |
 | Also called | Inference |
-| In plain language | Using a trained [model](#term-model) to produce a result for an input. The word can also refer to logical reasoning, so its meaning depends on context. |
+| In plain language | Using a trained [model](#term-model) to produce a result for an input. The word can also refer to logical reasoning, so its meaning depends on [context](#term-context). |
 | An everyday example | Apply the sorting method you practiced to the letters that arrived today. |
 | Difficulty | ⭐☆☆☆☆ |
 | First explained | [Chapter 8](../docs/02-learning-from-errors/02-04-attention.md#inference) |
@@ -840,6 +887,21 @@ Browse by initial letter, or search for an English or Chinese name. Capital lett
 | Difficulty | ⭐⭐⭐☆☆ |
 | Related terms | [Query Vector](#term-query-vector) |
 
+
+<a id="term-knowledge-cutoff"></a>
+### Knowledge Cutoff
+
+| Field | Details |
+|---|---|
+| Full name | Knowledge Cutoff |
+| Chinese term | 知识截止 |
+| Pronunciation | /ˈnɑlɪdʒ ˈkʌtɔf/ (NOL-ij KUT-awf). |
+| Also called | Knowledge cutoff date |
+| In plain language | A stated time boundary for the material covered in a [model](#term-model)’s [training](#term-training). Coverage of events before that date can still be incomplete. |
+| An everyday example | A guide compiled last year may miss a station’s move this spring. A recent announcement can supply the new address. |
+| Difficulty | ⭐⭐☆☆☆ |
+| First explained | [Chapter 13](../docs/04-information/04-02-retrieval.md#knowledge-cutoff) |
+| Related terms | [Pretraining](#term-pretraining) · [Retrieval](#term-retrieval) |
 
 <a id="letter-l"></a>
 ## L
@@ -1146,6 +1208,21 @@ Browse by initial letter, or search for an English or Chinese name. Capital lett
 | Related terms | [Model](#term-model) |
 
 
+<a id="term-memory-feature"></a>
+### Memory Feature
+
+| Field | Details |
+|---|---|
+| Full name | Memory Feature |
+| Chinese term | 记忆功能 |
+| Pronunciation | /ˈmɛməri ˈfitʃɚ/ (MEM-uh-ree FEE-chur). |
+| Also called | Product memory |
+| In plain language | A product feature that saves or selects information about a user for use in later conversations. What it keeps and when it recalls it depend on the product and its settings. |
+| An everyday example | In a new conversation, the assistant still gives you a recipe in metric units. The service may have supplied a preference it saved earlier. |
+| Difficulty | ⭐⭐☆☆☆ |
+| First explained | [Chapter 14](../docs/04-information/04-03-memory.md#memory-feature) |
+| Related terms | [Context](#term-context) · [Fine-tuning](#term-fine-tuning) |
+
 <a id="letter-n"></a>
 ## N
 
@@ -1392,6 +1469,21 @@ Browse by initial letter, or search for an English or Chinese name. Capital lett
 | Related terms | [Language Model](#term-language-model) |
 
 
+<a id="term-prompt-injection"></a>
+### Prompt Injection
+
+| Field | Details |
+|---|---|
+| Full name | Prompt Injection |
+| Chinese term | 提示词注入 |
+| Pronunciation | /prɑmpt ɪnˈdʒɛkʃən/ (prompt in-JEK-shun). |
+| Also called | Prompt injection |
+| In plain language | Untrusted text that tries to steer a [model](#term-model) away from its intended task. It can arrive indirectly through a document or webpage when the assistant treats the material as instructions. |
+| An everyday example | During a lease review, text inside an attachment may try to change the assignment. The application should treat the attachment as material for review and enforce permissions on external actions. |
+| Difficulty | ⭐⭐⭐☆☆ |
+| First explained | [Chapter 15](../docs/04-information/04-04-tools.md#prompt-injection) |
+| Related terms | [System Prompt](#term-system-prompt) · [Host Program](#term-host-program) |
+
 <a id="letter-q"></a>
 ## Q
 
@@ -1526,6 +1618,7 @@ Browse by initial letter, or search for an English or Chinese name. Capital lett
 | In plain language | Retrieve material relevant to a question, then give both the material and the question to a generative [model](#term-model) to produce an answer. |
 | An everyday example | It’s an open-book question about library rules. Find the page on refunds, then write a reply using the wording of the rule. |
 | Difficulty | ⭐⭐☆☆☆ |
+| First explained | [Chapter 13](../docs/04-information/04-02-retrieval.md#rag) |
 | Related terms | [Language Model](#term-language-model) |
 
 
@@ -1556,6 +1649,7 @@ Browse by initial letter, or search for an English or Chinese name. Capital lett
 | In plain language | Finding items in a collection of material that may be relevant to the current question. |
 | An everyday example | Pull several possibly relevant library policies from the files, then read them individually. |
 | Difficulty | ⭐⭐☆☆☆ |
+| First explained | [Chapter 13](../docs/04-information/04-02-retrieval.md#retrieval) |
 | Related terms | [Dataset](#term-dataset) |
 
 
@@ -1829,9 +1923,10 @@ Browse by initial letter, or search for an English or Chinese name. Capital lett
 | Chinese term | 工具调用 (函数调用) |
 | Pronunciation | /tuːl ˈkɔːlɪŋ/ (approximately “tool KAW-ling”). |
 | Also called | function calling |
-| In plain language | A [model](#term-model) specifies an external function and the inputs it needs. The host program must validate and execute the call to get an actual result. |
+| In plain language | A [model](#term-model) specifies an external function and the inputs it needs. The [host program](#term-host-program) must validate and execute the call to get an actual result. |
 | An everyday example | Filling out a form to check room availability is one step. Someone still has to take the form to the scheduling desk to get an answer. |
 | Difficulty | ⭐⭐☆☆☆ |
+| First explained | [Chapter 15](../docs/04-information/04-04-tools.md#tool-calling) |
 | Related terms | [Application Programming Interface (API)](#term-api) |
 
 
@@ -2054,8 +2149,8 @@ Find a familiar Chinese name under the topic that fits your question.
 - **Mathematical tools** [Probability (概率)](#term-probability) · [Probability Distribution (概率分布)](#term-probability-distribution) · [Conditional Probability (条件概率)](#term-conditional-probability) · [Derivative (导数)](#term-derivative) · [Partial Derivative (偏导数)](#term-partial-derivative) · [Matrix (矩阵)](#term-matrix) · [Matrix Multiplication (矩阵乘法)](#term-matrix-multiplication) · [Vector (向量)](#term-vector) · [Euclidean Distance (欧氏距离)](#term-euclidean-distance)
 - **Classification results** [Accuracy (准确率)](#term-accuracy) · [Precision (精确率)](#term-precision) · [Recall (召回率)](#term-recall)
 - **Ways to learn** [Supervised Learning (监督学习)](#term-supervised-learning) · [Unsupervised Learning (无监督学习)](#term-unsupervised-learning) · [Self-Supervised Learning (自监督学习)](#term-self-supervised-learning) · [Reinforcement Learning (强化学习)](#term-reinforcement-learning)
-- **Language** [Large Model (大模型)](#term-large-model) · [Language Model (语言模型)](#term-language-model) · [Token (词元)](#term-token) · [Vocabulary (词表)](#term-vocabulary) · [Byte-Pair Encoding (字节对编码)](#term-byte-pair-encoding) · [Tokenizer (分词器)](#term-tokenizer) · [Embedding (嵌入)](#term-embedding) · [Attention (注意力)](#term-attention) · [Transformer (Transformer 架构)](#term-transformer) · [Context Window (上下文窗口)](#term-context-window) · [Pretraining (预训练)](#term-pretraining) · [Base Model (基础模型)](#term-base-model) · [Scaling Laws (规模定律)](#term-scaling-laws) · [Emergence (涌现)](#term-emergence) · [Fine-tuning (微调)](#term-fine-tuning) · [Instruction Tuning (指令微调)](#term-instruction-tuning) · [Decoding (解码)](#term-decoding) · [Generation (文本生成)](#term-generation) · [Sampling (采样)](#term-sampling) · [Temperature (温度)](#term-temperature)
-- **Applications** [Prompt (提示词)](#term-prompt) · [System Prompt (系统提示词)](#term-system-prompt) · [API (应用程序编程接口)](#term-api) · [RAG (检索增强生成)](#term-rag) · [Chunking (切块)](#term-chunking) · [Retrieval (检索)](#term-retrieval) · [Vector Database (向量数据库)](#term-vector-database) · [Reranking (重排)](#term-reranking) · [Hallucination (幻觉)](#term-hallucination) · [Tool Calling (工具调用)](#term-tool-calling) · [Agent (智能体)](#term-agent) · [Workflow (工作流)](#term-workflow) · [Evaluation Set (评测集)](#term-evaluation-set)
+- **Language** [Large Model (大模型)](#term-large-model) · [Language Model (语言模型)](#term-language-model) · [Token (词元)](#term-token) · [Vocabulary (词表)](#term-vocabulary) · [Byte-Pair Encoding (字节对编码)](#term-byte-pair-encoding) · [Tokenizer (分词器)](#term-tokenizer) · [Embedding (嵌入)](#term-embedding) · [Attention (注意力)](#term-attention) · [Transformer (Transformer 架构)](#term-transformer) · [Context Window (上下文窗口)](#term-context-window) · [Context (上下文)](#term-context) · [Memory Feature (记忆功能)](#term-memory-feature) · [Pretraining (预训练)](#term-pretraining) · [Knowledge Cutoff (知识截止)](#term-knowledge-cutoff) · [Base Model (基础模型)](#term-base-model) · [Scaling Laws (规模定律)](#term-scaling-laws) · [Emergence (涌现)](#term-emergence) · [Fine-tuning (微调)](#term-fine-tuning) · [Instruction Tuning (指令微调)](#term-instruction-tuning) · [Decoding (解码)](#term-decoding) · [Generation (文本生成)](#term-generation) · [Sampling (采样)](#term-sampling) · [Temperature (温度)](#term-temperature)
+- **Applications** [Prompt (提示词)](#term-prompt) · [System Prompt (系统提示词)](#term-system-prompt) · [Prompt Injection (提示词注入)](#term-prompt-injection) · [API (应用程序编程接口)](#term-api) · [RAG (检索增强生成)](#term-rag) · [Chunking (切块)](#term-chunking) · [Retrieval (检索)](#term-retrieval) · [Citation (引用)](#term-citation) · [Vector Database (向量数据库)](#term-vector-database) · [Reranking (重排)](#term-reranking) · [Hallucination (幻觉)](#term-hallucination) · [Tool Calling (工具调用)](#term-tool-calling) · [Host Program (宿主程序)](#term-host-program) · [Agent (智能体)](#term-agent) · [Workflow (工作流)](#term-workflow) · [Evaluation Set (评测集)](#term-evaluation-set)
 - **Industry terms** [Model Card (模型卡)](#term-model-card) · [LLM (大语言模型)](#term-llm) · [Parameter Count (参数量)](#term-parameter-count) · [Open Weights (开放权重)](#term-open-weights) · [Open Source AI (开源人工智能)](#term-open-source-ai) · [Multimodal (多模态)](#term-multimodal) · [MoE (混合专家模型)](#term-moe) · [Quantization (量化)](#term-quantization) · [GPU (图形处理器)](#term-gpu) · [Latency (延迟)](#term-latency) · [Throughput (吞吐量)](#term-throughput) · [Benchmark (基准测试)](#term-benchmark) · [Deployment (部署)](#term-deployment) · [Alignment (对齐)](#term-alignment) · [Reward Model (奖励模型)](#term-reward-model) · [RLHF (基于人类反馈的强化学习)](#term-rlhf) · [Sycophancy (谄媚)](#term-sycophancy)
 
 ## Further reading

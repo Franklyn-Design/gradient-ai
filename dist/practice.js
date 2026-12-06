@@ -172,6 +172,16 @@ export async function mountPractice(article, path) {
     }
     return;
   }
+  if (path.startsWith("docs/04-information/")) {
+    if (path.endsWith("/04-02-retrieval.md") || path.endsWith("/04-04-tools.md")) {
+      const {mountSourceCheck, mountReceipts} = await import("./book/assets/reading-labs/part-four.js");
+      if (article.isConnected) {
+        if (path.endsWith("/04-02-retrieval.md")) mountSourceCheck(article, en);
+        else mountReceipts(article, en);
+      }
+    }
+    return;
+  }
   if (path === "docs/00-guide/00-03-self-check.md") return mountQuiz(article, en);
   const id = path.match(/^docs\/[^/]+\/(\d\d-\d\d)-/)?.[1];
   if (!id) return;
