@@ -97,4 +97,4 @@ Part Four has taken us from the wording of a lease to a change in an external ap
 - [OWASP on prompt injection risks and defenses, LLM01:2025](https://genai.owasp.org/llmrisk/llm01-prompt-injection/)
 - [Greshake et al. on external content influencing integrated applications, 2023](https://arxiv.org/abs/2302.12173)
 
-[Contents](../../README.md) · [Glossary](../../appendix/glossary.md) · [← Previous](04-03-memory.md)
+[Contents](../../README.md) · [Glossary](../../appendix/glossary.md) · [← Previous](04-03-memory.md) · [Next →](../05-media/05-01-multimodal.md)

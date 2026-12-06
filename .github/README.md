@@ -34,3 +34,8 @@ Concept and book direction by Franklyn · Editorial and website lead: OpenAI Cod
 13. [Chapter 13 · Look it up first: retrieval, web search, and citations](../en/docs/04-information/04-02-retrieval.md)
 14. [Chapter 14 · What does it take for a model to learn something?](../en/docs/04-information/04-03-memory.md)
 15. [Chapter 15 · When the assistant starts doing things](../en/docs/04-information/04-04-tools.md)
+
+## Part V · Beyond text (optional)
+
+16. [Chapter 16 · The sentence nobody said: seeing pictures and transcribing speech](../en/docs/05-media/05-01-multimodal.md)
+17. [Chapter 17 · How a picture can grow out of noise](../en/docs/05-media/05-02-image-generation.md)
