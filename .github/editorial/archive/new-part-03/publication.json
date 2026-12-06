@@ -1,0 +1,21 @@
+{
+  "files": {
+    "README.md": "cf03f51bc65a542ada8af34c2a26a856da5e32ac8d4d020735f83bc0770b4169",
+    "appendix/glossary.md": "c4e7b5529b380045fccfcaf4269dd6ea9b26aecf9c11862b41d1fb8a908e608e",
+    "assets/reading-labs/part-three.js": "367d736db540f465635c76e78f2e3eb5aa63fa1e85330909b599d9e0c1f9d02c",
+    "docs/02-learning-from-errors/02-04-attention.md": "7da8d1c10fe37b3eac710b2a8c443f7defe6331b385e063b6c9751498fbb1454",
+    "docs/03-assistants/03-01-pretraining.md": "24844eda2126b8e17113e5f4fc14f1253e9a4ba0e725582a8bd59d8782af70bf",
+    "docs/03-assistants/03-02-instructions.md": "8e3f341549213dbae9baacd685807f9b37adf0453f073f433ddbb85006244cec",
+    "docs/03-assistants/03-03-feedback.md": "539a1f4efb5d2f2f35e667f28876b0ecf6ae6ef12fee38f6a8d4dd5f89a9df6b",
+    "docs/opening/preface.md": "8575f452c2409497192756ff386195d50978968ddad54fab2b79648ebe568ed3",
+    "en/README.md": "6c3cc046629c130194f66e223c08e9e1a4721c6bc81ad5ae62dc36e28eb89407",
+    "en/appendix/glossary.md": "f0a18f08bb52b2571f968d5f42802ce08c0d0c9ad38e21015f246ac4b471a025",
+    "en/assets/reading-labs/part-three.js": "fbd67666ec8ff05cb88d2ea9bd13095421c9d0c4d6c5554da3da2f09955cf0c3",
+    "en/docs/02-learning-from-errors/02-04-attention.md": "e294532d0f8f47d1f17a0e3e142182378bc6663bc01e12b045da0711fdabcba9",
+    "en/docs/03-assistants/03-01-pretraining.md": "a62ceb143a13c4795f3b6b0309e00db900a3c1db7fdba571123267a9cdba5bdc",
+    "en/docs/03-assistants/03-02-instructions.md": "1a4b4cb8cdfeecbe25278d05e8932e0b5130c1826cd66af3f6e0a49121957268",
+    "en/docs/03-assistants/03-03-feedback.md": "8ad34251254ebb36105f39b55f3012331fea41529da09d30bc3fca9acec9c4bd",
+    "en/docs/opening/preface.md": "70a2a376f725925998f84a4e46fce47265654f2a17eb68e53083a6003004cfdd"
+  },
+  "version": "7b05e9b89e87babe702628693b4883562ca88cd4b15fccde2db764f8d6566143"
+}

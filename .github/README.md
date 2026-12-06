@@ -21,3 +21,9 @@ Concept and book direction by Franklyn · Editorial and website lead: OpenAI Cod
 6. [Chapter 6 · A small step toward a smaller error](../en/docs/02-learning-from-errors/02-02-gradient.md)
 7. [Chapter 7 · Why “not bad” needs another layer](../en/docs/02-learning-from-errors/02-03-layers.md)
 8. [Chapter 8 · The answer is already on the page](../en/docs/02-learning-from-errors/02-04-attention.md)
+
+## Part III · From text completion to assistant
+
+9. [Chapter 9 · What does a model learn by finishing other people's sentences?](../en/docs/03-assistants/03-01-pretraining.md)
+10. [Chapter 10 · Teaching it to answer like an assistant](../en/docs/03-assistants/03-02-instructions.md)
+11. [Chapter 11 · Who gives the marks, and why does it agree with you?](../en/docs/03-assistants/03-03-feedback.md)

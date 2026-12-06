@@ -113,4 +113,4 @@
 - [《动手学深度学习》，Transformer 的计算结构](https://d2l.ai/chapter_transformers/transformer-block.html)
 - [Jain 与 Wallace，注意力权重作为解释的局限](https://aclanthology.org/N19-1357/)
 
-[目录](../../README.md) · [词典](../../appendix/glossary.md) · [← 上一篇](02-03-layers.md)
+[目录](../../README.md) · [词典](../../appendix/glossary.md) · [← 上一篇](02-03-layers.md) · [下一章 →](../03-assistants/03-01-pretraining.md)
