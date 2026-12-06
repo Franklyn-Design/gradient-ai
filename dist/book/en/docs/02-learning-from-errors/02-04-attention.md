@@ -44,7 +44,7 @@ Consider the two uses of “bank” from Chapter 7. By the time you reach “ban
 
 <a id="transformer"></a>
 
-Combine attention with layers of computation at individual positions, connections for carrying signals onward, and other components, and you have the basic idea of a **[Transformer](../../appendix/glossary.md#term-transformer)**. Many next-token language models are built on variants of this architecture. In the kind of model we're discussing, each position can use itself and the permitted earlier positions. It can't look ahead at the token it's supposed to predict. How far back the available context extends, and which positions can connect directly, depend on the particular design and input.
+Combine attention with layers of computation at individual positions, connections for carrying signals onward, and other components, and you have the basic idea of a **[Transformer](../../appendix/glossary.md#term-transformer)**. Many next-token language models are built on variants of this architecture. In the kind of model we're discussing, each position can use itself and the permitted earlier positions. It can't look ahead at the token it's supposed to predict. How far back the available [context](../../appendix/glossary.md#term-context) extends, and which positions can connect directly, depend on the particular design and input.
 
 That restriction still lets the hardware work on many exercises side by side during training. The newspaper article already exists in full. At a given layer, the system can process many positions at once, each with its *own* cutoff. Position 5 has one patch of paper over its future, position 50 another. The next layer uses the results of the previous one. Losses across positions can contribute to the same parameter update. Now imagine generating a passage live. Until token 51 has been chosen, we don't know which text token 52 will follow. Parallel work on the positions of a known training passage and ordinary step-by-step generation have different dependencies.
 
@@ -88,7 +88,7 @@ Since Chapter 5 we've followed a [language model](../../appendix/glossary.md#ter
 | Aim of the operation | Improve parameters using known targets | Produce a result with the given input and current parameters |
 | Computation | Predict, calculate loss, backpropagate and change parameters on an update step | Compute an output and, in generation, append the chosen token for the next step |
 | What varies | The batches, intermediate results and parameters being updated | The input, generated tokens, intermediate state and next-step distribution |
-| What you can observe | Compare loss and performance on fresh examples before and after updates | Change one line of context and the answer can change immediately |
+| What you can observe | Compare loss and performance on fresh examples before and after updates | Change one line of [context](../../appendix/glossary.md#term-context) and the answer can change immediately |
 
 Try a thought experiment. In the morning you tell an assistant, “For this story, assume pure water boils at 50 degrees Celsius at one standard atmosphere.” It may happily keep writing within your fictional world. Should someone asking an ordinary physics question in the afternoon suddenly get your fifty degrees? Your sentence would need an actual route into that other person's session. The same fixed parameters with two different inputs are already enough to account for different replies. In the real world pure water still boils at about 100 degrees Celsius at one standard atmosphere.
 
