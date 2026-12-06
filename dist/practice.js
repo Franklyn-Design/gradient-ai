@@ -165,6 +165,13 @@ export async function mountPractice(article, path) {
     if (article.isConnected) return mountPartTwo(article, Number(learning[1]) + 4, en);
     return;
   }
+  if (path.startsWith("docs/03-assistants/")) {
+    if (path === "docs/03-assistants/03-02-instructions.md") {
+      const {mountChatFormat} = await import("./book/assets/reading-labs/part-three.js");
+      if (article.isConnected) mountChatFormat(article, en);
+    }
+    return;
+  }
   if (path === "docs/00-guide/00-03-self-check.md") return mountQuiz(article, en);
   const id = path.match(/^docs\/[^/]+\/(\d\d-\d\d)-/)?.[1];
   if (!id) return;

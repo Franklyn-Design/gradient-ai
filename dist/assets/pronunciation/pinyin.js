@@ -2,6 +2,13 @@
 const hints = {
   "洛斯": "luò sī",
   "莱厄": "lái è",
+  "贝斯·莫德尔": "bèi sī · mò dé ěr",
+  "斯凯灵·洛兹": "sī kǎi líng · luò zī",
+  "伊默真斯": "yī mò zhēn sī",
+  "因斯特拉克申·图宁": "yīn sī tè lā kè shēn · tú níng",
+  "西斯特姆·普朗普特": "xī sī tè mǔ · pǔ lǎng pǔ tè",
+  "里沃德·莫德尔": "lǐ wò dé · mò dé ěr",
+  "西克芬西": "xī kè fēn xī",
   "拜特·佩尔·因科丁": "bài tè · pèi ěr · yīn kē dīng",
   "萨姆普灵": "sà mǔ pǔ líng",
   "沃凯比尤莱里": "wò kǎi bǐ yóu lái lǐ",
@@ -119,7 +126,7 @@ const hints = {
 
 // These letter names also occur alongside the full pronunciation in mixed entries.
 const letterNames = {
-  A: "ēi", B: "bī", C: "xī", D: "dī", E: "yī", G: "jī", I: "ài", L: "ài ěr",
+  A: "ēi", B: "bī", C: "xī", D: "dī", E: "yī", F: "ài fū", G: "jī", H: "ēi chǐ", I: "ài", L: "ài ěr",
   M: "ài mǔ", N: "ēn", O: "ōu", P: "pī", R: "ā ěr", S: "ài sī", T: "tī", U: "yōu"
 };
 

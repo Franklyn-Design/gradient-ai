@@ -8,7 +8,7 @@ Concept and book direction by Franklyn · Editorial and website lead: OpenAI Cod
 
 [Preface · Four questions about a lease](docs/opening/preface.md)
 
-**Edition length** · 8 chapters · 18,826 words
+**Edition length** · 11 chapters · 25,081 words
 
 ## Part I · Finish the sentence
 
@@ -29,3 +29,11 @@ Start by completing a sentence, then change the way the next piece is picked. By
 | [Chapter 6 · A small step toward a smaller error](docs/02-learning-from-errors/02-02-gradient.md) | Which direction should a setting move, and how far? | 2,010 |
 | [Chapter 7 · Why “not bad” needs another layer](docs/02-learning-from-errors/02-03-layers.md) | What makes “not bad” hard for a simple scoring rule? | 2,532 |
 | [Chapter 8 · The answer is already on the page](docs/02-learning-from-errors/02-04-attention.md) | How can the next piece of text supply the answer to a practice question? | 2,701 |
+
+## Part III · From text completion to assistant
+
+| Chapter | Question | Words |
+|---|---|---:|
+| [Chapter 9 · What does a model learn by finishing other people's sentences?](docs/03-assistants/03-01-pretraining.md) | How does learning to continue text shape an answer? | 2,111 |
+| [Chapter 10 · Teaching it to answer like an assistant](docs/03-assistants/03-02-instructions.md) | Why can the same weights behave differently in two apps? | 1,975 |
+| [Chapter 11 · Who gives the marks, and why does it agree with you?](docs/03-assistants/03-03-feedback.md) | What happens when people choose which reply they prefer? | 2,169 |
