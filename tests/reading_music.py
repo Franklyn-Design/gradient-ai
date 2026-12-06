@@ -119,7 +119,7 @@ def check_glossary(browser, base, root):
         page.locator("#reading-size").fill("26")
         assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
         page.locator("#edition-switch").click()
-        expect(page.get_by_role("button", name="Hear Prompt")).to_be_visible()
+        expect(page.get_by_role("button", name="Hear Prompt", exact=True)).to_be_visible()
         expect(page.locator("#reading-size")).to_have_value("26")
         page.locator("header .brand").click()
         expect(page.locator("#start")).to_be_visible()
@@ -128,7 +128,7 @@ def check_glossary(browser, base, root):
         expect(page.locator(".term-sound")).to_have_count(count)
         page.go_back()
         page.go_back()
-        expect(page.get_by_role("button", name="Hear Prompt")).to_be_visible()
+        expect(page.get_by_role("button", name="Hear Prompt", exact=True)).to_be_visible()
         assert page.evaluate("player === document.querySelector('audio') && !player.paused && stops === 0")
     finally:
         page.close()
