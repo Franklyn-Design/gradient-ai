@@ -123,6 +123,7 @@ Browse by initial letter, or search for an English or Chinese name. Capital lett
 | In plain language | Making a system behave in ways that better fit intended goals, values, or constraints. This requires specifying whose goals count and how to assess the fit. |
 | An everyday example | A librarian learns to give helpful answers and protect members’ records. She also needs a rule for cases where those duties conflict. |
 | Difficulty | ⭐⭐☆☆☆ |
+| First explained | [Chapter 11](../docs/03-assistants/03-03-feedback.md#alignment) |
 | Related terms | [Model](#term-model) |
 
 
@@ -218,6 +219,21 @@ Browse by initial letter, or search for an English or Chinese name. Capital lett
 | Difficulty | ⭐⭐⭐☆☆ |
 | First explained | [Chapter 3](../docs/01-continuations/01-03-tokens.md#byte-pair-encoding) |
 | Related terms | [Token](#term-token) · [Vocabulary](#term-vocabulary) |
+
+<a id="term-base-model"></a>
+### Base Model
+
+| Field | Details |
+|---|---|
+| Full name | Base Model |
+| Chinese term | 基础模型 |
+| Pronunciation | /beɪs ˈmɑdəl/ (bays MOD-uhl). |
+| Also called | Base model |
+| In plain language | In this book, a [model](#term-model) that has completed [pretraining](#term-pretraining) and serves as the starting point for teaching it to follow instructions. |
+| An everyday example | After “Question 1. How much is the deposit?”, it may carry on with “Question 2” in the style of an exam sheet. |
+| Difficulty | ⭐⭐☆☆☆ |
+| First explained | [Chapter 9](../docs/03-assistants/03-01-pretraining.md#base-model) |
+| Related terms | [Pretraining](#term-pretraining) · [Instruction Tuning](#term-instruction-tuning) |
 
 <a id="letter-c"></a>
 ## C
@@ -551,6 +567,21 @@ Browse by initial letter, or search for an English or Chinese name. Capital lett
 | Related terms | [Artificial Intelligence (AI)](#term-ai) |
 
 
+<a id="term-emergence"></a>
+### Emergence
+
+| Field | Details |
+|---|---|
+| Full name | Emergence |
+| Chinese term | 涌现 |
+| Pronunciation | /ɪˈmɝdʒəns/ (ih-MUR-juns). |
+| Also called | Emergent ability |
+| In plain language | On some tasks, measured performance appears to jump once a [model](#term-model) reaches a certain size. The jump can depend on how the task is scored. Whether the underlying ability changed abruptly is debated. |
+| An everyday example | If all four digits must be right, getting one, two or three digits right still earns zero. Giving credit per digit can reveal progress before the first perfect answer. |
+| Difficulty | ⭐⭐⭐☆☆ |
+| First explained | [Chapter 9](../docs/03-assistants/03-01-pretraining.md#emergence) |
+| Related terms | [Scaling Laws](#term-scaling-laws) · [Benchmark](#term-benchmark) |
+
 <a id="letter-f"></a>
 ## F
 
@@ -595,6 +626,7 @@ Browse by initial letter, or search for an English or Chinese name. Capital lett
 | In plain language | Starting with an existing [model](#term-model) and using selected data for further [training](#term-training) to adjust some or all of its trainable values. |
 | An everyday example | Someone who already writes letters practices on examples to learn the library’s own reply format. |
 | Difficulty | ⭐⭐☆☆☆ |
+| First explained | [Chapter 10](../docs/03-assistants/03-02-instructions.md#fine-tuning) |
 | Related terms | [Pretraining](#term-pretraining) |
 
 
@@ -775,6 +807,21 @@ Browse by initial letter, or search for an English or Chinese name. Capital lett
 | First explained | [Chapter 8](../docs/02-learning-from-errors/02-04-attention.md#inference) |
 | Related terms | [Training](#term-training) |
 
+
+<a id="term-instruction-tuning"></a>
+### Instruction Tuning
+
+| Field | Details |
+|---|---|
+| Full name | Instruction Tuning |
+| Chinese term | 指令微调 |
+| Pronunciation | /ɪnˈstrʌkʃən ˈtunɪŋ/ (in-STRUK-shun TOO-ning). |
+| Also called | Instruction fine-tuning |
+| In plain language | Further [training](#term-training) on demonstrations that pair a request with a suitable response, so a [model](#term-model) learns to carry out instructions. |
+| An everyday example | Pair the same letter with “Write a subject line” and “List the deadlines”. Give a suitable response for each request so the learner practises changing the answer with the instruction. |
+| Difficulty | ⭐⭐☆☆☆ |
+| First explained | [Chapter 10](../docs/03-assistants/03-02-instructions.md#instruction-tuning) |
+| Related terms | [Fine-tuning](#term-fine-tuning) · [Base Model](#term-base-model) |
 
 <a id="letter-k"></a>
 ## K
@@ -1325,6 +1372,7 @@ Browse by initial letter, or search for an English or Chinese name. Capital lett
 | In plain language | Learning broadly useful patterns from large amounts of material to give later tasks a starting point. |
 | An everyday example | Before starting a mailroom job, read widely among incoming letters to get familiar with their language and expressions. |
 | Difficulty | ⭐⭐☆☆☆ |
+| First explained | [Chapter 9](../docs/03-assistants/03-01-pretraining.md#pretraining) |
 | Related terms | [Training](#term-training) |
 
 
@@ -1340,6 +1388,7 @@ Browse by initial letter, or search for an English or Chinese name. Capital lett
 | In plain language | The input given to a [model](#term-model). It can include the task, examples, reference material, and requirements for the output. |
 | An everyday example | A handover note says what to do, which page to consult, and how to reply. |
 | Difficulty | ⭐⭐☆☆☆ |
+| First explained | [Chapter 10](../docs/03-assistants/03-02-instructions.md#prompt) |
 | Related terms | [Language Model](#term-language-model) |
 
 
@@ -1510,6 +1559,36 @@ Browse by initial letter, or search for an English or Chinese name. Capital lett
 | Related terms | [Dataset](#term-dataset) |
 
 
+<a id="term-reward-model"></a>
+### Reward Model
+
+| Field | Details |
+|---|---|
+| Full name | Reward Model |
+| Chinese term | 奖励模型 |
+| Pronunciation | /rɪˈwɔrd ˈmɑdəl/ (rih-WARD MOD-uhl). |
+| Also called | Reward model |
+| In plain language | A [model](#term-model) that estimates a reward for a candidate result. In this chapter, it learns from people’s comparisons to score replies according to reviewers’ preferences. |
+| An everyday example | Reviewers repeatedly choose between pairs of replies. A scoring program learns from those choices and can then estimate a score for a new reply. |
+| Difficulty | ⭐⭐⭐☆☆ |
+| First explained | [Chapter 11](../docs/03-assistants/03-03-feedback.md#reward-model) |
+| Related terms | [RLHF](#term-rlhf) · [Alignment](#term-alignment) |
+
+<a id="term-rlhf"></a>
+### RLHF
+
+| Field | Details |
+|---|---|
+| Full name | Reinforcement Learning from Human Feedback |
+| Chinese term | 基于人类反馈的强化学习 |
+| Pronunciation | Say the letters R-L-H-F (ar el aitch ef). |
+| Also called | RLHF |
+| In plain language | A way to use human feedback to form a reward signal and change behavior through [reinforcement learning](#term-reinforcement-learning), making preferred actions more likely. |
+| An everyday example | People compare pairs of letters and use those choices to teach a grader. The writer then practises new responses using the grader’s scores along with other constraints. |
+| Difficulty | ⭐⭐⭐☆☆ |
+| First explained | [Chapter 11](../docs/03-assistants/03-03-feedback.md#rlhf) |
+| Related terms | [Reinforcement Learning](#term-reinforcement-learning) · [Reward Model](#term-reward-model) |
+
 <a id="letter-s"></a>
 ## S
 
@@ -1600,6 +1679,51 @@ Browse by initial letter, or search for an English or Chinese name. Capital lett
 | An everyday example | A sorter gives you a stack of letters already assigned to trays. You use them to practice deciding where the next letter goes. |
 | Difficulty | ⭐⭐☆☆☆ |
 | Related terms | [Label](#term-label) |
+
+<a id="term-scaling-laws"></a>
+### Scaling Laws
+
+| Field | Details |
+|---|---|
+| Full name | Scaling Laws |
+| Chinese term | 规模定律 |
+| Pronunciation | /ˈskeɪlɪŋ lɔz/ (SKAY-ling lawz). |
+| Also called | Scaling law |
+| In plain language | Empirical relationships fitted to a series of [training](#term-training) runs. They describe how a measure such as [loss](#term-loss) tends to change with [model](#term-model) size, data or computation. |
+| An everyday example | Plot average prediction error against the computation used in several runs of the same writing exercise. Fit a curve to estimate the improvement another run might bring. |
+| Difficulty | ⭐⭐⭐☆☆ |
+| First explained | [Chapter 9](../docs/03-assistants/03-01-pretraining.md#scaling-laws) |
+| Related terms | [Pretraining](#term-pretraining) · [Loss](#term-loss) |
+
+<a id="term-system-prompt"></a>
+### System Prompt
+
+| Field | Details |
+|---|---|
+| Full name | System Prompt |
+| Chinese term | 系统提示词 |
+| Pronunciation | /ˈsɪstəm prɑmpt/ (SIS-tum prompt). |
+| Also called | System message |
+| In plain language | High-priority instructions supplied by the service to guide the assistant’s role and responses. An application must enforce access restrictions in its own code. |
+| An everyday example | The service supplies “When answering an expense question, cite the relevant clause”. The assistant receives that instruction even when the user only asks “Can I claim this?” |
+| Difficulty | ⭐⭐☆☆☆ |
+| First explained | [Chapter 10](../docs/03-assistants/03-02-instructions.md#system-prompt) |
+| Related terms | [Prompt](#term-prompt) · [Instruction Tuning](#term-instruction-tuning) |
+
+<a id="term-sycophancy"></a>
+### Sycophancy
+
+| Field | Details |
+|---|---|
+| Full name | Sycophancy |
+| Chinese term | 谄媚 |
+| Pronunciation | /ˈsɪkəfənsi/ (SIK-uh-fun-see). |
+| Also called | Sycophancy |
+| In plain language | A tendency for an assistant’s answer to shift toward the user’s expressed view even when the available evidence supports its earlier answer. |
+| An everyday example | The lease specifies a one-month deposit. The assistant reads it correctly, then changes its answer when you say “I think it’s two months”, although the lease has not changed. |
+| Difficulty | ⭐⭐⭐☆☆ |
+| First explained | [Chapter 11](../docs/03-assistants/03-03-feedback.md#sycophancy) |
+| Related terms | [Alignment](#term-alignment) · [Hallucination](#term-hallucination) |
 
 <a id="letter-t"></a>
 ## T
@@ -1930,9 +2054,9 @@ Find a familiar Chinese name under the topic that fits your question.
 - **Mathematical tools** [Probability (概率)](#term-probability) · [Probability Distribution (概率分布)](#term-probability-distribution) · [Conditional Probability (条件概率)](#term-conditional-probability) · [Derivative (导数)](#term-derivative) · [Partial Derivative (偏导数)](#term-partial-derivative) · [Matrix (矩阵)](#term-matrix) · [Matrix Multiplication (矩阵乘法)](#term-matrix-multiplication) · [Vector (向量)](#term-vector) · [Euclidean Distance (欧氏距离)](#term-euclidean-distance)
 - **Classification results** [Accuracy (准确率)](#term-accuracy) · [Precision (精确率)](#term-precision) · [Recall (召回率)](#term-recall)
 - **Ways to learn** [Supervised Learning (监督学习)](#term-supervised-learning) · [Unsupervised Learning (无监督学习)](#term-unsupervised-learning) · [Self-Supervised Learning (自监督学习)](#term-self-supervised-learning) · [Reinforcement Learning (强化学习)](#term-reinforcement-learning)
-- **Language** [Large Model (大模型)](#term-large-model) · [Language Model (语言模型)](#term-language-model) · [Token (词元)](#term-token) · [Vocabulary (词表)](#term-vocabulary) · [Byte-Pair Encoding (字节对编码)](#term-byte-pair-encoding) · [Tokenizer (分词器)](#term-tokenizer) · [Embedding (嵌入)](#term-embedding) · [Attention (注意力)](#term-attention) · [Transformer (Transformer 架构)](#term-transformer) · [Context Window (上下文窗口)](#term-context-window) · [Pretraining (预训练)](#term-pretraining) · [Fine-tuning (微调)](#term-fine-tuning) · [Decoding (解码)](#term-decoding) · [Generation (文本生成)](#term-generation) · [Sampling (采样)](#term-sampling) · [Temperature (温度)](#term-temperature)
-- **Applications** [Prompt (提示词)](#term-prompt) · [API (应用程序编程接口)](#term-api) · [RAG (检索增强生成)](#term-rag) · [Chunking (切块)](#term-chunking) · [Retrieval (检索)](#term-retrieval) · [Vector Database (向量数据库)](#term-vector-database) · [Reranking (重排)](#term-reranking) · [Hallucination (幻觉)](#term-hallucination) · [Tool Calling (工具调用)](#term-tool-calling) · [Agent (智能体)](#term-agent) · [Workflow (工作流)](#term-workflow) · [Evaluation Set (评测集)](#term-evaluation-set)
-- **Industry terms** [Model Card (模型卡)](#term-model-card) · [LLM (大语言模型)](#term-llm) · [Parameter Count (参数量)](#term-parameter-count) · [Open Weights (开放权重)](#term-open-weights) · [Open Source AI (开源人工智能)](#term-open-source-ai) · [Multimodal (多模态)](#term-multimodal) · [MoE (混合专家模型)](#term-moe) · [Quantization (量化)](#term-quantization) · [GPU (图形处理器)](#term-gpu) · [Latency (延迟)](#term-latency) · [Throughput (吞吐量)](#term-throughput) · [Benchmark (基准测试)](#term-benchmark) · [Deployment (部署)](#term-deployment) · [Alignment (对齐)](#term-alignment)
+- **Language** [Large Model (大模型)](#term-large-model) · [Language Model (语言模型)](#term-language-model) · [Token (词元)](#term-token) · [Vocabulary (词表)](#term-vocabulary) · [Byte-Pair Encoding (字节对编码)](#term-byte-pair-encoding) · [Tokenizer (分词器)](#term-tokenizer) · [Embedding (嵌入)](#term-embedding) · [Attention (注意力)](#term-attention) · [Transformer (Transformer 架构)](#term-transformer) · [Context Window (上下文窗口)](#term-context-window) · [Pretraining (预训练)](#term-pretraining) · [Base Model (基础模型)](#term-base-model) · [Scaling Laws (规模定律)](#term-scaling-laws) · [Emergence (涌现)](#term-emergence) · [Fine-tuning (微调)](#term-fine-tuning) · [Instruction Tuning (指令微调)](#term-instruction-tuning) · [Decoding (解码)](#term-decoding) · [Generation (文本生成)](#term-generation) · [Sampling (采样)](#term-sampling) · [Temperature (温度)](#term-temperature)
+- **Applications** [Prompt (提示词)](#term-prompt) · [System Prompt (系统提示词)](#term-system-prompt) · [API (应用程序编程接口)](#term-api) · [RAG (检索增强生成)](#term-rag) · [Chunking (切块)](#term-chunking) · [Retrieval (检索)](#term-retrieval) · [Vector Database (向量数据库)](#term-vector-database) · [Reranking (重排)](#term-reranking) · [Hallucination (幻觉)](#term-hallucination) · [Tool Calling (工具调用)](#term-tool-calling) · [Agent (智能体)](#term-agent) · [Workflow (工作流)](#term-workflow) · [Evaluation Set (评测集)](#term-evaluation-set)
+- **Industry terms** [Model Card (模型卡)](#term-model-card) · [LLM (大语言模型)](#term-llm) · [Parameter Count (参数量)](#term-parameter-count) · [Open Weights (开放权重)](#term-open-weights) · [Open Source AI (开源人工智能)](#term-open-source-ai) · [Multimodal (多模态)](#term-multimodal) · [MoE (混合专家模型)](#term-moe) · [Quantization (量化)](#term-quantization) · [GPU (图形处理器)](#term-gpu) · [Latency (延迟)](#term-latency) · [Throughput (吞吐量)](#term-throughput) · [Benchmark (基准测试)](#term-benchmark) · [Deployment (部署)](#term-deployment) · [Alignment (对齐)](#term-alignment) · [Reward Model (奖励模型)](#term-reward-model) · [RLHF (基于人类反馈的强化学习)](#term-rlhf) · [Sycophancy (谄媚)](#term-sycophancy)
 
 ## Further reading
 

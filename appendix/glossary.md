@@ -123,6 +123,7 @@
 | 一句话 | 让系统的行为更符合预期目标、价值或约束，同时要明确是谁的目标以及怎样评估。 |
 | 小白类比 | 像教值班员兼顾答得有用和保护会员资料，遇到冲突也要有处理原则。 |
 | 难度 | ⭐⭐☆☆☆ |
+| 首次讲解 | [第十一章](../docs/03-assistants/03-03-feedback.md#alignment) |
 | 相关词 | [模型](#term-model) |
 
 
@@ -218,6 +219,21 @@
 | 难度 | ⭐⭐⭐☆☆ |
 | 首次讲解 | [第三章](../docs/01-continuations/01-03-tokens.md#byte-pair-encoding) |
 | 相关词 | [词元](#term-token)、[词表](#term-vocabulary) |
+
+<a id="term-base-model"></a>
+### Base Model
+
+| 项目 | 内容 |
+|---|---|
+| 全称 | Base Model |
+| 中文 | 基础模型 |
+| 读音 | /beɪs ˈmɑdəl/，近似“贝斯·莫德尔”。 |
+| 别名 | 基座模型 |
+| 一句话 | 本书指已完成[预训练](#term-pretraining)、尚未专门练习如何按指令作答的[模型](#term-model)，后续可在它的基础上继续[训练](#term-training)。 |
+| 小白类比 | 给它一行“第一题：押金是多少？”，它可能照着题单的样式写下“第二题”。 |
+| 难度 | ⭐⭐☆☆☆ |
+| 首次讲解 | [第九章](../docs/03-assistants/03-01-pretraining.md#base-model) |
+| 相关词 | [预训练](#term-pretraining)、[指令微调](#term-instruction-tuning) |
 
 <a id="letter-c"></a>
 ## C
@@ -551,6 +567,21 @@
 | 相关词 | [人工智能](#term-ai) |
 
 
+<a id="term-emergence"></a>
+### Emergence
+
+| 项目 | 内容 |
+|---|---|
+| 全称 | Emergence |
+| 中文 | 涌现 |
+| 读音 | /ɪˈmɝdʒəns/，近似“伊默真斯”。 |
+| 别名 | 涌现能力 |
+| 一句话 | 有些任务的得分随着[模型](#term-model)变大，看似跨过某一点才突然提高。这种跃升有时取决于计分方式，是否代表能力本身突变仍有争议。 |
+| 小白类比 | 一题要写对四位数才得分。练习中陆续写对一位、两位、三位，总分仍是零；按每个正确位计分，就能看到之前的进步。 |
+| 难度 | ⭐⭐⭐☆☆ |
+| 首次讲解 | [第九章](../docs/03-assistants/03-01-pretraining.md#emergence) |
+| 相关词 | [规模定律](#term-scaling-laws)、[基准测试](#term-benchmark) |
+
 <a id="letter-f"></a>
 ## F
 
@@ -595,6 +626,7 @@
 | 一句话 | 从已有[模型](#term-model)出发，继续用选定的数据调整全部或一部分可[训练](#term-training)数值。 |
 | 小白类比 | 像让已经会写信的人，再用一组范例练本馆的回复格式。 |
 | 难度 | ⭐⭐☆☆☆ |
+| 首次讲解 | [第十章](../docs/03-assistants/03-02-instructions.md#fine-tuning) |
 | 相关词 | [预训练](#term-pretraining) |
 
 
@@ -775,6 +807,21 @@
 | 首次讲解 | [第八章](../docs/02-learning-from-errors/02-04-attention.md#inference) |
 | 相关词 | [训练](#term-training) |
 
+
+<a id="term-instruction-tuning"></a>
+### Instruction Tuning
+
+| 项目 | 内容 |
+|---|---|
+| 全称 | Instruction Tuning |
+| 中文 | 指令微调 |
+| 读音 | /ɪnˈstrʌkʃən ˈtunɪŋ/，近似“因斯特拉克申·图宁”。 |
+| 别名 | 指令调优 |
+| 一句话 | 用“请求和合适答复”这样的示范继续[训练](#term-training)已有[模型](#term-model)，让它学会照要求完成任务。 |
+| 小白类比 | 同一条来信分别配上“写标题”和“列出截止日”两种要求，各附一份示范答案。这样可以练习按要求选择答法。 |
+| 难度 | ⭐⭐☆☆☆ |
+| 首次讲解 | [第十章](../docs/03-assistants/03-02-instructions.md#instruction-tuning) |
+| 相关词 | [微调](#term-fine-tuning)、[基础模型](#term-base-model) |
 
 <a id="letter-k"></a>
 ## K
@@ -1325,6 +1372,7 @@
 | 一句话 | 先从大量资料学习较通用的规律，为后续任务提供起点。 |
 | 小白类比 | 像上岗前广泛阅读来信，先熟悉语言和表达。 |
 | 难度 | ⭐⭐☆☆☆ |
+| 首次讲解 | [第九章](../docs/03-assistants/03-01-pretraining.md#pretraining) |
 | 相关词 | [训练](#term-training) |
 
 
@@ -1340,6 +1388,7 @@
 | 一句话 | 给[模型](#term-model)的输入，可包括任务说明、例子、资料和输出要求。 |
 | 小白类比 | 像值班交接单，同时写清要办什么、参考哪页、该怎样答复。 |
 | 难度 | ⭐⭐☆☆☆ |
+| 首次讲解 | [第十章](../docs/03-assistants/03-02-instructions.md#prompt) |
 | 相关词 | [语言模型](#term-language-model) |
 
 
@@ -1510,6 +1559,36 @@
 | 相关词 | [数据集](#term-dataset) |
 
 
+<a id="term-reward-model"></a>
+### Reward Model
+
+| 项目 | 内容 |
+|---|---|
+| 全称 | Reward Model |
+| 中文 | 奖励模型 |
+| 读音 | /rɪˈwɔrd ˈmɑdəl/，近似“里沃德·莫德尔”。 |
+| 别名 | 无别名 |
+| 一句话 | 一种给候选结果估分的[模型](#term-model)。本章用人对答复的比较记录来[训练](#term-training)它，让分数反映评审者的偏好。 |
+| 小白类比 | 评审员多次在两封回信里选一封。评分程序看过这些选择后，会尝试给一封新回信打分。 |
+| 难度 | ⭐⭐⭐☆☆ |
+| 首次讲解 | [第十一章](../docs/03-assistants/03-03-feedback.md#reward-model) |
+| 相关词 | [基于人类反馈的强化学习](#term-rlhf)、[对齐](#term-alignment) |
+
+<a id="term-rlhf"></a>
+### RLHF
+
+| 项目 | 内容 |
+|---|---|
+| 全称 | Reinforcement Learning from Human Feedback |
+| 中文 | 基于人类反馈的强化学习 |
+| 读音 | 逐字母读 R-L-H-F。 |
+| 别名 | 人类反馈强化学习 |
+| 一句话 | 利用人的反馈构造奖励信号，用[强化学习](#term-reinforcement-learning)调整系统的行为，让人偏好的做法今后更可能出现。 |
+| 小白类比 | 人先比较两封回信，由此教会一名“评分员”。写信人再练习多种写法，根据估分和其他约束改进回信。 |
+| 难度 | ⭐⭐⭐☆☆ |
+| 首次讲解 | [第十一章](../docs/03-assistants/03-03-feedback.md#rlhf) |
+| 相关词 | [强化学习](#term-reinforcement-learning)、[奖励模型](#term-reward-model) |
+
 <a id="letter-s"></a>
 ## S
 
@@ -1600,6 +1679,51 @@
 | 小白类比 | 分拣员给你一叠已分过栏的来信，你用它们练习给下一封归栏。 |
 | 难度 | ⭐⭐☆☆☆ |
 | 相关词 | [标签](#term-label) |
+
+<a id="term-scaling-laws"></a>
+### Scaling Laws
+
+| 项目 | 内容 |
+|---|---|
+| 全称 | Scaling Laws |
+| 中文 | 规模定律 |
+| 读音 | /ˈskeɪlɪŋ lɔz/，近似“斯凯灵·洛兹”。 |
+| 别名 | 缩放定律 |
+| 一句话 | 根据一系列[训练](#term-training)实验拟合出的经验关系，描述改变[模型](#term-model)规模、数据量或计算量时，某项指标通常怎样变化。 |
+| 小白类比 | 沿用同一套文字接续练习，把几次实验的计算量和平均失分标在图上，用曲线估计下一档计算量可能换来多少改善。 |
+| 难度 | ⭐⭐⭐☆☆ |
+| 首次讲解 | [第九章](../docs/03-assistants/03-01-pretraining.md#scaling-laws) |
+| 相关词 | [预训练](#term-pretraining)、[损失](#term-loss) |
+
+<a id="term-system-prompt"></a>
+### System Prompt
+
+| 项目 | 内容 |
+|---|---|
+| 全称 | System Prompt |
+| 中文 | 系统提示词 |
+| 读音 | /ˈsɪstəm prɑmpt/，近似“西斯特姆·普朗普特”。 |
+| 别名 | 系统提示 |
+| 一句话 | 服务方提供给[模型](#term-model)的一类高优先级说明，用来规定助手的任务和答复方式。涉及权限的限制还需要由程序执行。 |
+| 小白类比 | 服务方规定“回答报销问题时列出适用条款”。即便使用者只问“能报吗？”，助手也会收到那条说明。 |
+| 难度 | ⭐⭐☆☆☆ |
+| 首次讲解 | [第十章](../docs/03-assistants/03-02-instructions.md#system-prompt) |
+| 相关词 | [提示词](#term-prompt)、[指令微调](#term-instruction-tuning) |
+
+<a id="term-sycophancy"></a>
+### Sycophancy
+
+| 项目 | 内容 |
+|---|---|
+| 全称 | Sycophancy |
+| 中文 | 谄媚 |
+| 读音 | /ˈsɪkəfənsi/，近似“西克芬西”。 |
+| 别名 | 迎合偏差 |
+| 一句话 | 助手为了顺着提问者表现出的立场而改变回答的倾向，即便现有证据支持原来的回答。 |
+| 小白类比 | 合同明写押金一个月。助手起初读对了，你说“我觉得是两个月”，它没有发现新条款，却跟着改成了两个月。 |
+| 难度 | ⭐⭐⭐☆☆ |
+| 首次讲解 | [第十一章](../docs/03-assistants/03-03-feedback.md#sycophancy) |
+| 相关词 | [对齐](#term-alignment)、[幻觉](#term-hallucination) |
 
 <a id="letter-t"></a>
 ## T
@@ -1930,9 +2054,9 @@
 - **数学工具**　[概率](#term-probability)　[概率分布](#term-probability-distribution)　[条件概率](#term-conditional-probability)　[导数](#term-derivative)　[偏导数](#term-partial-derivative)　[矩阵](#term-matrix)　[矩阵乘法](#term-matrix-multiplication)　[向量](#term-vector)　[欧氏距离](#term-euclidean-distance)
 - **分类结果**　[准确率](#term-accuracy)　[精确率](#term-precision)　[召回率](#term-recall)
 - **学习方式**　[监督学习](#term-supervised-learning)　[无监督学习](#term-unsupervised-learning)　[自监督学习](#term-self-supervised-learning)　[强化学习](#term-reinforcement-learning)
-- **语言**　[大模型](#term-large-model)　[语言模型](#term-language-model)　[词元](#term-token)　[词表](#term-vocabulary)　[字节对编码](#term-byte-pair-encoding)　[分词器](#term-tokenizer)　[嵌入](#term-embedding)　[注意力](#term-attention)　[Transformer 架构](#term-transformer)　[上下文窗口](#term-context-window)　[预训练](#term-pretraining)　[微调](#term-fine-tuning)　[解码](#term-decoding)　[文本生成](#term-generation)　[采样](#term-sampling)　[温度](#term-temperature)
-- **应用**　[提示词](#term-prompt)　[应用程序编程接口](#term-api)　[检索增强生成](#term-rag)　[切块](#term-chunking)　[检索](#term-retrieval)　[向量数据库](#term-vector-database)　[重排](#term-reranking)　[幻觉](#term-hallucination)　[工具调用](#term-tool-calling)　[智能体](#term-agent)　[工作流](#term-workflow)　[评测集](#term-evaluation-set)
-- **行业用语**　[模型卡](#term-model-card)　[大语言模型](#term-llm)　[参数量](#term-parameter-count)　[开放权重](#term-open-weights)　[开源人工智能](#term-open-source-ai)　[多模态](#term-multimodal)　[混合专家模型](#term-moe)　[量化](#term-quantization)　[图形处理器](#term-gpu)　[延迟](#term-latency)　[吞吐量](#term-throughput)　[基准测试](#term-benchmark)　[部署](#term-deployment)　[对齐](#term-alignment)
+- **语言**　[大模型](#term-large-model)　[语言模型](#term-language-model)　[词元](#term-token)　[词表](#term-vocabulary)　[字节对编码](#term-byte-pair-encoding)　[分词器](#term-tokenizer)　[嵌入](#term-embedding)　[注意力](#term-attention)　[Transformer 架构](#term-transformer)　[上下文窗口](#term-context-window)　[预训练](#term-pretraining)　[基础模型](#term-base-model)　[规模定律](#term-scaling-laws)　[涌现](#term-emergence)　[微调](#term-fine-tuning)　[指令微调](#term-instruction-tuning)　[解码](#term-decoding)　[文本生成](#term-generation)　[采样](#term-sampling)　[温度](#term-temperature)
+- **应用**　[提示词](#term-prompt)　[系统提示词](#term-system-prompt)　[应用程序编程接口](#term-api)　[检索增强生成](#term-rag)　[切块](#term-chunking)　[检索](#term-retrieval)　[向量数据库](#term-vector-database)　[重排](#term-reranking)　[幻觉](#term-hallucination)　[工具调用](#term-tool-calling)　[智能体](#term-agent)　[工作流](#term-workflow)　[评测集](#term-evaluation-set)
+- **行业用语**　[模型卡](#term-model-card)　[大语言模型](#term-llm)　[参数量](#term-parameter-count)　[开放权重](#term-open-weights)　[开源人工智能](#term-open-source-ai)　[多模态](#term-multimodal)　[混合专家模型](#term-moe)　[量化](#term-quantization)　[图形处理器](#term-gpu)　[延迟](#term-latency)　[吞吐量](#term-throughput)　[基准测试](#term-benchmark)　[部署](#term-deployment)　[对齐](#term-alignment)　[奖励模型](#term-reward-model)　[基于人类反馈的强化学习](#term-rlhf)　[谄媚](#term-sycophancy)
 
 ## 延伸阅读
 

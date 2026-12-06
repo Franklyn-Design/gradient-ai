@@ -21,3 +21,9 @@ Franklyn 发起与全书策划 · OpenAI Codex 编译审校与网站统筹 · An
 6. [第 6 章　往错得更少的方向挪一小步：梯度](../docs/02-learning-from-errors/02-02-gradient.md)
 7. [第 7 章　一层一层叠起来：为什么“不难吃”难倒了简单模型](../docs/02-learning-from-errors/02-03-layers.md)
 8. [第 8 章　答案就在下一页：让文字自己给自己出题](../docs/02-learning-from-errors/02-04-attention.md)
+
+## 第三部　从续写机到助手
+
+9. [第 9 章　读过网页的续写机，会怎样回答你？](../docs/03-assistants/03-01-pretraining.md)
+10. [第 10 章　教它像助手一样说话：示范与系统提示词](../docs/03-assistants/03-02-instructions.md)
+11. [第 11 章　人来打分：它为什么会拒绝，又为什么爱顺着你？](../docs/03-assistants/03-03-feedback.md)
