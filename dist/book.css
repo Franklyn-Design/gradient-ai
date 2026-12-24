@@ -243,3 +243,4 @@ html:lang(zh) .term-fields > div {
   }
   .glossary [id] { scroll-margin-top: 11rem; }
 }
+header .brand a{color:inherit}header .site-home{display:flex;align-items:center;min-height:40px}
