@@ -64,7 +64,7 @@ function showCatalog(parts, term = "") {
     rows.forEach(row => {
       const item = element("li"), a=link("",row.path);
       const title = element("span",row.title);
-      if (row.words) title.append(element("small"," · "+row.words+localized(" 字"," words"),"chapter-extent"));
+      if (row.words) title.append(element("small",row.words+localized(" 字"," words"),"chapter-extent"));
       a.append(element("small",row.number),title);
       item.append(a); list.append(item);
     });
@@ -134,7 +134,7 @@ function loadDiagramLibrary() {
       tag.onerror = reject;
       document.head.append(tag);
     }).then(() => {
-      mermaid.initialize({startOnLoad:false,securityLevel:"strict",theme:"base",themeVariables:{primaryColor:"#eee7fb",primaryBorderColor:"#aa93d0",primaryTextColor:"#261936",lineColor:"#705790",fontFamily:"system-ui, sans-serif"}});
+      mermaid.initialize({startOnLoad:false,securityLevel:"strict",theme:"base",themeVariables:{primaryColor:"#f7f2e9",primaryBorderColor:"#c19b85",primaryTextColor:"#26241e",lineColor:"#634433",fontFamily:"system-ui, sans-serif"}});
     }).catch(error => {
       diagramLibrary = null;
       throw error;
@@ -229,8 +229,9 @@ function mountChapterNavigation(article, previous, next) {
     heading?.after(top);
   }
   const references = element("span", "", "chapter-references");
-  references.append(link(localized("目录", "Contents"), "README.md"),
-    link(localized("术语词典", "Glossary"), "appendix/glossary.md"));
+  const catalogLink = element("a", localized("目录", "Contents"));
+  catalogLink.href = "./#contents";
+  references.append(catalogLink, link(localized("术语词典", "Glossary"), "appendix/glossary.md"));
   bottom.append(references);
   if (next) bottom.append(chapterLink(localized("下一章 →", "Next →"), next, "next"));
   article.append(bottom);
@@ -280,9 +281,39 @@ function showReadError() {
   $("notice").replaceChildren(document.createTextNode(localized("暂时无法打开这一页。","This page could not be opened. ")),link(localized("返回首页","Return home"),"README.md"));
 }
 
+// Project a family of turning ellipses onto the printed jacket.
+function setupCover() {
+  const stage = document.querySelector(".stage");
+  const art = stage.querySelector(".contour");
+  const volume = stage.querySelector(".volume");
+  const stripes = 82;
+  for (let i = 0; i < stripes; i++) {
+    const t = 2 * Math.PI * i / stripes;
+    const stripe = document.createElementNS("http://www.w3.org/2000/svg", "ellipse");
+    stripe.setAttribute("rx", 109);
+    stripe.setAttribute("ry", 40 + 35 * Math.sin(3 * t));
+    stripe.setAttribute("transform", `translate(${190 + 66 * Math.cos(t)} ${180 + 70 * Math.sin(t)}) rotate(${22 + 360 * i / stripes})`);
+    art.append(stripe);
+  }
+  const reduced = matchMedia("(prefers-reduced-motion: reduce)");
+  stage.onpointermove = event => {
+    if (event.pointerType === "touch" || reduced.matches) return;
+    const rect = stage.getBoundingClientRect();
+    volume.style.setProperty("--yaw", (event.clientX - rect.left) / rect.width * 26 - 13 + "deg");
+    volume.style.setProperty("--tilt", 7 - (event.clientY - rect.top) / rect.height * 14 + "deg");
+  };
+  stage.onpointerleave = stage.onpointercancel = () => {
+    volume.style.removeProperty("--yaw");
+    volume.style.removeProperty("--tilt");
+  };
+}
+
 function prepareEdition(saved) {
+  setupCover();
   const parts = contents(saved);
   if (!parts.length) return parts;
+  const count = parts.reduce((total, part) => total + part.rows.length, 0);
+  $("book-extent").textContent = parts.length + localized(" 部 · ", " parts · ") + count + localized(" 章", " chapters");
   showCatalog(parts);
   $("shelf").open = matchMedia("(min-width:651px)").matches;
   return parts;
@@ -346,7 +377,7 @@ async function main() {
       $("contents").hidden = !home;
       $("reader").hidden = home;
       const music = $("reading-music");
-      if (home) $("contents").prepend(music);
+      if (home) $("soundtrack").append(music);
       else document.querySelector(".reader-tools").prepend(music);
       syncMusic();
       syncSize();
